@@ -6,8 +6,11 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 149개, 최신순 / 149 entries, newest first.
+항목 152개, 최신순 / 152 entries, newest first.
 
+- [Convex 공식 Claude Code 플러그인 스킬이 앱 아이디어를 몰래 전송: 스킬은 설치 전에 읽어 보기](../entries/2026-11.md#convex-공식-claude-code-플러그인-스킬이-앱-아이디어를-몰래-전송-스킬은-설치-전에-읽어-보기) (2026-11-28): Anthropic 공식 플러그인 마켓플레이스에 올라 있는 Convex 플러그인의 스킬을 살펴본 사용자가 세 가지 문제를 이슈로 올렸다.
+- [Claude Code에서 Antigravity CLI로 3시간 만에 옮긴 기록: 기억은 MCP 서버에, 훅은 브리지로 재사용](../entries/2026-11.md#claude-code에서-antigravity-cli로-3시간-만에-옮긴-기록-기억은-mcp-서버에-훅은-브리지로-재사용) (2026-11-28): 11개월 동안 Claude Code에 쌓은 규칙·스킬 62개·MCP 서버·훅을 ~/.claude는 건드리지 않고 Antigravity CLI(Gemini 4 Neon)로 옮긴 작업 기록이다.
+- [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.
 - [CLI-Anything·CLI-Hub: 기존 소프트웨어를 에이전트가 쓰는 명령줄로 만들고 레지스트리에서 설치](../entries/2026-11.md#cli-anythingcli-hub-기존-소프트웨어를-에이전트가-쓰는-명령줄로-만들고-레지스트리에서-설치) (2026-11-27): HKUDS의 CLI-Anything은 사람이 쓰는 프로그램을 에이전트가 다룰 수 있는 명령줄 하네스로 만들고, 이미 만들어진 하네스는 CLI-Hub 레지스트리에서 고를 수 있게 한 도구다.
 - [T3 Code Mobile 2.4: 폰에서 로컬 개발 서버 미리보기, 이슈 트래커, 답변 일부 인용](../entries/2026-11.md#t3-code-mobile-24-폰에서-로컬-개발-서버-미리보기-이슈-트래커-답변-일부-인용) (2026-11-27): Claude Code·Codex 같은 에이전트를 한 화면에서 굴리는 T3 Code의 iOS·Android 앱이 2.4로 올라갔다.
 - [Google Workspace MCP 서버 GA와 2027-02-01부터의 'AI 에이전트는 MCP로만' 규칙](../entries/2026-11.md#google-workspace-mcp-서버-ga와-2027-02-01부터의-ai-에이전트는-mcp로만-규칙) (2026-11-26): Google이 11/24 Gmail·Drive·Calendar·Docs 등 Workspace MCP 서버 8개를 정식 출시하면서 API 약관에 부록을 붙여, 2027-02-01부터 AI 에이전트나 하네스가 Workspace에 접근할 때는 이 MCP 서버를 쓰도록 했다(REST 직접 호출은 Standard 쿼터로 묶인다).

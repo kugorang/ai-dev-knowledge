@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 81개, 최신순 / 81 entries, newest first.
+항목 83개, 최신순 / 83 entries, newest first.
 
+- [슬롯바운드 사례: 개발 경험 없는 1인 개발자가 Codex로 만든 스팀 게임과 검증 방식](../entries/2026-11.md#슬롯바운드-사례-개발-경험-없는-1인-개발자가-codex로-만든-스팀-게임과-검증-방식) (2026-11-29): 게임 개발 경험이 없던 1인 개발자가 LÖVE·Lua로 392일 만에 스팀에 낸 오토배틀러 디펜스 게임 슬롯바운드의 제작 과정을 정리한 사례 분석이다.
+- [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.
 - [CLI-Anything·CLI-Hub: 기존 소프트웨어를 에이전트가 쓰는 명령줄로 만들고 레지스트리에서 설치](../entries/2026-11.md#cli-anythingcli-hub-기존-소프트웨어를-에이전트가-쓰는-명령줄로-만들고-레지스트리에서-설치) (2026-11-27): HKUDS의 CLI-Anything은 사람이 쓰는 프로그램을 에이전트가 다룰 수 있는 명령줄 하네스로 만들고, 이미 만들어진 하네스는 CLI-Hub 레지스트리에서 고를 수 있게 한 도구다.
 - [T3 Code Mobile 2.4: 폰에서 로컬 개발 서버 미리보기, 이슈 트래커, 답변 일부 인용](../entries/2026-11.md#t3-code-mobile-24-폰에서-로컬-개발-서버-미리보기-이슈-트래커-답변-일부-인용) (2026-11-27): Claude Code·Codex 같은 에이전트를 한 화면에서 굴리는 T3 Code의 iOS·Android 앱이 2.4로 올라갔다.
 - [OpenAI, GPT-6.2 사용량 과소 계산 수정: 같은 작업에도 플랜 한도가 더 빨리 찬다](../entries/2026-11.md#openai-gpt-62-사용량-과소-계산-수정-같은-작업에도-플랜-한도가-더-빨리-찬다) (2026-11-26): Codex 팀의 Thibault Sottiaux(@thsottiaux)가 GPT-6.2 출시 때 Astra와 Sol 사용량이 실수로 할인 계산되고 있었고 이를 바로잡았다고 밝혔다.

@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 57개, 최신순 / 57 entries, newest first.
+항목 59개, 최신순 / 59 entries, newest first.
 
+- [Claude Code에서 Antigravity CLI로 3시간 만에 옮긴 기록: 기억은 MCP 서버에, 훅은 브리지로 재사용](../entries/2026-11.md#claude-code에서-antigravity-cli로-3시간-만에-옮긴-기록-기억은-mcp-서버에-훅은-브리지로-재사용) (2026-11-28): 11개월 동안 Claude Code에 쌓은 규칙·스킬 62개·MCP 서버·훅을 ~/.claude는 건드리지 않고 Antigravity CLI(Gemini 4 Neon)로 옮긴 작업 기록이다.
+- [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.
 - [Google Workspace MCP 서버 GA와 2027-02-01부터의 'AI 에이전트는 MCP로만' 규칙](../entries/2026-11.md#google-workspace-mcp-서버-ga와-2027-02-01부터의-ai-에이전트는-mcp로만-규칙) (2026-11-26): Google이 11/24 Gmail·Drive·Calendar·Docs 등 Workspace MCP 서버 8개를 정식 출시하면서 API 약관에 부록을 붙여, 2027-02-01부터 AI 에이전트나 하네스가 Workspace에 접근할 때는 이 MCP 서버를 쓰도록 했다(REST 직접 호출은 Standard 쿼터로 묶인다).
 - [Antigravity 플러그인 마켓플레이스: 스킬·MCP·서브에이전트·규칙·훅을 한 패키지로](../entries/2026-11.md#antigravity-플러그인-마켓플레이스-스킬mcp서브에이전트규칙훅을-한-패키지로) (2026-11-26): Google Antigravity에 플러그인 마켓플레이스가 생겨, Agent Plugins Specification을 따르는 플러그인을 마켓플레이스·GitHub 저장소·로컬 폴더에서 설치할 수 있다.
 - [Antigravity의 Modern Web Guidance 스킬로 기존 HTML 폼에 WebMCP 도구 달기](../entries/2026-11.md#antigravity의-modern-web-guidance-스킬로-기존-html-폼에-webmcp-도구-달기) (2026-11-25): Google Antigravity 공식 계정이 Modern Web Guidance 스킬을 써서 프런트엔드를 다시 짜지 않고 기존 HTML 폼에 선언형 WebMCP 도구를 붙이는 방법을 소개했다.
