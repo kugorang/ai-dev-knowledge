@@ -6,8 +6,11 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 58개, 최신순 / 58 entries, newest first.
+항목 61개, 최신순 / 61 entries, newest first.
 
+- [Google Gemini 팀 공식 스킬 demolab: 출처 달린 deep-research와 AI 티 덜 나는 gemini-frontend-design](../entries/2026-11.md#google-gemini-팀-공식-스킬-demolab-출처-달린-deep-research와-ai-티-덜-나는-gemini-frontend-design) (2026-11-30): Google Gemini 팀이 공개한 스킬 저장소 google-gemini/demolab에는 큰 질문을 3~5개 하위 질문으로 나눠 서브에이전트로 병렬 조사하고 1차 출처를 확인해 인용 달린 보고서를 쓰는 deep-research와, 첫 화면 구성·레이아웃·색·타이포·문구·모션까지 지침을 담은 웹 디자인용 gemini-frontend-design이 들어 있다(스크립트 없이 SKILL.md만).
+- [Grok Bot 사용량 아끼기: 긴 코딩은 봇이 직접 하지 말고 Cursor Cloud에 넘기기](../entries/2026-11.md#grok-bot-사용량-아끼기-긴-코딩은-봇이-직접-하지-말고-cursor-cloud에-넘기기) (2026-11-30): Grok Bot에서 사용량을 가장 많이 잡아먹는 건 봇이 직접 오래 코드를 쓰는 작업이므로, 코딩은 Cursor Cloud 에이전트에 넘기라는 팁이다.
+- [Claude Code로 편집 앱 없이 영상 편집하기: 깃허브 저장소 15개를 직접 깔아 보고 고른 5개](../entries/2026-11.md#claude-code로-편집-앱-없이-영상-편집하기-깃허브-저장소-15개를-직접-깔아-보고-고른-5개) (2026-11-30): 영상 편집을 약속하는 인기 저장소 15개를 GPU 없는 2코어 샌드박스에 설치해 Claude에게 무음 구간 자르기·자막·모션 타이틀까지 맡겨 4분 30초 영상을 뽑아 본 후기다.
 - [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.
 - [CLI-Anything·CLI-Hub: 기존 소프트웨어를 에이전트가 쓰는 명령줄로 만들고 레지스트리에서 설치](../entries/2026-11.md#cli-anythingcli-hub-기존-소프트웨어를-에이전트가-쓰는-명령줄로-만들고-레지스트리에서-설치) (2026-11-27): HKUDS의 CLI-Anything은 사람이 쓰는 프로그램을 에이전트가 다룰 수 있는 명령줄 하네스로 만들고, 이미 만들어진 하네스는 CLI-Hub 레지스트리에서 고를 수 있게 한 도구다.
 - [Obsidian 공식 커넥터: Claude Code·Codex·Antigravity·Cursor·Grok Bot·Muse에 같은 노트 볼트 연결](../entries/2026-11.md#obsidian-공식-커넥터-claude-codecodexantigravitycursorgrok-botmuse에-같은-노트-볼트-연결) (2026-11-26): Obsidian이 여러 에이전트에서 같은 볼트를 지식 베이스로 쓰도록 오픈소스 스킬 묶음(obsidianmd/obsidian-skills)을 공식 커넥터로 내놨다.

@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 47개, 최신순 / 47 entries, newest first.
+항목 48개, 최신순 / 48 entries, newest first.
 
+- [Grok Bot 사용량 아끼기: 긴 코딩은 봇이 직접 하지 말고 Cursor Cloud에 넘기기](../entries/2026-11.md#grok-bot-사용량-아끼기-긴-코딩은-봇이-직접-하지-말고-cursor-cloud에-넘기기) (2026-11-30): Grok Bot에서 사용량을 가장 많이 잡아먹는 건 봇이 직접 오래 코드를 쓰는 작업이므로, 코딩은 Cursor Cloud 에이전트에 넘기라는 팁이다.
 - [Obsidian 공식 커넥터: Claude Code·Codex·Antigravity·Cursor·Grok Bot·Muse에 같은 노트 볼트 연결](../entries/2026-11.md#obsidian-공식-커넥터-claude-codecodexantigravitycursorgrok-botmuse에-같은-노트-볼트-연결) (2026-11-26): Obsidian이 여러 에이전트에서 같은 볼트를 지식 베이스로 쓰도록 오픈소스 스킬 묶음(obsidianmd/obsidian-skills)을 공식 커넥터로 내놨다.
 - [Grok Bot을 바깥 루프로, Gemini 4 Neon은 계획만, 빠른 작업자는 단계 실행: 3단 분업 설정](../entries/2026-11.md#grok-bot을-바깥-루프로-gemini-4-neon은-계획만-빠른-작업자는-단계-실행-3단-분업-설정) (2026-11-26): 메인 Grok Bot에 '비서실장' 역할 프롬프트를 넣어 작은 일은 직접 처리하고 여러 단계가 필요한 일만 Gemini 4 Neon에 넘기는 구성이다.
 - [Grok Bot 1.3.0: Slack 봇 간 핸드오프, 조직 도메인 제한, 이메일 초안 Bcc](../entries/2026-11.md#grok-bot-130-slack-봇-간-핸드오프-조직-도메인-제한-이메일-초안-bcc) (2026-11-26): Grok Bot 1.3.0(changelog 기준 11월 24일)이 배포되기 시작했다.

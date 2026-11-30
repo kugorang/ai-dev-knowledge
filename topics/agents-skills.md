@@ -6,8 +6,13 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 244개, 최신순 / 244 entries, newest first.
+항목 249개, 최신순 / 249 entries, newest first.
 
+- [집에 차린 자체 호스팅 '소프트웨어 개발 공장': 프로젝트별 VM에서 이슈 라벨로 Claude Code를 굴리는 구성](../entries/2026-11.md#집에-차린-자체-호스팅-소프트웨어-개발-공장-프로젝트별-vm에서-이슈-라벨로-claude-code를-굴리는-구성) (2026-11-30): 노트북 대신 집의 상시 서버에 VPN으로 붙어 프로젝트마다 VM 하나씩 만들고, 그 안에서 Claude Code 에이전트를 24시간 돌리는 완전 자체 호스팅 구성기다.
+- [Google Gemini 팀 공식 스킬 demolab: 출처 달린 deep-research와 AI 티 덜 나는 gemini-frontend-design](../entries/2026-11.md#google-gemini-팀-공식-스킬-demolab-출처-달린-deep-research와-ai-티-덜-나는-gemini-frontend-design) (2026-11-30): Google Gemini 팀이 공개한 스킬 저장소 google-gemini/demolab에는 큰 질문을 3~5개 하위 질문으로 나눠 서브에이전트로 병렬 조사하고 1차 출처를 확인해 인용 달린 보고서를 쓰는 deep-research와, 첫 화면 구성·레이아웃·색·타이포·문구·모션까지 지침을 담은 웹 디자인용 gemini-frontend-design이 들어 있다(스크립트 없이 SKILL.md만).
+- [Grok Bot 사용량 아끼기: 긴 코딩은 봇이 직접 하지 말고 Cursor Cloud에 넘기기](../entries/2026-11.md#grok-bot-사용량-아끼기-긴-코딩은-봇이-직접-하지-말고-cursor-cloud에-넘기기) (2026-11-30): Grok Bot에서 사용량을 가장 많이 잡아먹는 건 봇이 직접 오래 코드를 쓰는 작업이므로, 코딩은 Cursor Cloud 에이전트에 넘기라는 팁이다.
+- [Claude Code로 편집 앱 없이 영상 편집하기: 깃허브 저장소 15개를 직접 깔아 보고 고른 5개](../entries/2026-11.md#claude-code로-편집-앱-없이-영상-편집하기-깃허브-저장소-15개를-직접-깔아-보고-고른-5개) (2026-11-30): 영상 편집을 약속하는 인기 저장소 15개를 GPU 없는 2코어 샌드박스에 설치해 Claude에게 무음 구간 자르기·자막·모션 타이틀까지 맡겨 4분 30초 영상을 뽑아 본 후기다.
+- [threejs-game-skills: 디렉터 스킬 하나로 Three.js 브라우저 게임을 기획부터 QA까지 맡기는 10종 스킬 팩](../entries/2026-11.md#threejs-game-skills-디렉터-스킬-하나로-threejs-브라우저-게임을-기획부터-qa까지-맡기는-10종-스킬-팩) (2026-11-30): Codex·Claude Code·Antigravity가 함께 쓰는 Three.js 브라우저 게임용 스킬 10개 묶음으로, threejs-game-director 하나만 지목하면 게임플레이·그래픽·VFX·UI·에셋 생성·사운드·디버그·출시 검증 스킬을 단계별로 알아서 불러 쓴다.
 - [Antigravity CLI 1.5.17부터 커스텀 에이전트(--agent) 실행은 할당량을 4배 소모: 기본 에이전트+규칙·스킬로 우회](../entries/2026-11.md#antigravity-cli-1517부터-커스텀-에이전트--agent-실행은-할당량을-4배-소모-기본-에이전트규칙스킬로-우회) (2026-11-29): Antigravity CLI 1.5.17에서 agy acp --agent처럼 커스텀 에이전트로 대화를 돌리면 같은 모델·프롬프트라도 Gemini 5시간·주간 할당량이 1.5.16보다 정확히 4배 빨리 줄어든다는 버그 신고에, Google 측은 의도된 변경이라고 답하고 이슈를 닫았다.
 - [스킬 대신 '작업 하나에 폴더 하나': Claude Code를 프로젝트 폴더 단위 에이전트로 쓰는 방식](../entries/2026-11.md#스킬-대신-작업-하나에-폴더-하나-claude-code를-프로젝트-폴더-단위-에이전트로-쓰는-방식) (2026-11-29): 반복 작업마다 전용 폴더를 만들어 그 폴더에서 Claude Code를 열고 지시만 하는 운영 방식을 공유한 글이다.
 - [geo-seo-claude: 웹사이트를 AI 검색 답변에 인용되게 손보는 Claude Code 스킬](../entries/2026-11.md#geo-seo-claude-웹사이트를-ai-검색-답변에-인용되게-손보는-claude-code-스킬) (2026-11-29): 사이트가 ChatGPT, Claude, Perplexity, Gemini, Google AI 요약 같은 AI 검색 답변에 잘 인용되도록 점검하는 GEO(생성형 검색 최적화) 스킬로, 기존 SEO 기본 점검과 함께 인용 가능성 점수, AI 크롤러 접근, 브랜드 언급, 스키마 마크업을 분석하고 PDF 보고서까지 만든다.

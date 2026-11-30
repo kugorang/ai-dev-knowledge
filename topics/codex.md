@@ -6,8 +6,11 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 84개, 최신순 / 84 entries, newest first.
+항목 87개, 최신순 / 87 entries, newest first.
 
+- [Google Gemini 팀 공식 스킬 demolab: 출처 달린 deep-research와 AI 티 덜 나는 gemini-frontend-design](../entries/2026-11.md#google-gemini-팀-공식-스킬-demolab-출처-달린-deep-research와-ai-티-덜-나는-gemini-frontend-design) (2026-11-30): Google Gemini 팀이 공개한 스킬 저장소 google-gemini/demolab에는 큰 질문을 3~5개 하위 질문으로 나눠 서브에이전트로 병렬 조사하고 1차 출처를 확인해 인용 달린 보고서를 쓰는 deep-research와, 첫 화면 구성·레이아웃·색·타이포·문구·모션까지 지침을 담은 웹 디자인용 gemini-frontend-design이 들어 있다(스크립트 없이 SKILL.md만).
+- [Claude Code로 편집 앱 없이 영상 편집하기: 깃허브 저장소 15개를 직접 깔아 보고 고른 5개](../entries/2026-11.md#claude-code로-편집-앱-없이-영상-편집하기-깃허브-저장소-15개를-직접-깔아-보고-고른-5개) (2026-11-30): 영상 편집을 약속하는 인기 저장소 15개를 GPU 없는 2코어 샌드박스에 설치해 Claude에게 무음 구간 자르기·자막·모션 타이틀까지 맡겨 4분 30초 영상을 뽑아 본 후기다.
+- [threejs-game-skills: 디렉터 스킬 하나로 Three.js 브라우저 게임을 기획부터 QA까지 맡기는 10종 스킬 팩](../entries/2026-11.md#threejs-game-skills-디렉터-스킬-하나로-threejs-브라우저-게임을-기획부터-qa까지-맡기는-10종-스킬-팩) (2026-11-30): Codex·Claude Code·Antigravity가 함께 쓰는 Three.js 브라우저 게임용 스킬 10개 묶음으로, threejs-game-director 하나만 지목하면 게임플레이·그래픽·VFX·UI·에셋 생성·사운드·디버그·출시 검증 스킬을 단계별로 알아서 불러 쓴다.
 - [davidondrej/skills의 4x4 스킬: 작업 전에 질문 16개로 요구사항부터 뽑기](../entries/2026-11.md#davidondrejskills의-4x4-스킬-작업-전에-질문-16개로-요구사항부터-뽑기) (2026-11-29): 에이전트에게 일을 맡기기 전에 열린 질문 4개짜리 묶음을 네 번, 모두 16개 던져 사용자의 결정을 먼저 받아 낸 뒤 그걸로 실행 계획을 짜 주는 4x4 스킬을 소개한 글이다.
 - [슬롯바운드 사례: 개발 경험 없는 1인 개발자가 Codex로 만든 스팀 게임과 검증 방식](../entries/2026-11.md#슬롯바운드-사례-개발-경험-없는-1인-개발자가-codex로-만든-스팀-게임과-검증-방식) (2026-11-29): 게임 개발 경험이 없던 1인 개발자가 LÖVE·Lua로 392일 만에 스팀에 낸 오토배틀러 디펜스 게임 슬롯바운드의 제작 과정을 정리한 사례 분석이다.
 - [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.
