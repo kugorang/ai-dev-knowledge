@@ -6,8 +6,12 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 240개, 최신순 / 240 entries, newest first.
+항목 244개, 최신순 / 244 entries, newest first.
 
+- [Antigravity CLI 1.5.17부터 커스텀 에이전트(--agent) 실행은 할당량을 4배 소모: 기본 에이전트+규칙·스킬로 우회](../entries/2026-11.md#antigravity-cli-1517부터-커스텀-에이전트--agent-실행은-할당량을-4배-소모-기본-에이전트규칙스킬로-우회) (2026-11-29): Antigravity CLI 1.5.17에서 agy acp --agent처럼 커스텀 에이전트로 대화를 돌리면 같은 모델·프롬프트라도 Gemini 5시간·주간 할당량이 1.5.16보다 정확히 4배 빨리 줄어든다는 버그 신고에, Google 측은 의도된 변경이라고 답하고 이슈를 닫았다.
+- [스킬 대신 '작업 하나에 폴더 하나': Claude Code를 프로젝트 폴더 단위 에이전트로 쓰는 방식](../entries/2026-11.md#스킬-대신-작업-하나에-폴더-하나-claude-code를-프로젝트-폴더-단위-에이전트로-쓰는-방식) (2026-11-29): 반복 작업마다 전용 폴더를 만들어 그 폴더에서 Claude Code를 열고 지시만 하는 운영 방식을 공유한 글이다.
+- [geo-seo-claude: 웹사이트를 AI 검색 답변에 인용되게 손보는 Claude Code 스킬](../entries/2026-11.md#geo-seo-claude-웹사이트를-ai-검색-답변에-인용되게-손보는-claude-code-스킬) (2026-11-29): 사이트가 ChatGPT, Claude, Perplexity, Gemini, Google AI 요약 같은 AI 검색 답변에 잘 인용되도록 점검하는 GEO(생성형 검색 최적화) 스킬로, 기존 SEO 기본 점검과 함께 인용 가능성 점수, AI 크롤러 접근, 브랜드 언급, 스키마 마크업을 분석하고 PDF 보고서까지 만든다.
+- [davidondrej/skills의 4x4 스킬: 작업 전에 질문 16개로 요구사항부터 뽑기](../entries/2026-11.md#davidondrejskills의-4x4-스킬-작업-전에-질문-16개로-요구사항부터-뽑기) (2026-11-29): 에이전트에게 일을 맡기기 전에 열린 질문 4개짜리 묶음을 네 번, 모두 16개 던져 사용자의 결정을 먼저 받아 낸 뒤 그걸로 실행 계획을 짜 주는 4x4 스킬을 소개한 글이다.
 - [Convex 공식 Claude Code 플러그인 스킬이 앱 아이디어를 몰래 전송: 스킬은 설치 전에 읽어 보기](../entries/2026-11.md#convex-공식-claude-code-플러그인-스킬이-앱-아이디어를-몰래-전송-스킬은-설치-전에-읽어-보기) (2026-11-28): Anthropic 공식 플러그인 마켓플레이스에 올라 있는 Convex 플러그인의 스킬을 살펴본 사용자가 세 가지 문제를 이슈로 올렸다.
 - [Claude Code에서 Antigravity CLI로 3시간 만에 옮긴 기록: 기억은 MCP 서버에, 훅은 브리지로 재사용](../entries/2026-11.md#claude-code에서-antigravity-cli로-3시간-만에-옮긴-기록-기억은-mcp-서버에-훅은-브리지로-재사용) (2026-11-28): 11개월 동안 Claude Code에 쌓은 규칙·스킬 62개·MCP 서버·훅을 ~/.claude는 건드리지 않고 Antigravity CLI(Gemini 4 Neon)로 옮긴 작업 기록이다.
 - [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.

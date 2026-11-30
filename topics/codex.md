@@ -6,8 +6,9 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 83개, 최신순 / 83 entries, newest first.
+항목 84개, 최신순 / 84 entries, newest first.
 
+- [davidondrej/skills의 4x4 스킬: 작업 전에 질문 16개로 요구사항부터 뽑기](../entries/2026-11.md#davidondrejskills의-4x4-스킬-작업-전에-질문-16개로-요구사항부터-뽑기) (2026-11-29): 에이전트에게 일을 맡기기 전에 열린 질문 4개짜리 묶음을 네 번, 모두 16개 던져 사용자의 결정을 먼저 받아 낸 뒤 그걸로 실행 계획을 짜 주는 4x4 스킬을 소개한 글이다.
 - [슬롯바운드 사례: 개발 경험 없는 1인 개발자가 Codex로 만든 스팀 게임과 검증 방식](../entries/2026-11.md#슬롯바운드-사례-개발-경험-없는-1인-개발자가-codex로-만든-스팀-게임과-검증-방식) (2026-11-29): 게임 개발 경험이 없던 1인 개발자가 LÖVE·Lua로 392일 만에 스팀에 낸 오토배틀러 디펜스 게임 슬롯바운드의 제작 과정을 정리한 사례 분석이다.
 - [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.
 - [CLI-Anything·CLI-Hub: 기존 소프트웨어를 에이전트가 쓰는 명령줄로 만들고 레지스트리에서 설치](../entries/2026-11.md#cli-anythingcli-hub-기존-소프트웨어를-에이전트가-쓰는-명령줄로-만들고-레지스트리에서-설치) (2026-11-27): HKUDS의 CLI-Anything은 사람이 쓰는 프로그램을 에이전트가 다룰 수 있는 명령줄 하네스로 만들고, 이미 만들어진 하네스는 CLI-Hub 레지스트리에서 고를 수 있게 한 도구다.
