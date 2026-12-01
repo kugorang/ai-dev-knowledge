@@ -6,8 +6,12 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 61개, 최신순 / 61 entries, newest first.
+항목 65개, 최신순 / 65 entries, newest first.
 
+- [Antigravity 이용 약관 개정: 다른 에이전트에서 서브에이전트·헤드리스 CLI로 부르는 것은 허용, 위반 시 Antigravity만 정지](../entries/2026-12.md#antigravity-이용-약관-개정-다른-에이전트에서-서브에이전트헤드리스-cli로-부르는-것은-허용-위반-시-antigravity만-정지) (2026-12-01): 계정 정지 사례가 퍼진 뒤 Google이 Antigravity 추가 약관을 고쳐, 수정하지 않은 Antigravity를 지원되는 방식으로 쓰는 것, 즉 Claude Code·Codex 같은 다른 하네스에서 도구나 서브에이전트로 부르기, Antigravity CLI 헤드리스 모드(agy -p), Agent Client Protocol로 다른 UI에 감싸기, 커스텀 에이전트·MCP·스킬·규칙·훅·플러그인으로 확장하기를 명시적으로 허용했다.
+- [Tripo Studio MCP가 Antigravity·Gemini CLI도 지원: 에이전트에서 3D 모델 생성·리깅·애니메이션까지](../entries/2026-12.md#tripo-studio-mcp가-antigravitygemini-cli도-지원-에이전트에서-3d-모델-생성리깅애니메이션까지) (2026-12-01): Tripo의 공식 MCP 서버인 Tripo Studio MCP가 Codex·Claude Code·Cursor에 이어 Antigravity와 Gemini CLI도 지원하게 됐다.
+- [Google AI Pro 구독자가 Claude Code·Codex에 붙일 수 있는 Google 공식 도구 4가지: Colab MCP·Gemini API 크레딧·gemini-api-cli·Gemini Notebook MCP](../entries/2026-12.md#google-ai-pro-구독자가-claude-codecodex에-붙일-수-있는-google-공식-도구-4가지-colab-mcpgemini-api-크레딧gemini-api-cligemini-notebook-mcp) (2026-12-01): Colab 공식 원격 MCP 서버(https://colaboratory.googleapis.com/mcp)를 연결하면 에이전트가 list_runtime_specs로 쓸 수 있는 GPU를 고르고 create_runtime·execute_code로 코드를 돌린 뒤 런타임을 정리할 수 있어, 구독에 포함된 Colab 컴퓨팅 단위를 코딩 에이전트에서 바로 쓴다.
+- [Claude Code·Codex·Cursor·Antigravity의 규칙·스킬·MCP를 한 곳에서 관리하는 심볼릭 링크 구성](../entries/2026-12.md#claude-codecodexcursorantigravity의-규칙스킬mcp를-한-곳에서-관리하는-심볼릭-링크-구성) (2026-12-01): 규칙은 git 저장소에 둔 AGENTS.md 하나를 원본으로 삼고, 여러 번 돌려도 결과가 같은 설치 스크립트로 Claude Code에는 CLAUDE.md, Codex·Antigravity에는 AGENTS.md로 각 설정 위치에 심볼릭 링크를 건다.
 - [Gemini API 문서가 AI Studio로 이전: 모든 페이지 .md·llms.txt 제공으로 코딩 에이전트가 바로 읽게](../entries/2026-12.md#gemini-api-문서가-ai-studio로-이전-모든-페이지-mdllmstxt-제공으로-코딩-에이전트가-바로-읽게) (2026-12-01): Google AI Studio가 Gemini API 문서 전체를 aistudio.google.com/docs로 옮기고, 가이드 옆에 전체 API 레퍼런스와 OpenAPI 스펙을 두었다.
 - [Cursor가 Grok Build로 개명: 새 Agents Window 오픈 베타, TUI에서 Claude Code 설정·세션 가져오기](../entries/2026-12.md#cursor가-grok-build로-개명-새-agents-window-오픈-베타-tui에서-claude-code-설정세션-가져오기) (2026-12-01): SpaceXSI가 Cursor 데스크톱 앱을 Grok Build로 이름을 바꾸고 VS Code 내부 구조에서 떼어 다시 짠 Agents Window를 오픈 베타로 냈는데(3배 빠른 반응, 적은 메모리, 웹 버전도 같은 기반), 기존 IDE 기능·에이전트 세션·서드파티 모델은 그대로 유지된다.
 - [Claude Code에서 Antigravity CLI로 3시간 만에 옮긴 기록: 기억은 MCP 서버에, 훅은 브리지로 재사용](../entries/2026-11.md#claude-code에서-antigravity-cli로-3시간-만에-옮긴-기록-기억은-mcp-서버에-훅은-브리지로-재사용) (2026-11-28): 11개월 동안 Claude Code에 쌓은 규칙·스킬 62개·MCP 서버·훅을 ~/.claude는 건드리지 않고 Antigravity CLI(Gemini 4 Neon)로 옮긴 작업 기록이다.

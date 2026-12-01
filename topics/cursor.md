@@ -6,8 +6,10 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 64개, 최신순 / 64 entries, newest first.
+항목 66개, 최신순 / 66 entries, newest first.
 
+- [Tripo Studio MCP가 Antigravity·Gemini CLI도 지원: 에이전트에서 3D 모델 생성·리깅·애니메이션까지](../entries/2026-12.md#tripo-studio-mcp가-antigravitygemini-cli도-지원-에이전트에서-3d-모델-생성리깅애니메이션까지) (2026-12-01): Tripo의 공식 MCP 서버인 Tripo Studio MCP가 Codex·Claude Code·Cursor에 이어 Antigravity와 Gemini CLI도 지원하게 됐다.
+- [Claude Code·Codex·Cursor·Antigravity의 규칙·스킬·MCP를 한 곳에서 관리하는 심볼릭 링크 구성](../entries/2026-12.md#claude-codecodexcursorantigravity의-규칙스킬mcp를-한-곳에서-관리하는-심볼릭-링크-구성) (2026-12-01): 규칙은 git 저장소에 둔 AGENTS.md 하나를 원본으로 삼고, 여러 번 돌려도 결과가 같은 설치 스크립트로 Claude Code에는 CLAUDE.md, Codex·Antigravity에는 AGENTS.md로 각 설정 위치에 심볼릭 링크를 건다.
 - [Gemini API 문서가 AI Studio로 이전: 모든 페이지 .md·llms.txt 제공으로 코딩 에이전트가 바로 읽게](../entries/2026-12.md#gemini-api-문서가-ai-studio로-이전-모든-페이지-mdllmstxt-제공으로-코딩-에이전트가-바로-읽게) (2026-12-01): Google AI Studio가 Gemini API 문서 전체를 aistudio.google.com/docs로 옮기고, 가이드 옆에 전체 API 레퍼런스와 OpenAPI 스펙을 두었다.
 - [Cursor가 Grok Build로 개명: 새 Agents Window 오픈 베타, TUI에서 Claude Code 설정·세션 가져오기](../entries/2026-12.md#cursor가-grok-build로-개명-새-agents-window-오픈-베타-tui에서-claude-code-설정세션-가져오기) (2026-12-01): SpaceXSI가 Cursor 데스크톱 앱을 Grok Build로 이름을 바꾸고 VS Code 내부 구조에서 떼어 다시 짠 Agents Window를 오픈 베타로 냈는데(3배 빠른 반응, 적은 메모리, 웹 버전도 같은 기반), 기존 IDE 기능·에이전트 세션·서드파티 모델은 그대로 유지된다.
 - [wandr: Claude Code·Codex·Antigravity 세션을 휴대폰 채팅 앱으로 이어서 조종하는 로컬 UI](../entries/2026-11.md#wandr-claude-codecodexantigravity-세션을-휴대폰-채팅-앱으로-이어서-조종하는-로컬-ui) (2026-11-30): 내 컴퓨터에 깔린 코딩 에이전트(Claude Code가 가장 많이 검증됐고 Codex·Antigravity 지원, Pi·Gemini CLI 등 ACP 에이전트는 실험적)를 하나의 채팅 화면으로 묶는 MIT 오픈소스 도구로, 에이전트는 계속 내 컴퓨터에서 돌고 휴대폰은 화면 역할만 한다.
