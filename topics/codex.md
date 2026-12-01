@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 87개, 최신순 / 87 entries, newest first.
+항목 89개, 최신순 / 89 entries, newest first.
 
+- [Cursor가 Grok Build로 개명: 새 Agents Window 오픈 베타, TUI에서 Claude Code 설정·세션 가져오기](../entries/2026-12.md#cursor가-grok-build로-개명-새-agents-window-오픈-베타-tui에서-claude-code-설정세션-가져오기) (2026-12-01): SpaceXSI가 Cursor 데스크톱 앱을 Grok Build로 이름을 바꾸고 VS Code 내부 구조에서 떼어 다시 짠 Agents Window를 오픈 베타로 냈는데(3배 빠른 반응, 적은 메모리, 웹 버전도 같은 기반), 기존 IDE 기능·에이전트 세션·서드파티 모델은 그대로 유지된다.
+- [wandr: Claude Code·Codex·Antigravity 세션을 휴대폰 채팅 앱으로 이어서 조종하는 로컬 UI](../entries/2026-11.md#wandr-claude-codecodexantigravity-세션을-휴대폰-채팅-앱으로-이어서-조종하는-로컬-ui) (2026-11-30): 내 컴퓨터에 깔린 코딩 에이전트(Claude Code가 가장 많이 검증됐고 Codex·Antigravity 지원, Pi·Gemini CLI 등 ACP 에이전트는 실험적)를 하나의 채팅 화면으로 묶는 MIT 오픈소스 도구로, 에이전트는 계속 내 컴퓨터에서 돌고 휴대폰은 화면 역할만 한다.
 - [Google Gemini 팀 공식 스킬 demolab: 출처 달린 deep-research와 AI 티 덜 나는 gemini-frontend-design](../entries/2026-11.md#google-gemini-팀-공식-스킬-demolab-출처-달린-deep-research와-ai-티-덜-나는-gemini-frontend-design) (2026-11-30): Google Gemini 팀이 공개한 스킬 저장소 google-gemini/demolab에는 큰 질문을 3~5개 하위 질문으로 나눠 서브에이전트로 병렬 조사하고 1차 출처를 확인해 인용 달린 보고서를 쓰는 deep-research와, 첫 화면 구성·레이아웃·색·타이포·문구·모션까지 지침을 담은 웹 디자인용 gemini-frontend-design이 들어 있다(스크립트 없이 SKILL.md만).
 - [Claude Code로 편집 앱 없이 영상 편집하기: 깃허브 저장소 15개를 직접 깔아 보고 고른 5개](../entries/2026-11.md#claude-code로-편집-앱-없이-영상-편집하기-깃허브-저장소-15개를-직접-깔아-보고-고른-5개) (2026-11-30): 영상 편집을 약속하는 인기 저장소 15개를 GPU 없는 2코어 샌드박스에 설치해 Claude에게 무음 구간 자르기·자막·모션 타이틀까지 맡겨 4분 30초 영상을 뽑아 본 후기다.
 - [threejs-game-skills: 디렉터 스킬 하나로 Three.js 브라우저 게임을 기획부터 QA까지 맡기는 10종 스킬 팩](../entries/2026-11.md#threejs-game-skills-디렉터-스킬-하나로-threejs-브라우저-게임을-기획부터-qa까지-맡기는-10종-스킬-팩) (2026-11-30): Codex·Claude Code·Antigravity가 함께 쓰는 Three.js 브라우저 게임용 스킬 10개 묶음으로, threejs-game-director 하나만 지목하면 게임플레이·그래픽·VFX·UI·에셋 생성·사운드·디버그·출시 검증 스킬을 단계별로 알아서 불러 쓴다.

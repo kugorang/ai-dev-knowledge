@@ -6,19 +6,19 @@
 
 Indexes of `entries/` grouped by tool and by theme. One entry can appear on several pages.
 
-전체 항목 / Total entries: 342
+전체 항목 / Total entries: 345
 
 ## 도구별 (By tool)
 
-- [Claude Code](claude-code.md): 159
-- [Codex](codex.md): 87
-- [Cursor](cursor.md): 61
+- [Claude Code](claude-code.md): 162
+- [Codex](codex.md): 89
+- [Cursor](cursor.md): 64
 - [ChatGPT / OpenAI](chatgpt.md): 23
-- [Grok Bot](grok-bot.md): 48
+- [Grok Bot](grok-bot.md): 49
 
 ## 주제별 (By theme)
 
-- [MCP (Model Context Protocol)](mcp.md): 59
-- [에이전트·스킬 (Agents & Skills)](agents-skills.md): 249
+- [MCP (Model Context Protocol)](mcp.md): 61
+- [에이전트·스킬 (Agents & Skills)](agents-skills.md): 252
 - [게임·Unity (Game Dev & Unity)](game-unity.md): 39
 - [아트·영상 (Art, 3D & Video)](art.md): 42

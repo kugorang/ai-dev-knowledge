@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 59개, 최신순 / 59 entries, newest first.
+항목 61개, 최신순 / 61 entries, newest first.
 
+- [Gemini API 문서가 AI Studio로 이전: 모든 페이지 .md·llms.txt 제공으로 코딩 에이전트가 바로 읽게](../entries/2026-12.md#gemini-api-문서가-ai-studio로-이전-모든-페이지-mdllmstxt-제공으로-코딩-에이전트가-바로-읽게) (2026-12-01): Google AI Studio가 Gemini API 문서 전체를 aistudio.google.com/docs로 옮기고, 가이드 옆에 전체 API 레퍼런스와 OpenAPI 스펙을 두었다.
+- [Cursor가 Grok Build로 개명: 새 Agents Window 오픈 베타, TUI에서 Claude Code 설정·세션 가져오기](../entries/2026-12.md#cursor가-grok-build로-개명-새-agents-window-오픈-베타-tui에서-claude-code-설정세션-가져오기) (2026-12-01): SpaceXSI가 Cursor 데스크톱 앱을 Grok Build로 이름을 바꾸고 VS Code 내부 구조에서 떼어 다시 짠 Agents Window를 오픈 베타로 냈는데(3배 빠른 반응, 적은 메모리, 웹 버전도 같은 기반), 기존 IDE 기능·에이전트 세션·서드파티 모델은 그대로 유지된다.
 - [Claude Code에서 Antigravity CLI로 3시간 만에 옮긴 기록: 기억은 MCP 서버에, 훅은 브리지로 재사용](../entries/2026-11.md#claude-code에서-antigravity-cli로-3시간-만에-옮긴-기록-기억은-mcp-서버에-훅은-브리지로-재사용) (2026-11-28): 11개월 동안 Claude Code에 쌓은 규칙·스킬 62개·MCP 서버·훅을 ~/.claude는 건드리지 않고 Antigravity CLI(Gemini 4 Neon)로 옮긴 작업 기록이다.
 - [agent-sync 등 4종: Claude Code·Codex·Cursor·Gemini CLI·Antigravity의 스킬·MCP 설정을 한 번에 맞추는 오픈소스](../entries/2026-11.md#agent-sync-등-4종-claude-codecodexcursorgemini-cliantigravity의-스킬mcp-설정을-한-번에-맞추는-오픈소스) (2026-11-28): 여러 코딩 에이전트를 함께 쓸 때 스킬·MCP·규칙을 도구마다 따로 설치하는 번거로움을 줄이는 오픈소스 네 가지를 묶어 소개한 글이다.
 - [Google Workspace MCP 서버 GA와 2027-02-01부터의 'AI 에이전트는 MCP로만' 규칙](../entries/2026-11.md#google-workspace-mcp-서버-ga와-2027-02-01부터의-ai-에이전트는-mcp로만-규칙) (2026-11-26): Google이 11/24 Gmail·Drive·Calendar·Docs 등 Workspace MCP 서버 8개를 정식 출시하면서 API 약관에 부록을 붙여, 2027-02-01부터 AI 에이전트나 하네스가 Workspace에 접근할 때는 이 MCP 서버를 쓰도록 했다(REST 직접 호출은 Standard 쿼터로 묶인다).

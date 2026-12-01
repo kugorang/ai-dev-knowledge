@@ -6,8 +6,11 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 249개, 최신순 / 249 entries, newest first.
+항목 252개, 최신순 / 252 entries, newest first.
 
+- [Gemini API 문서가 AI Studio로 이전: 모든 페이지 .md·llms.txt 제공으로 코딩 에이전트가 바로 읽게](../entries/2026-12.md#gemini-api-문서가-ai-studio로-이전-모든-페이지-mdllmstxt-제공으로-코딩-에이전트가-바로-읽게) (2026-12-01): Google AI Studio가 Gemini API 문서 전체를 aistudio.google.com/docs로 옮기고, 가이드 옆에 전체 API 레퍼런스와 OpenAPI 스펙을 두었다.
+- [Cursor가 Grok Build로 개명: 새 Agents Window 오픈 베타, TUI에서 Claude Code 설정·세션 가져오기](../entries/2026-12.md#cursor가-grok-build로-개명-새-agents-window-오픈-베타-tui에서-claude-code-설정세션-가져오기) (2026-12-01): SpaceXSI가 Cursor 데스크톱 앱을 Grok Build로 이름을 바꾸고 VS Code 내부 구조에서 떼어 다시 짠 Agents Window를 오픈 베타로 냈는데(3배 빠른 반응, 적은 메모리, 웹 버전도 같은 기반), 기존 IDE 기능·에이전트 세션·서드파티 모델은 그대로 유지된다.
+- [wandr: Claude Code·Codex·Antigravity 세션을 휴대폰 채팅 앱으로 이어서 조종하는 로컬 UI](../entries/2026-11.md#wandr-claude-codecodexantigravity-세션을-휴대폰-채팅-앱으로-이어서-조종하는-로컬-ui) (2026-11-30): 내 컴퓨터에 깔린 코딩 에이전트(Claude Code가 가장 많이 검증됐고 Codex·Antigravity 지원, Pi·Gemini CLI 등 ACP 에이전트는 실험적)를 하나의 채팅 화면으로 묶는 MIT 오픈소스 도구로, 에이전트는 계속 내 컴퓨터에서 돌고 휴대폰은 화면 역할만 한다.
 - [집에 차린 자체 호스팅 '소프트웨어 개발 공장': 프로젝트별 VM에서 이슈 라벨로 Claude Code를 굴리는 구성](../entries/2026-11.md#집에-차린-자체-호스팅-소프트웨어-개발-공장-프로젝트별-vm에서-이슈-라벨로-claude-code를-굴리는-구성) (2026-11-30): 노트북 대신 집의 상시 서버에 VPN으로 붙어 프로젝트마다 VM 하나씩 만들고, 그 안에서 Claude Code 에이전트를 24시간 돌리는 완전 자체 호스팅 구성기다.
 - [Google Gemini 팀 공식 스킬 demolab: 출처 달린 deep-research와 AI 티 덜 나는 gemini-frontend-design](../entries/2026-11.md#google-gemini-팀-공식-스킬-demolab-출처-달린-deep-research와-ai-티-덜-나는-gemini-frontend-design) (2026-11-30): Google Gemini 팀이 공개한 스킬 저장소 google-gemini/demolab에는 큰 질문을 3~5개 하위 질문으로 나눠 서브에이전트로 병렬 조사하고 1차 출처를 확인해 인용 달린 보고서를 쓰는 deep-research와, 첫 화면 구성·레이아웃·색·타이포·문구·모션까지 지침을 담은 웹 디자인용 gemini-frontend-design이 들어 있다(스크립트 없이 SKILL.md만).
 - [Grok Bot 사용량 아끼기: 긴 코딩은 봇이 직접 하지 말고 Cursor Cloud에 넘기기](../entries/2026-11.md#grok-bot-사용량-아끼기-긴-코딩은-봇이-직접-하지-말고-cursor-cloud에-넘기기) (2026-11-30): Grok Bot에서 사용량을 가장 많이 잡아먹는 건 봇이 직접 오래 코드를 쓰는 작업이므로, 코딩은 Cursor Cloud 에이전트에 넘기라는 팁이다.
