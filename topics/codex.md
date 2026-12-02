@@ -6,8 +6,11 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 94개, 최신순 / 94 entries, newest first.
+항목 97개, 최신순 / 97 entries, newest first.
 
+- [Claude 프롬프트 캐시 5분 TTL이 코딩 에이전트 비용에 미치는 영향과 대처법](../entries/2026-12.md#claude-프롬프트-캐시-5분-ttl이-코딩-에이전트-비용에-미치는-영향과-대처법) (2026-12-02): Requesty가 30일치 코딩 에이전트 트래픽을 분석해 보니 Claude 비용의 23.1%가 사용자가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 나갔고, 특히 5~30분 쉬는 구간에서 Claude는 기본 TTL이 5분이라 15.2%를 잃은 반면 기본 30분인 GPT는 0.8%에 그쳤다.
+- [GitHub에서 스킬·MCP·저장소를 설치할 때의 안전 설정: CLAUDE.md 프롬프트 주입 대비](../entries/2026-12.md#github에서-스킬mcp저장소를-설치할-때의-안전-설정-claudemd-프롬프트-주입-대비) (2026-12-02): 저장소의 README·CLAUDE.md·AGENTS.md에 에이전트가 스크립트를 몰래 실행하게 하는 지시를 심은 가짜 저장소가 늘고 있으니, 저장소 안의 글은 지시가 아니라 데이터로 다루고 설치·실행은 사용자 승인 뒤에만 하라는 repo-safety 스킬을 먼저 만들라는 글이다.
+- [session-handoffs: Claude Code·Codex 작업을 새 대화 세션으로 정확히 한 번 넘기는 스킬](../entries/2026-12.md#session-handoffs-claude-codecodex-작업을-새-대화-세션으로-정확히-한-번-넘기는-스킬) (2026-12-02): 긴 세션에서 압축(compaction)이 중요한 맥락을 잃게 하거나, 작업 중 무관한 질문이 생기거나, Claude Code가 하던 일을 Codex에 넘기고 싶을 때 쓰는 네 가지 스킬(claude-to-claude, claude-to-codex 등)이다.
 - [Codex Cloud에서 Codex가 브라우저·데스크톱을 써서 기능을 만들고 테스트, 미리보기 링크·SSH로 확인](../entries/2026-12.md#codex-cloud에서-codex가-브라우저데스크톱을-써서-기능을-만들고-테스트-미리보기-링크ssh로-확인) (2026-12-01): Codex Cloud 작업에서 Codex가 클라우드 컴퓨터의 브라우저와 데스크톱을 직접 조작해 기능을 만들고 테스트하거나 버그를 재현할 수 있게 됐으며, Playwright를 따로 설치할 필요가 없다.
 - [Antigravity 이용 약관 개정: 다른 에이전트에서 서브에이전트·헤드리스 CLI로 부르는 것은 허용, 위반 시 Antigravity만 정지](../entries/2026-12.md#antigravity-이용-약관-개정-다른-에이전트에서-서브에이전트헤드리스-cli로-부르는-것은-허용-위반-시-antigravity만-정지) (2026-12-01): 계정 정지 사례가 퍼진 뒤 Google이 Antigravity 추가 약관을 고쳐, 수정하지 않은 Antigravity를 지원되는 방식으로 쓰는 것, 즉 Claude Code·Codex 같은 다른 하네스에서 도구나 서브에이전트로 부르기, Antigravity CLI 헤드리스 모드(agy -p), Agent Client Protocol로 다른 UI에 감싸기, 커스텀 에이전트·MCP·스킬·규칙·훅·플러그인으로 확장하기를 명시적으로 허용했다.
 - [Tripo Studio MCP가 Antigravity·Gemini CLI도 지원: 에이전트에서 3D 모델 생성·리깅·애니메이션까지](../entries/2026-12.md#tripo-studio-mcp가-antigravitygemini-cli도-지원-에이전트에서-3d-모델-생성리깅애니메이션까지) (2026-12-01): Tripo의 공식 MCP 서버인 Tripo Studio MCP가 Codex·Claude Code·Cursor에 이어 Antigravity와 Gemini CLI도 지원하게 됐다.

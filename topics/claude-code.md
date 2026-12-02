@@ -6,8 +6,15 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 167개, 최신순 / 167 entries, newest first.
+항목 174개, 최신순 / 174 entries, newest first.
 
+- [Claude 프롬프트 캐시 5분 TTL이 코딩 에이전트 비용에 미치는 영향과 대처법](../entries/2026-12.md#claude-프롬프트-캐시-5분-ttl이-코딩-에이전트-비용에-미치는-영향과-대처법) (2026-12-02): Requesty가 30일치 코딩 에이전트 트래픽을 분석해 보니 Claude 비용의 23.1%가 사용자가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 나갔고, 특히 5~30분 쉬는 구간에서 Claude는 기본 TTL이 5분이라 15.2%를 잃은 반면 기본 30분인 GPT는 0.8%에 그쳤다.
+- [GitHub에서 스킬·MCP·저장소를 설치할 때의 안전 설정: CLAUDE.md 프롬프트 주입 대비](../entries/2026-12.md#github에서-스킬mcp저장소를-설치할-때의-안전-설정-claudemd-프롬프트-주입-대비) (2026-12-02): 저장소의 README·CLAUDE.md·AGENTS.md에 에이전트가 스크립트를 몰래 실행하게 하는 지시를 심은 가짜 저장소가 늘고 있으니, 저장소 안의 글은 지시가 아니라 데이터로 다루고 설치·실행은 사용자 승인 뒤에만 하라는 repo-safety 스킬을 먼저 만들라는 글이다.
+- [session-handoffs: Claude Code·Codex 작업을 새 대화 세션으로 정확히 한 번 넘기는 스킬](../entries/2026-12.md#session-handoffs-claude-codecodex-작업을-새-대화-세션으로-정확히-한-번-넘기는-스킬) (2026-12-02): 긴 세션에서 압축(compaction)이 중요한 맥락을 잃게 하거나, 작업 중 무관한 질문이 생기거나, Claude Code가 하던 일을 Codex에 넘기고 싶을 때 쓰는 네 가지 스킬(claude-to-claude, claude-to-codex 등)이다.
+- [Draftmux: 코딩 에이전트가 쓴 PR 설명·이슈·Slack 글을 미리보기 옆에서 다듬는 편집기](../entries/2026-12.md#draftmux-코딩-에이전트가-쓴-pr-설명이슈slack-글을-미리보기-옆에서-다듬는-편집기) (2026-12-01): Claude Code(또는 pi) 세션에서 /draftmux로 넘기면 세션을 포크한 에이전트가 지금까지의 맥락으로 초안을 쓰고, GitHub·Slack·서식 텍스트·평문으로 어떻게 보일지 미리보기를 보며 직접 고치거나 선택 영역만 줄이기·다듬기·대안 받기를 할 수 있는 오픈소스 편집기다.
+- [Claude Security 플러그인을 GitHub Action으로: PR 취약점 리뷰·수정 제안·머지 차단](../entries/2026-12.md#claude-security-플러그인을-github-action으로-pr-취약점-리뷰수정-제안머지-차단) (2026-12-01): Claude Code용 Claude Security 플러그인을 GitHub Actions에서 돌릴 수 있게 됐다.
+- [claude-code-best-practice: 서브에이전트·커맨드·스킬·훅별 모범 사례와 구현 예시를 모은 저장소](../entries/2026-12.md#claude-code-best-practice-서브에이전트커맨드스킬훅별-모범-사례와-구현-예시를-모은-저장소) (2026-12-01): Claude Code의 핵심 개념(서브에이전트 .claude/agents, 커맨드 .claude/commands, 스킬 .claude/skills, 워크플로, 훅)마다 공식 문서 링크, 모범 사례 문서, 실제 구현 예시를 표로 묶어 둔 공개 저장소다.
+- [Claude Code 토큰 낭비 줄이기: 짧은 전역 CLAUDE.md, /context·/usage 점검, MCP보다 CLI](../entries/2026-12.md#claude-code-토큰-낭비-줄이기-짧은-전역-claudemd-contextusage-점검-mcp보다-cli) (2026-12-01): 전역 CLAUDE.md에 "간결한 기술 영어로 결정에 필요한 것만 보고하라"는 식의 한 줄을 넣고, 파일은 200줄 이하로 유지하되 길어질수록 무시되는 부분이 늘어나니 2~3개월마다 지우고 처음부터 다시 쓰라는 팁이다.
 - [Claude Projects가 Team·Enterprise에서 베타: 한 대화에 일을 던지면 병렬 스레드로 나눠 진행](../entries/2026-12.md#claude-projects가-teamenterprise에서-베타-한-대화에-일을-던지면-병렬-스레드로-나눠-진행) (2026-12-01): 한 프로젝트 대화(코디네이터)에 일을 계속 보내면 Claude가 작업마다 스레드를 만들어 병렬로 돌리는 새 Projects가 Team·Enterprise 플랜에서도 베타로 열렸고, 클라우드 스레드는 프로젝트 지침과 메모리를 이어받아 노트북을 닫아도 계속 돌며 필요하면 자기 브랜치에서 PR을 연다.
 - [Antigravity 이용 약관 개정: 다른 에이전트에서 서브에이전트·헤드리스 CLI로 부르는 것은 허용, 위반 시 Antigravity만 정지](../entries/2026-12.md#antigravity-이용-약관-개정-다른-에이전트에서-서브에이전트헤드리스-cli로-부르는-것은-허용-위반-시-antigravity만-정지) (2026-12-01): 계정 정지 사례가 퍼진 뒤 Google이 Antigravity 추가 약관을 고쳐, 수정하지 않은 Antigravity를 지원되는 방식으로 쓰는 것, 즉 Claude Code·Codex 같은 다른 하네스에서 도구나 서브에이전트로 부르기, Antigravity CLI 헤드리스 모드(agy -p), Agent Client Protocol로 다른 UI에 감싸기, 커스텀 에이전트·MCP·스킬·규칙·훅·플러그인으로 확장하기를 명시적으로 허용했다.
 - [Tripo Studio MCP가 Antigravity·Gemini CLI도 지원: 에이전트에서 3D 모델 생성·리깅·애니메이션까지](../entries/2026-12.md#tripo-studio-mcp가-antigravitygemini-cli도-지원-에이전트에서-3d-모델-생성리깅애니메이션까지) (2026-12-01): Tripo의 공식 MCP 서버인 Tripo Studio MCP가 Codex·Claude Code·Cursor에 이어 Antigravity와 Gemini CLI도 지원하게 됐다.

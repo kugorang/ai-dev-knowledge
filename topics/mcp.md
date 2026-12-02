@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 65개, 최신순 / 65 entries, newest first.
+항목 67개, 최신순 / 67 entries, newest first.
 
+- [GitHub에서 스킬·MCP·저장소를 설치할 때의 안전 설정: CLAUDE.md 프롬프트 주입 대비](../entries/2026-12.md#github에서-스킬mcp저장소를-설치할-때의-안전-설정-claudemd-프롬프트-주입-대비) (2026-12-02): 저장소의 README·CLAUDE.md·AGENTS.md에 에이전트가 스크립트를 몰래 실행하게 하는 지시를 심은 가짜 저장소가 늘고 있으니, 저장소 안의 글은 지시가 아니라 데이터로 다루고 설치·실행은 사용자 승인 뒤에만 하라는 repo-safety 스킬을 먼저 만들라는 글이다.
+- [Claude Code 토큰 낭비 줄이기: 짧은 전역 CLAUDE.md, /context·/usage 점검, MCP보다 CLI](../entries/2026-12.md#claude-code-토큰-낭비-줄이기-짧은-전역-claudemd-contextusage-점검-mcp보다-cli) (2026-12-01): 전역 CLAUDE.md에 "간결한 기술 영어로 결정에 필요한 것만 보고하라"는 식의 한 줄을 넣고, 파일은 200줄 이하로 유지하되 길어질수록 무시되는 부분이 늘어나니 2~3개월마다 지우고 처음부터 다시 쓰라는 팁이다.
 - [Antigravity 이용 약관 개정: 다른 에이전트에서 서브에이전트·헤드리스 CLI로 부르는 것은 허용, 위반 시 Antigravity만 정지](../entries/2026-12.md#antigravity-이용-약관-개정-다른-에이전트에서-서브에이전트헤드리스-cli로-부르는-것은-허용-위반-시-antigravity만-정지) (2026-12-01): 계정 정지 사례가 퍼진 뒤 Google이 Antigravity 추가 약관을 고쳐, 수정하지 않은 Antigravity를 지원되는 방식으로 쓰는 것, 즉 Claude Code·Codex 같은 다른 하네스에서 도구나 서브에이전트로 부르기, Antigravity CLI 헤드리스 모드(agy -p), Agent Client Protocol로 다른 UI에 감싸기, 커스텀 에이전트·MCP·스킬·규칙·훅·플러그인으로 확장하기를 명시적으로 허용했다.
 - [Tripo Studio MCP가 Antigravity·Gemini CLI도 지원: 에이전트에서 3D 모델 생성·리깅·애니메이션까지](../entries/2026-12.md#tripo-studio-mcp가-antigravitygemini-cli도-지원-에이전트에서-3d-모델-생성리깅애니메이션까지) (2026-12-01): Tripo의 공식 MCP 서버인 Tripo Studio MCP가 Codex·Claude Code·Cursor에 이어 Antigravity와 Gemini CLI도 지원하게 됐다.
 - [Google AI Pro 구독자가 Claude Code·Codex에 붙일 수 있는 Google 공식 도구 4가지: Colab MCP·Gemini API 크레딧·gemini-api-cli·Gemini Notebook MCP](../entries/2026-12.md#google-ai-pro-구독자가-claude-codecodex에-붙일-수-있는-google-공식-도구-4가지-colab-mcpgemini-api-크레딧gemini-api-cligemini-notebook-mcp) (2026-12-01): Colab 공식 원격 MCP 서버(https://colaboratory.googleapis.com/mcp)를 연결하면 에이전트가 list_runtime_specs로 쓸 수 있는 GPU를 고르고 create_runtime·execute_code로 코드를 돌린 뒤 런타임을 정리할 수 있어, 구독에 포함된 Colab 컴퓨팅 단위를 코딩 에이전트에서 바로 쓴다.
