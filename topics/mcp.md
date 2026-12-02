@@ -6,8 +6,11 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 67개, 최신순 / 67 entries, newest first.
+항목 70개, 최신순 / 70 entries, newest first.
 
+- [Grok Bot + Orca: 로컬 Orca를 MCP로 붙여 Claude Code·Codex·Antigravity에 코딩 작업 나눠 맡기기](../entries/2026-12.md#grok-bot--orca-로컬-orca를-mcp로-붙여-claude-codecodexantigravity에-코딩-작업-나눠-맡기기) (2026-12-02): 로컬 에이전트 조율 도구 Orca를 설치한 컴퓨터에서 Claude·Codex·Grok·Antigravity에 로그인해 두고, 읽기 전용 작은 작업으로 먼저 동작을 확인한 뒤 orca-mcp와 터널로 Orca를 외부에 노출해 Grok Bot에 "add a custom mcp server called orca at <URL>"처럼 custom mcp server라고 명시해 추가하는 구성이다.
+- [에이전트가 잘 쓰는 MCP 서버 만들기: 필드 별칭, 느슨한 입력, 결정적 값은 헤더에서, 복구 가능한 오류 메시지](../entries/2026-12.md#에이전트가-잘-쓰는-mcp-서버-만들기-필드-별칭-느슨한-입력-결정적-값은-헤더에서-복구-가능한-오류-메시지) (2026-12-02): MCP 서버 분석 도구를 반년 넘게 운영한 개발자가 정리한 교훈이다.
+- [Scenario for Blender: Claude Code가 MCP로 Blender 안에서 3D 모델·리깅·PBR 재질·카메라·사운드까지 만드는 오픈소스 플러그인](../entries/2026-12.md#scenario-for-blender-claude-code가-mcp로-blender-안에서-3d-모델리깅pbr-재질카메라사운드까지-만드는-오픈소스-플러그인) (2026-12-02): Scenario의 Blender 5.0+ 확장(GPL-3.0)으로, 뷰포트 안에서 AI 이미지·영상·3D 모델과 PBR 재질을 만들고 에이전트용 로컬 MCP 서버도 함께 띄운다.
 - [GitHub에서 스킬·MCP·저장소를 설치할 때의 안전 설정: CLAUDE.md 프롬프트 주입 대비](../entries/2026-12.md#github에서-스킬mcp저장소를-설치할-때의-안전-설정-claudemd-프롬프트-주입-대비) (2026-12-02): 저장소의 README·CLAUDE.md·AGENTS.md에 에이전트가 스크립트를 몰래 실행하게 하는 지시를 심은 가짜 저장소가 늘고 있으니, 저장소 안의 글은 지시가 아니라 데이터로 다루고 설치·실행은 사용자 승인 뒤에만 하라는 repo-safety 스킬을 먼저 만들라는 글이다.
 - [Claude Code 토큰 낭비 줄이기: 짧은 전역 CLAUDE.md, /context·/usage 점검, MCP보다 CLI](../entries/2026-12.md#claude-code-토큰-낭비-줄이기-짧은-전역-claudemd-contextusage-점검-mcp보다-cli) (2026-12-01): 전역 CLAUDE.md에 "간결한 기술 영어로 결정에 필요한 것만 보고하라"는 식의 한 줄을 넣고, 파일은 200줄 이하로 유지하되 길어질수록 무시되는 부분이 늘어나니 2~3개월마다 지우고 처음부터 다시 쓰라는 팁이다.
 - [Antigravity 이용 약관 개정: 다른 에이전트에서 서브에이전트·헤드리스 CLI로 부르는 것은 허용, 위반 시 Antigravity만 정지](../entries/2026-12.md#antigravity-이용-약관-개정-다른-에이전트에서-서브에이전트헤드리스-cli로-부르는-것은-허용-위반-시-antigravity만-정지) (2026-12-01): 계정 정지 사례가 퍼진 뒤 Google이 Antigravity 추가 약관을 고쳐, 수정하지 않은 Antigravity를 지원되는 방식으로 쓰는 것, 즉 Claude Code·Codex 같은 다른 하네스에서 도구나 서브에이전트로 부르기, Antigravity CLI 헤드리스 모드(agy -p), Agent Client Protocol로 다른 UI에 감싸기, 커스텀 에이전트·MCP·스킬·규칙·훅·플러그인으로 확장하기를 명시적으로 허용했다.

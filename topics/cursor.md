@@ -6,8 +6,10 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 66개, 최신순 / 66 entries, newest first.
+항목 68개, 최신순 / 68 entries, newest first.
 
+- [AI가 쓴 코드에서 자주 나오는 '슬롭' 패턴과 고치는 법](../entries/2026-12.md#ai가-쓴-코드에서-자주-나오는-슬롭-패턴과-고치는-법) (2026-12-02): 겉보기엔 멀쩡하지만 코드와 유지보수 부담만 늘리는 AI 생성 코드 패턴을 슬롭 정도와 위험도(사소한 흠·유해함·시한폭탄)로 나눠 정리한 글이다.
+- [에이전트가 잘 쓰는 MCP 서버 만들기: 필드 별칭, 느슨한 입력, 결정적 값은 헤더에서, 복구 가능한 오류 메시지](../entries/2026-12.md#에이전트가-잘-쓰는-mcp-서버-만들기-필드-별칭-느슨한-입력-결정적-값은-헤더에서-복구-가능한-오류-메시지) (2026-12-02): MCP 서버 분석 도구를 반년 넘게 운영한 개발자가 정리한 교훈이다.
 - [Tripo Studio MCP가 Antigravity·Gemini CLI도 지원: 에이전트에서 3D 모델 생성·리깅·애니메이션까지](../entries/2026-12.md#tripo-studio-mcp가-antigravitygemini-cli도-지원-에이전트에서-3d-모델-생성리깅애니메이션까지) (2026-12-01): Tripo의 공식 MCP 서버인 Tripo Studio MCP가 Codex·Claude Code·Cursor에 이어 Antigravity와 Gemini CLI도 지원하게 됐다.
 - [Claude Code·Codex·Cursor·Antigravity의 규칙·스킬·MCP를 한 곳에서 관리하는 심볼릭 링크 구성](../entries/2026-12.md#claude-codecodexcursorantigravity의-규칙스킬mcp를-한-곳에서-관리하는-심볼릭-링크-구성) (2026-12-01): 규칙은 git 저장소에 둔 AGENTS.md 하나를 원본으로 삼고, 여러 번 돌려도 결과가 같은 설치 스크립트로 Claude Code에는 CLAUDE.md, Codex·Antigravity에는 AGENTS.md로 각 설정 위치에 심볼릭 링크를 건다.
 - [Gemini API 문서가 AI Studio로 이전: 모든 페이지 .md·llms.txt 제공으로 코딩 에이전트가 바로 읽게](../entries/2026-12.md#gemini-api-문서가-ai-studio로-이전-모든-페이지-mdllmstxt-제공으로-코딩-에이전트가-바로-읽게) (2026-12-01): Google AI Studio가 Gemini API 문서 전체를 aistudio.google.com/docs로 옮기고, 가이드 옆에 전체 API 레퍼런스와 OpenAPI 스펙을 두었다.

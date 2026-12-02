@@ -6,8 +6,10 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 39개, 최신순 / 39 entries, newest first.
+항목 41개, 최신순 / 41 entries, newest first.
 
+- [Codex의 SVG & 3D Design 플러그인: 편집 가능한 일러스트·인터랙티브 그래픽·3D 모델 만들기](../entries/2026-12.md#codex의-svg--3d-design-플러그인-편집-가능한-일러스트인터랙티브-그래픽3d-모델-만들기) (2026-12-02): OpenAI Developers가 Codex의 SVG & 3D Design 플러그인으로 SVG를 만들어 본 적 없거나 Blender를 열어 본 적 없는 사람도 편집 가능한 일러스트, 인터랙티브 그래픽, 3D 모델을 만드는 과정을 영상으로 소개했다.
+- [Scenario for Blender: Claude Code가 MCP로 Blender 안에서 3D 모델·리깅·PBR 재질·카메라·사운드까지 만드는 오픈소스 플러그인](../entries/2026-12.md#scenario-for-blender-claude-code가-mcp로-blender-안에서-3d-모델리깅pbr-재질카메라사운드까지-만드는-오픈소스-플러그인) (2026-12-02): Scenario의 Blender 5.0+ 확장(GPL-3.0)으로, 뷰포트 안에서 AI 이미지·영상·3D 모델과 PBR 재질을 만들고 에이전트용 로컬 MCP 서버도 함께 띄운다.
 - [threejs-game-skills: 디렉터 스킬 하나로 Three.js 브라우저 게임을 기획부터 QA까지 맡기는 10종 스킬 팩](../entries/2026-11.md#threejs-game-skills-디렉터-스킬-하나로-threejs-브라우저-게임을-기획부터-qa까지-맡기는-10종-스킬-팩) (2026-11-30): Codex·Claude Code·Antigravity가 함께 쓰는 Three.js 브라우저 게임용 스킬 10개 묶음으로, threejs-game-director 하나만 지목하면 게임플레이·그래픽·VFX·UI·에셋 생성·사운드·디버그·출시 검증 스킬을 단계별로 알아서 불러 쓴다.
 - [슬롯바운드 사례: 개발 경험 없는 1인 개발자가 Codex로 만든 스팀 게임과 검증 방식](../entries/2026-11.md#슬롯바운드-사례-개발-경험-없는-1인-개발자가-codex로-만든-스팀-게임과-검증-방식) (2026-11-29): 게임 개발 경험이 없던 1인 개발자가 LÖVE·Lua로 392일 만에 스팀에 낸 오토배틀러 디펜스 게임 슬롯바운드의 제작 과정을 정리한 사례 분석이다.
 - [Karpathy, Claude Code로 실제 미국 데이터를 쓴 문명 스타일 게임 지도를 7시간 만에 제작](../entries/2026-11.md#karpathy-claude-code로-실제-미국-데이터를-쓴-문명-스타일-게임-지도를-7시간-만에-제작) (2026-11-26): Karpathy가 Claude Code 데스크톱 앱에서 Opus 5.5(medium)와 ultracode를 켜고, 인구조사·경제·에너지·지질 등 공공 데이터 31종을 내려받아 25km 육각 격자 하나에 맞춘 문명(Civilization) 스타일 지도를 만들게 했다.

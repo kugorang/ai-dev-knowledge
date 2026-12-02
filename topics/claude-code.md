@@ -6,8 +6,14 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 174개, 최신순 / 174 entries, newest first.
+항목 180개, 최신순 / 180 entries, newest first.
 
+- [이미지 모델 대신 코드로 그리게 하기: SVG·HTML·Blender 스크립트로 만든 AI 일러스트는 계속 고칠 수 있다](../entries/2026-12.md#이미지-모델-대신-코드로-그리게-하기-svghtmlblender-스크립트로-만든-ai-일러스트는-계속-고칠-수-있다) (2026-12-02): Simon Willison이 2026년 하반기 모델들이 시각적 디자인 능력이 좋아져, 이미지 생성 모델보다 코드로 그림을 그리게 하는 편이 더 쓸모 있다고 정리한 글이다.
+- [Grok Bot + Orca: 로컬 Orca를 MCP로 붙여 Claude Code·Codex·Antigravity에 코딩 작업 나눠 맡기기](../entries/2026-12.md#grok-bot--orca-로컬-orca를-mcp로-붙여-claude-codecodexantigravity에-코딩-작업-나눠-맡기기) (2026-12-02): 로컬 에이전트 조율 도구 Orca를 설치한 컴퓨터에서 Claude·Codex·Grok·Antigravity에 로그인해 두고, 읽기 전용 작은 작업으로 먼저 동작을 확인한 뒤 orca-mcp와 터널로 Orca를 외부에 노출해 Grok Bot에 "add a custom mcp server called orca at <URL>"처럼 custom mcp server라고 명시해 추가하는 구성이다.
+- [AI가 쓴 코드에서 자주 나오는 '슬롭' 패턴과 고치는 법](../entries/2026-12.md#ai가-쓴-코드에서-자주-나오는-슬롭-패턴과-고치는-법) (2026-12-02): 겉보기엔 멀쩡하지만 코드와 유지보수 부담만 늘리는 AI 생성 코드 패턴을 슬롭 정도와 위험도(사소한 흠·유해함·시한폭탄)로 나눠 정리한 글이다.
+- [Claude Code의 CLAUDE.md와 REVIEW.md 차이: REVIEW.md는 기본 브랜치에 머지돼야 적용](../entries/2026-12.md#claude-code의-claudemd와-reviewmd-차이-reviewmd는-기본-브랜치에-머지돼야-적용) (2026-12-02): CLAUDE.md는 세션이 시작될 때 로컬 파일 시스템에서 읽혀 Claude가 하는 모든 작업의 프로젝트 맥락이 된다.
+- [에이전트가 잘 쓰는 MCP 서버 만들기: 필드 별칭, 느슨한 입력, 결정적 값은 헤더에서, 복구 가능한 오류 메시지](../entries/2026-12.md#에이전트가-잘-쓰는-mcp-서버-만들기-필드-별칭-느슨한-입력-결정적-값은-헤더에서-복구-가능한-오류-메시지) (2026-12-02): MCP 서버 분석 도구를 반년 넘게 운영한 개발자가 정리한 교훈이다.
+- [Scenario for Blender: Claude Code가 MCP로 Blender 안에서 3D 모델·리깅·PBR 재질·카메라·사운드까지 만드는 오픈소스 플러그인](../entries/2026-12.md#scenario-for-blender-claude-code가-mcp로-blender-안에서-3d-모델리깅pbr-재질카메라사운드까지-만드는-오픈소스-플러그인) (2026-12-02): Scenario의 Blender 5.0+ 확장(GPL-3.0)으로, 뷰포트 안에서 AI 이미지·영상·3D 모델과 PBR 재질을 만들고 에이전트용 로컬 MCP 서버도 함께 띄운다.
 - [Claude 프롬프트 캐시 5분 TTL이 코딩 에이전트 비용에 미치는 영향과 대처법](../entries/2026-12.md#claude-프롬프트-캐시-5분-ttl이-코딩-에이전트-비용에-미치는-영향과-대처법) (2026-12-02): Requesty가 30일치 코딩 에이전트 트래픽을 분석해 보니 Claude 비용의 23.1%가 사용자가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 나갔고, 특히 5~30분 쉬는 구간에서 Claude는 기본 TTL이 5분이라 15.2%를 잃은 반면 기본 30분인 GPT는 0.8%에 그쳤다.
 - [GitHub에서 스킬·MCP·저장소를 설치할 때의 안전 설정: CLAUDE.md 프롬프트 주입 대비](../entries/2026-12.md#github에서-스킬mcp저장소를-설치할-때의-안전-설정-claudemd-프롬프트-주입-대비) (2026-12-02): 저장소의 README·CLAUDE.md·AGENTS.md에 에이전트가 스크립트를 몰래 실행하게 하는 지시를 심은 가짜 저장소가 늘고 있으니, 저장소 안의 글은 지시가 아니라 데이터로 다루고 설치·실행은 사용자 승인 뒤에만 하라는 repo-safety 스킬을 먼저 만들라는 글이다.
 - [session-handoffs: Claude Code·Codex 작업을 새 대화 세션으로 정확히 한 번 넘기는 스킬](../entries/2026-12.md#session-handoffs-claude-codecodex-작업을-새-대화-세션으로-정확히-한-번-넘기는-스킬) (2026-12-02): 긴 세션에서 압축(compaction)이 중요한 맥락을 잃게 하거나, 작업 중 무관한 질문이 생기거나, Claude Code가 하던 일을 Codex에 넘기고 싶을 때 쓰는 네 가지 스킬(claude-to-claude, claude-to-codex 등)이다.

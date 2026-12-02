@@ -6,8 +6,11 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 43개, 최신순 / 43 entries, newest first.
+항목 46개, 최신순 / 46 entries, newest first.
 
+- [이미지 모델 대신 코드로 그리게 하기: SVG·HTML·Blender 스크립트로 만든 AI 일러스트는 계속 고칠 수 있다](../entries/2026-12.md#이미지-모델-대신-코드로-그리게-하기-svghtmlblender-스크립트로-만든-ai-일러스트는-계속-고칠-수-있다) (2026-12-02): Simon Willison이 2026년 하반기 모델들이 시각적 디자인 능력이 좋아져, 이미지 생성 모델보다 코드로 그림을 그리게 하는 편이 더 쓸모 있다고 정리한 글이다.
+- [Codex의 SVG & 3D Design 플러그인: 편집 가능한 일러스트·인터랙티브 그래픽·3D 모델 만들기](../entries/2026-12.md#codex의-svg--3d-design-플러그인-편집-가능한-일러스트인터랙티브-그래픽3d-모델-만들기) (2026-12-02): OpenAI Developers가 Codex의 SVG & 3D Design 플러그인으로 SVG를 만들어 본 적 없거나 Blender를 열어 본 적 없는 사람도 편집 가능한 일러스트, 인터랙티브 그래픽, 3D 모델을 만드는 과정을 영상으로 소개했다.
+- [Scenario for Blender: Claude Code가 MCP로 Blender 안에서 3D 모델·리깅·PBR 재질·카메라·사운드까지 만드는 오픈소스 플러그인](../entries/2026-12.md#scenario-for-blender-claude-code가-mcp로-blender-안에서-3d-모델리깅pbr-재질카메라사운드까지-만드는-오픈소스-플러그인) (2026-12-02): Scenario의 Blender 5.0+ 확장(GPL-3.0)으로, 뷰포트 안에서 AI 이미지·영상·3D 모델과 PBR 재질을 만들고 에이전트용 로컬 MCP 서버도 함께 띄운다.
 - [Tripo Studio MCP가 Antigravity·Gemini CLI도 지원: 에이전트에서 3D 모델 생성·리깅·애니메이션까지](../entries/2026-12.md#tripo-studio-mcp가-antigravitygemini-cli도-지원-에이전트에서-3d-모델-생성리깅애니메이션까지) (2026-12-01): Tripo의 공식 MCP 서버인 Tripo Studio MCP가 Codex·Claude Code·Cursor에 이어 Antigravity와 Gemini CLI도 지원하게 됐다.
 - [Claude Code로 편집 앱 없이 영상 편집하기: 깃허브 저장소 15개를 직접 깔아 보고 고른 5개](../entries/2026-11.md#claude-code로-편집-앱-없이-영상-편집하기-깃허브-저장소-15개를-직접-깔아-보고-고른-5개) (2026-11-30): 영상 편집을 약속하는 인기 저장소 15개를 GPU 없는 2코어 샌드박스에 설치해 Claude에게 무음 구간 자르기·자막·모션 타이틀까지 맡겨 4분 30초 영상을 뽑아 본 후기다.
 - [threejs-game-skills: 디렉터 스킬 하나로 Three.js 브라우저 게임을 기획부터 QA까지 맡기는 10종 스킬 팩](../entries/2026-11.md#threejs-game-skills-디렉터-스킬-하나로-threejs-브라우저-게임을-기획부터-qa까지-맡기는-10종-스킬-팩) (2026-11-30): Codex·Claude Code·Antigravity가 함께 쓰는 Three.js 브라우저 게임용 스킬 10개 묶음으로, threejs-game-director 하나만 지목하면 게임플레이·그래픽·VFX·UI·에셋 생성·사운드·디버그·출시 검증 스킬을 단계별로 알아서 불러 쓴다.
