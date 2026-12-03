@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 51개, 최신순 / 51 entries, newest first.
+항목 52개, 최신순 / 52 entries, newest first.
 
+- [OpenAI·SpaceX 새 합의: Astra 등 OpenAI 모델이 Grok Build(옛 Cursor)에서 계속 제공](../entries/2026-12.md#openaispacex-새-합의-astra-등-openai-모델이-grok-build옛-cursor에서-계속-제공) (2026-12-03): OpenAI가 SpaceX 측과 새 합의를 맺어 Astra를 포함한 OpenAI 모델을 Build(옛 Cursor)에서 계속 쓸 수 있게 됐다고 공식 계정으로 밝혔다.
 - [Grok Bot + Orca: 로컬 Orca를 MCP로 붙여 Claude Code·Codex·Antigravity에 코딩 작업 나눠 맡기기](../entries/2026-12.md#grok-bot--orca-로컬-orca를-mcp로-붙여-claude-codecodexantigravity에-코딩-작업-나눠-맡기기) (2026-12-02): 로컬 에이전트 조율 도구 Orca를 설치한 컴퓨터에서 Claude·Codex·Grok·Antigravity에 로그인해 두고, 읽기 전용 작은 작업으로 먼저 동작을 확인한 뒤 orca-mcp와 터널로 Orca를 외부에 노출해 Grok Bot에 "add a custom mcp server called orca at <URL>"처럼 custom mcp server라고 명시해 추가하는 구성이다.
 - [Grok Bot에서 Grok Build 클라우드 에이전트를 부려 앱 개발하기와 봇 템플릿](../entries/2026-12.md#grok-bot에서-grok-build-클라우드-에이전트를-부려-앱-개발하기와-봇-템플릿) (2026-12-02): 작성자는 X 구독에 포함된 Grok Build를 Grok Bot과 함께 쓰며, 개인 앱은 Grok Build 프로젝트의 클라우드 에이전트가 PR을 올리고 반복 수정하게 한다.
 - [Cursor가 Grok Build로 개명: 새 Agents Window 오픈 베타, TUI에서 Claude Code 설정·세션 가져오기](../entries/2026-12.md#cursor가-grok-build로-개명-새-agents-window-오픈-베타-tui에서-claude-code-설정세션-가져오기) (2026-12-01): SpaceXSI가 Cursor 데스크톱 앱을 Grok Build로 이름을 바꾸고 VS Code 내부 구조에서 떼어 다시 짠 Agents Window를 오픈 베타로 냈는데(3배 빠른 반응, 적은 메모리, 웹 버전도 같은 기반), 기존 IDE 기능·에이전트 세션·서드파티 모델은 그대로 유지된다.

@@ -6,8 +6,11 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 275개, 최신순 / 275 entries, newest first.
+항목 278개, 최신순 / 278 entries, newest first.
 
+- [ant, claude -p, Claude Agent SDK 중 무엇을 언제 쓸까: 같은 훅 리뷰 작업으로 비교](../entries/2026-12.md#ant-claude--p-claude-agent-sdk-중-무엇을-언제-쓸까-같은-훅-리뷰-작업으로-비교) (2026-12-03): 셋 다 스크립트·cron·CI에 Claude를 넣을 수 있지만, ant는 Claude API 공식 CLI라 요청 한 번에 응답 한 번이고 보낸 것만 알며(파일은 필드 값 전체가 @경로일 때만 인라인, --transform으로 응답 필터), claude -p는 UI만 뺀 Claude Code라 도구·CLAUDE.md·훅·MCP·스킬을 쓰며 스스로 파일을 찾아 읽고, Agent SDK는 같은 Claude Code를 Python·TypeScript에서 제어한다는 비교다.
+- [회사 데이터 창구를 MCP 서버 하나로: 역할별로 도구 자체를 만들어 Claude·Codex에 붙인 사례](../entries/2026-12.md#회사-데이터-창구를-mcp-서버-하나로-역할별로-도구-자체를-만들어-claudecodex에-붙인-사례) (2026-12-03): 10명 규모 핀테크 Cresium이 Slack에서 동료에게 데이터를 물어본 질문을 모아 세어 보고 가장 많은 질문(고객 계정 상태)부터 모듈로 만들어, 전 직원이 Claude·Codex에서 쓰는 사내 MCP 서버 Warden 하나로 데이터와 업무 작업을 묶은 과정을 정리한 글이다.
+- [에이전트용 Swift 핫 리로드: InjectionLite로 iOS UI 수정 확인을 몇 분에서 약 1초로](../entries/2026-12.md#에이전트용-swift-핫-리로드-injectionlite로-ios-ui-수정-확인을-몇-분에서-약-1초로) (2026-12-03): 네이티브 Swift 앱은 UI 한 줄을 고쳐도 다시 빌드·설치·실행해야 해서 코딩 에이전트가 검증 단계에서 오래 기다리는데, 오픈소스 InjectionLite로 시뮬레이터 앱에 핫 리로드를 붙여 큰 앱 기준 한 줄 수정 확인을 55초에서 첫 저장 약 7.9초, 이후 약 0.9초로 줄인 사례다.
 - [OpenAI Developers 플러그인에 기존 LLM 앱을 Responses API로 옮기는 마이그레이션 스킬 추가](../entries/2026-12.md#openai-developers-플러그인에-기존-llm-앱을-responses-api로-옮기는-마이그레이션-스킬-추가) (2026-12-03): ChatGPT와 Codex에서 쓰는 OpenAI Developers 플러그인에 기존 LLM 앱을 OpenAI Responses API로 이전해 주는 스킬이 기본으로 들어갔다.
 - [Claude Code 사용 한도 아끼는 법: /usage로 원인 찾기, 모델은 처음에 고르기, 서브에이전트는 한 가지 일만](../entries/2026-12.md#claude-code-사용-한도-아끼는-법-usage로-원인-찾기-모델은-처음에-고르기-서브에이전트는-한-가지-일만) (2026-12-03): 일주일 치 Claude Code 로그를 분석해 보니 토큰의 대부분이 캐시 읽기였다며, 프롬프트를 줄이기 전에 먼저 /usage에서 D(하루)·W(일주일) 보기로 어떤 스킬·서브에이전트·MCP 서버·CLAUDE.md가 매 요청마다 토큰을 잡아먹는지 확인하라는 글이다.
 - [Gemini 4 Neon을 에이전트로 돌리기 전 설정: 토큰 상한·네트워크 허용 목록·저장된 자격 증명·MCP 도구 제한](../entries/2026-12.md#gemini-4-neon을-에이전트로-돌리기-전-설정-토큰-상한네트워크-허용-목록저장된-자격-증명mcp-도구-제한) (2026-12-03): Gemini 4 Neon을 에이전트로 쓰는 방법을 정리한 글로, Neon은 100만 토큰 입력, low~xhigh 네 단계 사고 수준(기본 high), 함수 호출·코드 실행·컴퓨터 사용 등을 지원하고 API는 무료 티어 없이 사고 토큰까지 과금된다고 짚는다.

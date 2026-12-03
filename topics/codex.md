@@ -6,8 +6,9 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 106개, 최신순 / 106 entries, newest first.
+항목 107개, 최신순 / 107 entries, newest first.
 
+- [회사 데이터 창구를 MCP 서버 하나로: 역할별로 도구 자체를 만들어 Claude·Codex에 붙인 사례](../entries/2026-12.md#회사-데이터-창구를-mcp-서버-하나로-역할별로-도구-자체를-만들어-claudecodex에-붙인-사례) (2026-12-03): 10명 규모 핀테크 Cresium이 Slack에서 동료에게 데이터를 물어본 질문을 모아 세어 보고 가장 많은 질문(고객 계정 상태)부터 모듈로 만들어, 전 직원이 Claude·Codex에서 쓰는 사내 MCP 서버 Warden 하나로 데이터와 업무 작업을 묶은 과정을 정리한 글이다.
 - [OpenAI Developers 플러그인에 기존 LLM 앱을 Responses API로 옮기는 마이그레이션 스킬 추가](../entries/2026-12.md#openai-developers-플러그인에-기존-llm-앱을-responses-api로-옮기는-마이그레이션-스킬-추가) (2026-12-03): ChatGPT와 Codex에서 쓰는 OpenAI Developers 플러그인에 기존 LLM 앱을 OpenAI Responses API로 이전해 주는 스킬이 기본으로 들어갔다.
 - [Microsoft Freehand 논문: 최신 모델에는 최소한의 하네스가 Codex·Claude Code·Gemini CLI 자체 하네스보다 나았다](../entries/2026-12.md#microsoft-freehand-논문-최신-모델에는-최소한의-하네스가-codexclaude-codegemini-cli-자체-하네스보다-나았다) (2026-12-03): Microsoft 연구진이 하네스가 모델 대신 얼마나 많은 것을 정해 줘야 하는지 실험한 논문을 dair.ai가 소개했다.
 - [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.

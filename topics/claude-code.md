@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 185개, 최신순 / 185 entries, newest first.
+항목 187개, 최신순 / 187 entries, newest first.
 
+- [ant, claude -p, Claude Agent SDK 중 무엇을 언제 쓸까: 같은 훅 리뷰 작업으로 비교](../entries/2026-12.md#ant-claude--p-claude-agent-sdk-중-무엇을-언제-쓸까-같은-훅-리뷰-작업으로-비교) (2026-12-03): 셋 다 스크립트·cron·CI에 Claude를 넣을 수 있지만, ant는 Claude API 공식 CLI라 요청 한 번에 응답 한 번이고 보낸 것만 알며(파일은 필드 값 전체가 @경로일 때만 인라인, --transform으로 응답 필터), claude -p는 UI만 뺀 Claude Code라 도구·CLAUDE.md·훅·MCP·스킬을 쓰며 스스로 파일을 찾아 읽고, Agent SDK는 같은 Claude Code를 Python·TypeScript에서 제어한다는 비교다.
+- [회사 데이터 창구를 MCP 서버 하나로: 역할별로 도구 자체를 만들어 Claude·Codex에 붙인 사례](../entries/2026-12.md#회사-데이터-창구를-mcp-서버-하나로-역할별로-도구-자체를-만들어-claudecodex에-붙인-사례) (2026-12-03): 10명 규모 핀테크 Cresium이 Slack에서 동료에게 데이터를 물어본 질문을 모아 세어 보고 가장 많은 질문(고객 계정 상태)부터 모듈로 만들어, 전 직원이 Claude·Codex에서 쓰는 사내 MCP 서버 Warden 하나로 데이터와 업무 작업을 묶은 과정을 정리한 글이다.
 - [Claude Code 사용 한도 아끼는 법: /usage로 원인 찾기, 모델은 처음에 고르기, 서브에이전트는 한 가지 일만](../entries/2026-12.md#claude-code-사용-한도-아끼는-법-usage로-원인-찾기-모델은-처음에-고르기-서브에이전트는-한-가지-일만) (2026-12-03): 일주일 치 Claude Code 로그를 분석해 보니 토큰의 대부분이 캐시 읽기였다며, 프롬프트를 줄이기 전에 먼저 /usage에서 D(하루)·W(일주일) 보기로 어떤 스킬·서브에이전트·MCP 서버·CLAUDE.md가 매 요청마다 토큰을 잡아먹는지 확인하라는 글이다.
 - [Antigravity CLI(agy)가 Claude Code의 CLAUDE.md·메모리를 그대로 읽고 쓰게 연결하기](../entries/2026-12.md#antigravity-cliagy가-claude-code의-claudemd메모리를-그대로-읽고-쓰게-연결하기) (2026-12-03): agy를 Claude Code와 함께 쓰면 처음에 뒤처져 보이는 이유는 모델이 아니라, Claude가 ~/.claude/CLAUDE.md와 프로젝트별 CLAUDE.md, ~/.claude/projects/<경로>/memory/ 아래에 쌓아 둔 기억을 agy가 못 보기 때문이라는 팁이다(agy는 기본으로 AGENTS.md·GEMINI.md만 읽는다).
 - [Microsoft Freehand 논문: 최신 모델에는 최소한의 하네스가 Codex·Claude Code·Gemini CLI 자체 하네스보다 나았다](../entries/2026-12.md#microsoft-freehand-논문-최신-모델에는-최소한의-하네스가-codexclaude-codegemini-cli-자체-하네스보다-나았다) (2026-12-03): Microsoft 연구진이 하네스가 모델 대신 얼마나 많은 것을 정해 줘야 하는지 실험한 논문을 dair.ai가 소개했다.
