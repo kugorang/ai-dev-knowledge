@@ -6,8 +6,15 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 268개, 최신순 / 268 entries, newest first.
+항목 275개, 최신순 / 275 entries, newest first.
 
+- [OpenAI Developers 플러그인에 기존 LLM 앱을 Responses API로 옮기는 마이그레이션 스킬 추가](../entries/2026-12.md#openai-developers-플러그인에-기존-llm-앱을-responses-api로-옮기는-마이그레이션-스킬-추가) (2026-12-03): ChatGPT와 Codex에서 쓰는 OpenAI Developers 플러그인에 기존 LLM 앱을 OpenAI Responses API로 이전해 주는 스킬이 기본으로 들어갔다.
+- [Claude Code 사용 한도 아끼는 법: /usage로 원인 찾기, 모델은 처음에 고르기, 서브에이전트는 한 가지 일만](../entries/2026-12.md#claude-code-사용-한도-아끼는-법-usage로-원인-찾기-모델은-처음에-고르기-서브에이전트는-한-가지-일만) (2026-12-03): 일주일 치 Claude Code 로그를 분석해 보니 토큰의 대부분이 캐시 읽기였다며, 프롬프트를 줄이기 전에 먼저 /usage에서 D(하루)·W(일주일) 보기로 어떤 스킬·서브에이전트·MCP 서버·CLAUDE.md가 매 요청마다 토큰을 잡아먹는지 확인하라는 글이다.
+- [Gemini 4 Neon을 에이전트로 돌리기 전 설정: 토큰 상한·네트워크 허용 목록·저장된 자격 증명·MCP 도구 제한](../entries/2026-12.md#gemini-4-neon을-에이전트로-돌리기-전-설정-토큰-상한네트워크-허용-목록저장된-자격-증명mcp-도구-제한) (2026-12-03): Gemini 4 Neon을 에이전트로 쓰는 방법을 정리한 글로, Neon은 100만 토큰 입력, low~xhigh 네 단계 사고 수준(기본 high), 함수 호출·코드 실행·컴퓨터 사용 등을 지원하고 API는 무료 티어 없이 사고 토큰까지 과금된다고 짚는다.
+- [Antigravity CLI(agy)가 Claude Code의 CLAUDE.md·메모리를 그대로 읽고 쓰게 연결하기](../entries/2026-12.md#antigravity-cliagy가-claude-code의-claudemd메모리를-그대로-읽고-쓰게-연결하기) (2026-12-03): agy를 Claude Code와 함께 쓰면 처음에 뒤처져 보이는 이유는 모델이 아니라, Claude가 ~/.claude/CLAUDE.md와 프로젝트별 CLAUDE.md, ~/.claude/projects/<경로>/memory/ 아래에 쌓아 둔 기억을 agy가 못 보기 때문이라는 팁이다(agy는 기본으로 AGENTS.md·GEMINI.md만 읽는다).
+- [Microsoft Freehand 논문: 최신 모델에는 최소한의 하네스가 Codex·Claude Code·Gemini CLI 자체 하네스보다 나았다](../entries/2026-12.md#microsoft-freehand-논문-최신-모델에는-최소한의-하네스가-codexclaude-codegemini-cli-자체-하네스보다-나았다) (2026-12-03): Microsoft 연구진이 하네스가 모델 대신 얼마나 많은 것을 정해 줘야 하는지 실험한 논문을 dair.ai가 소개했다.
+- [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.
+- [좋은 코딩 에이전트 하네스의 7가지 구성 요소: 코딩 에이전트 11종 소스 분석](../entries/2026-12.md#좋은-코딩-에이전트-하네스의-7가지-구성-요소-코딩-에이전트-11종-소스-분석) (2026-12-02): Wavestone AI Lab이 Claude Code·Codex를 포함한 코딩 에이전트 11종, 약 400만 줄의 소스를 뜯어보니 잘 만든 에이전트는 모두 루프, LLM 계층, 도구, 메모리, 안전장치, 오케스트레이션, 확장의 일곱 부분을 갖추고 있었다는 정리다.
 - [이미지 모델 대신 코드로 그리게 하기: SVG·HTML·Blender 스크립트로 만든 AI 일러스트는 계속 고칠 수 있다](../entries/2026-12.md#이미지-모델-대신-코드로-그리게-하기-svghtmlblender-스크립트로-만든-ai-일러스트는-계속-고칠-수-있다) (2026-12-02): Simon Willison이 2026년 하반기 모델들이 시각적 디자인 능력이 좋아져, 이미지 생성 모델보다 코드로 그림을 그리게 하는 편이 더 쓸모 있다고 정리한 글이다.
 - [Grok Bot + Orca: 로컬 Orca를 MCP로 붙여 Claude Code·Codex·Antigravity에 코딩 작업 나눠 맡기기](../entries/2026-12.md#grok-bot--orca-로컬-orca를-mcp로-붙여-claude-codecodexantigravity에-코딩-작업-나눠-맡기기) (2026-12-02): 로컬 에이전트 조율 도구 Orca를 설치한 컴퓨터에서 Claude·Codex·Grok·Antigravity에 로그인해 두고, 읽기 전용 작은 작업으로 먼저 동작을 확인한 뒤 orca-mcp와 터널로 Orca를 외부에 노출해 Grok Bot에 "add a custom mcp server called orca at <URL>"처럼 custom mcp server라고 명시해 추가하는 구성이다.
 - [Grok Bot에서 Grok Build 클라우드 에이전트를 부려 앱 개발하기와 봇 템플릿](../entries/2026-12.md#grok-bot에서-grok-build-클라우드-에이전트를-부려-앱-개발하기와-봇-템플릿) (2026-12-02): 작성자는 X 구독에 포함된 Grok Build를 Grok Bot과 함께 쓰며, 개인 앱은 Grok Build 프로젝트의 클라우드 에이전트가 PR을 올리고 반복 수정하게 한다.

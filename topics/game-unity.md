@@ -6,8 +6,10 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 41개, 최신순 / 41 entries, newest first.
+항목 43개, 최신순 / 43 entries, newest first.
 
+- [Gemini 4 Live 출시: 첫 음성 응답 3배 이상 빨라진 실시간 음성 모델, AI Studio·Gemini API에서 사용](../entries/2026-12.md#gemini-4-live-출시-첫-음성-응답-3배-이상-빨라진-실시간-음성-모델-ai-studiogemini-api에서-사용) (2026-12-03): Google이 Gemini Audio 계열 새 모델 Gemini 4 Live와 Gemini 4 Live Translate를 공개했다.
+- [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.
 - [Codex의 SVG & 3D Design 플러그인: 편집 가능한 일러스트·인터랙티브 그래픽·3D 모델 만들기](../entries/2026-12.md#codex의-svg--3d-design-플러그인-편집-가능한-일러스트인터랙티브-그래픽3d-모델-만들기) (2026-12-02): OpenAI Developers가 Codex의 SVG & 3D Design 플러그인으로 SVG를 만들어 본 적 없거나 Blender를 열어 본 적 없는 사람도 편집 가능한 일러스트, 인터랙티브 그래픽, 3D 모델을 만드는 과정을 영상으로 소개했다.
 - [Scenario for Blender: Claude Code가 MCP로 Blender 안에서 3D 모델·리깅·PBR 재질·카메라·사운드까지 만드는 오픈소스 플러그인](../entries/2026-12.md#scenario-for-blender-claude-code가-mcp로-blender-안에서-3d-모델리깅pbr-재질카메라사운드까지-만드는-오픈소스-플러그인) (2026-12-02): Scenario의 Blender 5.0+ 확장(GPL-3.0)으로, 뷰포트 안에서 AI 이미지·영상·3D 모델과 PBR 재질을 만들고 에이전트용 로컬 MCP 서버도 함께 띄운다.
 - [threejs-game-skills: 디렉터 스킬 하나로 Three.js 브라우저 게임을 기획부터 QA까지 맡기는 10종 스킬 팩](../entries/2026-11.md#threejs-game-skills-디렉터-스킬-하나로-threejs-브라우저-게임을-기획부터-qa까지-맡기는-10종-스킬-팩) (2026-11-30): Codex·Claude Code·Antigravity가 함께 쓰는 Three.js 브라우저 게임용 스킬 10개 묶음으로, threejs-game-director 하나만 지목하면 게임플레이·그래픽·VFX·UI·에셋 생성·사운드·디버그·출시 검증 스킬을 단계별로 알아서 불러 쓴다.

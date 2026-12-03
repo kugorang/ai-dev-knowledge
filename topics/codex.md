@@ -6,8 +6,13 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 101개, 최신순 / 101 entries, newest first.
+항목 106개, 최신순 / 106 entries, newest first.
 
+- [OpenAI Developers 플러그인에 기존 LLM 앱을 Responses API로 옮기는 마이그레이션 스킬 추가](../entries/2026-12.md#openai-developers-플러그인에-기존-llm-앱을-responses-api로-옮기는-마이그레이션-스킬-추가) (2026-12-03): ChatGPT와 Codex에서 쓰는 OpenAI Developers 플러그인에 기존 LLM 앱을 OpenAI Responses API로 이전해 주는 스킬이 기본으로 들어갔다.
+- [Microsoft Freehand 논문: 최신 모델에는 최소한의 하네스가 Codex·Claude Code·Gemini CLI 자체 하네스보다 나았다](../entries/2026-12.md#microsoft-freehand-논문-최신-모델에는-최소한의-하네스가-codexclaude-codegemini-cli-자체-하네스보다-나았다) (2026-12-03): Microsoft 연구진이 하네스가 모델 대신 얼마나 많은 것을 정해 줘야 하는지 실험한 논문을 dair.ai가 소개했다.
+- [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.
+- [ChatGPT dot, Plus·Pro·Business·Enterprise에 전 세계 포함: EU·영국 등도 출시](../entries/2026-12.md#chatgpt-dot-plusprobusinessenterprise에-전-세계-포함-eu영국-등도-출시) (2026-12-02): OpenAI가 dot을 Plus, Pro, Business, Enterprise 요금제에 전 세계적으로 포함시켰고, 그동안 빠져 있던 EU·영국·아이슬란드·노르웨이·스위스·리히텐슈타인에도 ChatGPT에서 순차 배포한다.
+- [좋은 코딩 에이전트 하네스의 7가지 구성 요소: 코딩 에이전트 11종 소스 분석](../entries/2026-12.md#좋은-코딩-에이전트-하네스의-7가지-구성-요소-코딩-에이전트-11종-소스-분석) (2026-12-02): Wavestone AI Lab이 Claude Code·Codex를 포함한 코딩 에이전트 11종, 약 400만 줄의 소스를 뜯어보니 잘 만든 에이전트는 모두 루프, LLM 계층, 도구, 메모리, 안전장치, 오케스트레이션, 확장의 일곱 부분을 갖추고 있었다는 정리다.
 - [Grok Bot + Orca: 로컬 Orca를 MCP로 붙여 Claude Code·Codex·Antigravity에 코딩 작업 나눠 맡기기](../entries/2026-12.md#grok-bot--orca-로컬-orca를-mcp로-붙여-claude-codecodexantigravity에-코딩-작업-나눠-맡기기) (2026-12-02): 로컬 에이전트 조율 도구 Orca를 설치한 컴퓨터에서 Claude·Codex·Grok·Antigravity에 로그인해 두고, 읽기 전용 작은 작업으로 먼저 동작을 확인한 뒤 orca-mcp와 터널로 Orca를 외부에 노출해 Grok Bot에 "add a custom mcp server called orca at <URL>"처럼 custom mcp server라고 명시해 추가하는 구성이다.
 - [Codex의 SVG & 3D Design 플러그인: 편집 가능한 일러스트·인터랙티브 그래픽·3D 모델 만들기](../entries/2026-12.md#codex의-svg--3d-design-플러그인-편집-가능한-일러스트인터랙티브-그래픽3d-모델-만들기) (2026-12-02): OpenAI Developers가 Codex의 SVG & 3D Design 플러그인으로 SVG를 만들어 본 적 없거나 Blender를 열어 본 적 없는 사람도 편집 가능한 일러스트, 인터랙티브 그래픽, 3D 모델을 만드는 과정을 영상으로 소개했다.
 - [AI가 쓴 코드에서 자주 나오는 '슬롭' 패턴과 고치는 법](../entries/2026-12.md#ai가-쓴-코드에서-자주-나오는-슬롭-패턴과-고치는-법) (2026-12-02): 겉보기엔 멀쩡하지만 코드와 유지보수 부담만 늘리는 AI 생성 코드 패턴을 슬롭 정도와 위험도(사소한 흠·유해함·시한폭탄)로 나눠 정리한 글이다.

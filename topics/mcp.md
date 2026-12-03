@@ -6,8 +6,12 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 70개, 최신순 / 70 entries, newest first.
+항목 74개, 최신순 / 74 entries, newest first.
 
+- [Claude Code 사용 한도 아끼는 법: /usage로 원인 찾기, 모델은 처음에 고르기, 서브에이전트는 한 가지 일만](../entries/2026-12.md#claude-code-사용-한도-아끼는-법-usage로-원인-찾기-모델은-처음에-고르기-서브에이전트는-한-가지-일만) (2026-12-03): 일주일 치 Claude Code 로그를 분석해 보니 토큰의 대부분이 캐시 읽기였다며, 프롬프트를 줄이기 전에 먼저 /usage에서 D(하루)·W(일주일) 보기로 어떤 스킬·서브에이전트·MCP 서버·CLAUDE.md가 매 요청마다 토큰을 잡아먹는지 확인하라는 글이다.
+- [Gemini 4 Neon을 에이전트로 돌리기 전 설정: 토큰 상한·네트워크 허용 목록·저장된 자격 증명·MCP 도구 제한](../entries/2026-12.md#gemini-4-neon을-에이전트로-돌리기-전-설정-토큰-상한네트워크-허용-목록저장된-자격-증명mcp-도구-제한) (2026-12-03): Gemini 4 Neon을 에이전트로 쓰는 방법을 정리한 글로, Neon은 100만 토큰 입력, low~xhigh 네 단계 사고 수준(기본 high), 함수 호출·코드 실행·컴퓨터 사용 등을 지원하고 API는 무료 티어 없이 사고 토큰까지 과금된다고 짚는다.
+- [Antigravity CLI(agy)가 Claude Code의 CLAUDE.md·메모리를 그대로 읽고 쓰게 연결하기](../entries/2026-12.md#antigravity-cliagy가-claude-code의-claudemd메모리를-그대로-읽고-쓰게-연결하기) (2026-12-03): agy를 Claude Code와 함께 쓰면 처음에 뒤처져 보이는 이유는 모델이 아니라, Claude가 ~/.claude/CLAUDE.md와 프로젝트별 CLAUDE.md, ~/.claude/projects/<경로>/memory/ 아래에 쌓아 둔 기억을 agy가 못 보기 때문이라는 팁이다(agy는 기본으로 AGENTS.md·GEMINI.md만 읽는다).
+- [좋은 코딩 에이전트 하네스의 7가지 구성 요소: 코딩 에이전트 11종 소스 분석](../entries/2026-12.md#좋은-코딩-에이전트-하네스의-7가지-구성-요소-코딩-에이전트-11종-소스-분석) (2026-12-02): Wavestone AI Lab이 Claude Code·Codex를 포함한 코딩 에이전트 11종, 약 400만 줄의 소스를 뜯어보니 잘 만든 에이전트는 모두 루프, LLM 계층, 도구, 메모리, 안전장치, 오케스트레이션, 확장의 일곱 부분을 갖추고 있었다는 정리다.
 - [Grok Bot + Orca: 로컬 Orca를 MCP로 붙여 Claude Code·Codex·Antigravity에 코딩 작업 나눠 맡기기](../entries/2026-12.md#grok-bot--orca-로컬-orca를-mcp로-붙여-claude-codecodexantigravity에-코딩-작업-나눠-맡기기) (2026-12-02): 로컬 에이전트 조율 도구 Orca를 설치한 컴퓨터에서 Claude·Codex·Grok·Antigravity에 로그인해 두고, 읽기 전용 작은 작업으로 먼저 동작을 확인한 뒤 orca-mcp와 터널로 Orca를 외부에 노출해 Grok Bot에 "add a custom mcp server called orca at <URL>"처럼 custom mcp server라고 명시해 추가하는 구성이다.
 - [에이전트가 잘 쓰는 MCP 서버 만들기: 필드 별칭, 느슨한 입력, 결정적 값은 헤더에서, 복구 가능한 오류 메시지](../entries/2026-12.md#에이전트가-잘-쓰는-mcp-서버-만들기-필드-별칭-느슨한-입력-결정적-값은-헤더에서-복구-가능한-오류-메시지) (2026-12-02): MCP 서버 분석 도구를 반년 넘게 운영한 개발자가 정리한 교훈이다.
 - [Scenario for Blender: Claude Code가 MCP로 Blender 안에서 3D 모델·리깅·PBR 재질·카메라·사운드까지 만드는 오픈소스 플러그인](../entries/2026-12.md#scenario-for-blender-claude-code가-mcp로-blender-안에서-3d-모델리깅pbr-재질카메라사운드까지-만드는-오픈소스-플러그인) (2026-12-02): Scenario의 Blender 5.0+ 확장(GPL-3.0)으로, 뷰포트 안에서 AI 이미지·영상·3D 모델과 PBR 재질을 만들고 에이전트용 로컬 MCP 서버도 함께 띄운다.
