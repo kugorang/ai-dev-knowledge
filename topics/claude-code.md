@@ -6,8 +6,12 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 187개, 최신순 / 187 entries, newest first.
+항목 191개, 최신순 / 191 entries, newest first.
 
+- [Claude Managed Agents, Amazon Bedrock에서 퍼블릭 프리뷰](../entries/2026-12.md#claude-managed-agents-amazon-bedrock에서-퍼블릭-프리뷰) (2026-12-03): Claude Managed Agents를 Amazon Bedrock에서 퍼블릭 프리뷰로 쓸 수 있게 됐다.
+- [Chrome DevTools MCP: 코딩 에이전트가 Chrome을 직접 열어 콘솔·네트워크·성능을 확인](../entries/2026-12.md#chrome-devtools-mcp-코딩-에이전트가-chrome을-직접-열어-콘솔네트워크성능을-확인) (2026-12-03): Chrome 팀이 만든 Chrome DevTools MCP를 연결하면 에이전트가 브라우저에서 페이지를 열고 클릭·폼 입력·스크린샷을 하고, 콘솔 오류와 네트워크 요청을 읽고 페이지가 느린 이유까지 측정할 수 있다는 소개다.
+- [여러 코딩 에이전트를 결과 중심으로 굴리는 개인 워크플로: 작업 유형별 모드, worktree, coordinator](../entries/2026-12.md#여러-코딩-에이전트를-결과-중심으로-굴리는-개인-워크플로-작업-유형별-모드-worktree-coordinator) (2026-12-03): 모델과 에이전트(Claude Code, Codex, agy 등)는 상황에 따라 바꿔 쓰되 TUI 과정을 지켜보지 않고 결과와 사람이 결정할 지점만 보도록 짠 작업법 정리로, 문구 수정처럼 확실한 일은 바로 실행, 버그·작은 기능은 '분석 후 구현'으로 근본 원인을 찾게 하고 갈림길이 있으면 사람에게 묻게, 큰 기능은 설계를 여러 차례 다듬은 뒤 맡기는 식으로 작업 유형마다 모드를 나눈다.
+- [Switch: Slack·Discord 채널을 Claude Code·Codex와 사람이 함께 쓰는 작업방으로 만드는 오픈소스](../entries/2026-12.md#switch-slackdiscord-채널을-claude-codecodex와-사람이-함께-쓰는-작업방으로-만드는-오픈소스) (2026-12-03): Switch는 Slack·Teams·Discord·Telegram·Mattermost 채널이나 자체 콘솔을 사람과 여러 코딩 에이전트가 같이 들어가는 '방'으로 묶는 오픈소스 오케스트레이션 계층으로, 대화·결정·문서·지시가 에이전트 세션이 아니라 방에 붙어 남는다.
 - [ant, claude -p, Claude Agent SDK 중 무엇을 언제 쓸까: 같은 훅 리뷰 작업으로 비교](../entries/2026-12.md#ant-claude--p-claude-agent-sdk-중-무엇을-언제-쓸까-같은-훅-리뷰-작업으로-비교) (2026-12-03): 셋 다 스크립트·cron·CI에 Claude를 넣을 수 있지만, ant는 Claude API 공식 CLI라 요청 한 번에 응답 한 번이고 보낸 것만 알며(파일은 필드 값 전체가 @경로일 때만 인라인, --transform으로 응답 필터), claude -p는 UI만 뺀 Claude Code라 도구·CLAUDE.md·훅·MCP·스킬을 쓰며 스스로 파일을 찾아 읽고, Agent SDK는 같은 Claude Code를 Python·TypeScript에서 제어한다는 비교다.
 - [회사 데이터 창구를 MCP 서버 하나로: 역할별로 도구 자체를 만들어 Claude·Codex에 붙인 사례](../entries/2026-12.md#회사-데이터-창구를-mcp-서버-하나로-역할별로-도구-자체를-만들어-claudecodex에-붙인-사례) (2026-12-03): 10명 규모 핀테크 Cresium이 Slack에서 동료에게 데이터를 물어본 질문을 모아 세어 보고 가장 많은 질문(고객 계정 상태)부터 모듈로 만들어, 전 직원이 Claude·Codex에서 쓰는 사내 MCP 서버 Warden 하나로 데이터와 업무 작업을 묶은 과정을 정리한 글이다.
 - [Claude Code 사용 한도 아끼는 법: /usage로 원인 찾기, 모델은 처음에 고르기, 서브에이전트는 한 가지 일만](../entries/2026-12.md#claude-code-사용-한도-아끼는-법-usage로-원인-찾기-모델은-처음에-고르기-서브에이전트는-한-가지-일만) (2026-12-03): 일주일 치 Claude Code 로그를 분석해 보니 토큰의 대부분이 캐시 읽기였다며, 프롬프트를 줄이기 전에 먼저 /usage에서 D(하루)·W(일주일) 보기로 어떤 스킬·서브에이전트·MCP 서버·CLAUDE.md가 매 요청마다 토큰을 잡아먹는지 확인하라는 글이다.

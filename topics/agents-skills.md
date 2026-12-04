@@ -6,8 +6,15 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 278개, 최신순 / 278 entries, newest first.
+항목 285개, 최신순 / 285 entries, newest first.
 
+- [Gemini API, 대화 중간에 시스템 지시·도구를 바꿔도 프롬프트 캐시 유지 (system_input)](../entries/2026-12.md#gemini-api-대화-중간에-시스템-지시도구를-바꿔도-프롬프트-캐시-유지-system_input) (2026-12-04): Gemini API의 Interactions API에 system_input 단계가 프리뷰로 추가돼, 긴 에이전트 세션 도중 새 규칙을 넣거나 함수 도구를 추가·제거해도 앞선 대화의 프롬프트 캐시가 깨지지 않는다.
+- [Antigravity에서 Gemini 4 Neon을 '회사'처럼 돌리는 하네스 10단계](../entries/2026-12.md#antigravity에서-gemini-4-neon을-회사처럼-돌리는-하네스-10단계) (2026-12-04): Gemini 4 Neon을 채팅창 한 번으로 쓰지 말고 Antigravity 안에서 계획하는 Neon(CEO), 병렬로 일하는 Hydrogen(직원), 결과를 검사하는 검증기(QA), 비용을 재는 스크립트(CFO)로 역할을 나눈 하네스로 돌리라는 글로, 저장소 파일을 '회사 규칙'으로 두고 하루치 AI 뉴스 스레드 작성 작업을 예로 설정·프롬프트·Python 코드를 단계별로 보여 준다.
+- [Claude Managed Agents, Amazon Bedrock에서 퍼블릭 프리뷰](../entries/2026-12.md#claude-managed-agents-amazon-bedrock에서-퍼블릭-프리뷰) (2026-12-03): Claude Managed Agents를 Amazon Bedrock에서 퍼블릭 프리뷰로 쓸 수 있게 됐다.
+- [팀 봇 만들기 모범 사례: 사내 계정 발급 봇을 Grok Bot에 MCP로 붙이며 얻은 5가지 교훈](../entries/2026-12.md#팀-봇-만들기-모범-사례-사내-계정-발급-봇을-grok-bot에-mcp로-붙이며-얻은-5가지-교훈) (2026-12-03): 영업·채용·엔지니어링·지원팀이 계정과 크레딧을 발급하던 웹 폼을 Grok Bot 팀 봇으로 옮긴 경험담으로, 먼저 기존 API를 감싸 MCP로 만들고 기존 로그인·권한을 그대로 쓰되, 사용자별 한도·허용 도메인·위험 작업 승인 같은 제한은 봇의 기억이 아니라 MCP 자체에 박아 두라고 한다.
+- [Chrome DevTools MCP: 코딩 에이전트가 Chrome을 직접 열어 콘솔·네트워크·성능을 확인](../entries/2026-12.md#chrome-devtools-mcp-코딩-에이전트가-chrome을-직접-열어-콘솔네트워크성능을-확인) (2026-12-03): Chrome 팀이 만든 Chrome DevTools MCP를 연결하면 에이전트가 브라우저에서 페이지를 열고 클릭·폼 입력·스크린샷을 하고, 콘솔 오류와 네트워크 요청을 읽고 페이지가 느린 이유까지 측정할 수 있다는 소개다.
+- [여러 코딩 에이전트를 결과 중심으로 굴리는 개인 워크플로: 작업 유형별 모드, worktree, coordinator](../entries/2026-12.md#여러-코딩-에이전트를-결과-중심으로-굴리는-개인-워크플로-작업-유형별-모드-worktree-coordinator) (2026-12-03): 모델과 에이전트(Claude Code, Codex, agy 등)는 상황에 따라 바꿔 쓰되 TUI 과정을 지켜보지 않고 결과와 사람이 결정할 지점만 보도록 짠 작업법 정리로, 문구 수정처럼 확실한 일은 바로 실행, 버그·작은 기능은 '분석 후 구현'으로 근본 원인을 찾게 하고 갈림길이 있으면 사람에게 묻게, 큰 기능은 설계를 여러 차례 다듬은 뒤 맡기는 식으로 작업 유형마다 모드를 나눈다.
+- [Switch: Slack·Discord 채널을 Claude Code·Codex와 사람이 함께 쓰는 작업방으로 만드는 오픈소스](../entries/2026-12.md#switch-slackdiscord-채널을-claude-codecodex와-사람이-함께-쓰는-작업방으로-만드는-오픈소스) (2026-12-03): Switch는 Slack·Teams·Discord·Telegram·Mattermost 채널이나 자체 콘솔을 사람과 여러 코딩 에이전트가 같이 들어가는 '방'으로 묶는 오픈소스 오케스트레이션 계층으로, 대화·결정·문서·지시가 에이전트 세션이 아니라 방에 붙어 남는다.
 - [ant, claude -p, Claude Agent SDK 중 무엇을 언제 쓸까: 같은 훅 리뷰 작업으로 비교](../entries/2026-12.md#ant-claude--p-claude-agent-sdk-중-무엇을-언제-쓸까-같은-훅-리뷰-작업으로-비교) (2026-12-03): 셋 다 스크립트·cron·CI에 Claude를 넣을 수 있지만, ant는 Claude API 공식 CLI라 요청 한 번에 응답 한 번이고 보낸 것만 알며(파일은 필드 값 전체가 @경로일 때만 인라인, --transform으로 응답 필터), claude -p는 UI만 뺀 Claude Code라 도구·CLAUDE.md·훅·MCP·스킬을 쓰며 스스로 파일을 찾아 읽고, Agent SDK는 같은 Claude Code를 Python·TypeScript에서 제어한다는 비교다.
 - [회사 데이터 창구를 MCP 서버 하나로: 역할별로 도구 자체를 만들어 Claude·Codex에 붙인 사례](../entries/2026-12.md#회사-데이터-창구를-mcp-서버-하나로-역할별로-도구-자체를-만들어-claudecodex에-붙인-사례) (2026-12-03): 10명 규모 핀테크 Cresium이 Slack에서 동료에게 데이터를 물어본 질문을 모아 세어 보고 가장 많은 질문(고객 계정 상태)부터 모듈로 만들어, 전 직원이 Claude·Codex에서 쓰는 사내 MCP 서버 Warden 하나로 데이터와 업무 작업을 묶은 과정을 정리한 글이다.
 - [에이전트용 Swift 핫 리로드: InjectionLite로 iOS UI 수정 확인을 몇 분에서 약 1초로](../entries/2026-12.md#에이전트용-swift-핫-리로드-injectionlite로-ios-ui-수정-확인을-몇-분에서-약-1초로) (2026-12-03): 네이티브 Swift 앱은 UI 한 줄을 고쳐도 다시 빌드·설치·실행해야 해서 코딩 에이전트가 검증 단계에서 오래 기다리는데, 오픈소스 InjectionLite로 시뮬레이터 앱에 핫 리로드를 붙여 큰 앱 기준 한 줄 수정 확인을 55초에서 첫 저장 약 7.9초, 이후 약 0.9초로 줄인 사례다.

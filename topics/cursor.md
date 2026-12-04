@@ -6,8 +6,9 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 70개, 최신순 / 70 entries, newest first.
+항목 71개, 최신순 / 71 entries, newest first.
 
+- [Chrome DevTools MCP: 코딩 에이전트가 Chrome을 직접 열어 콘솔·네트워크·성능을 확인](../entries/2026-12.md#chrome-devtools-mcp-코딩-에이전트가-chrome을-직접-열어-콘솔네트워크성능을-확인) (2026-12-03): Chrome 팀이 만든 Chrome DevTools MCP를 연결하면 에이전트가 브라우저에서 페이지를 열고 클릭·폼 입력·스크린샷을 하고, 콘솔 오류와 네트워크 요청을 읽고 페이지가 느린 이유까지 측정할 수 있다는 소개다.
 - [OpenAI·SpaceX 새 합의: Astra 등 OpenAI 모델이 Grok Build(옛 Cursor)에서 계속 제공](../entries/2026-12.md#openaispacex-새-합의-astra-등-openai-모델이-grok-build옛-cursor에서-계속-제공) (2026-12-03): OpenAI가 SpaceX 측과 새 합의를 맺어 Astra를 포함한 OpenAI 모델을 Build(옛 Cursor)에서 계속 쓸 수 있게 됐다고 공식 계정으로 밝혔다.
 - [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.
 - [AI가 쓴 코드에서 자주 나오는 '슬롭' 패턴과 고치는 법](../entries/2026-12.md#ai가-쓴-코드에서-자주-나오는-슬롭-패턴과-고치는-법) (2026-12-02): 겉보기엔 멀쩡하지만 코드와 유지보수 부담만 늘리는 AI 생성 코드 패턴을 슬롭 정도와 위험도(사소한 흠·유해함·시한폭탄)로 나눠 정리한 글이다.
