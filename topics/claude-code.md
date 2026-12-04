@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 191개, 최신순 / 191 entries, newest first.
+항목 193개, 최신순 / 193 entries, newest first.
 
+- [claude-code-setup: 프로젝트를 훑고 맞는 hooks·skills·MCP를 추천해 주는 Claude Code 공식 플러그인](../entries/2026-12.md#claude-code-setup-프로젝트를-훑고-맞는-hooksskillsmcp를-추천해-주는-claude-code-공식-플러그인) (2026-12-04): Anthropic 공식 플러그인 마켓플레이스에 있는 claude-code-setup은 코드베이스를 분석해 MCP 서버, Skills, Hooks, 서브에이전트, 슬래시 커맨드 분야별로 이 프로젝트에 맞는 자동화를 1~2개씩 추천해 준다.
+- [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
 - [Claude Managed Agents, Amazon Bedrock에서 퍼블릭 프리뷰](../entries/2026-12.md#claude-managed-agents-amazon-bedrock에서-퍼블릭-프리뷰) (2026-12-03): Claude Managed Agents를 Amazon Bedrock에서 퍼블릭 프리뷰로 쓸 수 있게 됐다.
 - [Chrome DevTools MCP: 코딩 에이전트가 Chrome을 직접 열어 콘솔·네트워크·성능을 확인](../entries/2026-12.md#chrome-devtools-mcp-코딩-에이전트가-chrome을-직접-열어-콘솔네트워크성능을-확인) (2026-12-03): Chrome 팀이 만든 Chrome DevTools MCP를 연결하면 에이전트가 브라우저에서 페이지를 열고 클릭·폼 입력·스크린샷을 하고, 콘솔 오류와 네트워크 요청을 읽고 페이지가 느린 이유까지 측정할 수 있다는 소개다.
 - [여러 코딩 에이전트를 결과 중심으로 굴리는 개인 워크플로: 작업 유형별 모드, worktree, coordinator](../entries/2026-12.md#여러-코딩-에이전트를-결과-중심으로-굴리는-개인-워크플로-작업-유형별-모드-worktree-coordinator) (2026-12-03): 모델과 에이전트(Claude Code, Codex, agy 등)는 상황에 따라 바꿔 쓰되 TUI 과정을 지켜보지 않고 결과와 사람이 결정할 지점만 보도록 짠 작업법 정리로, 문구 수정처럼 확실한 일은 바로 실행, 버그·작은 기능은 '분석 후 구현'으로 근본 원인을 찾게 하고 갈림길이 있으면 사람에게 묻게, 큰 기능은 설계를 여러 차례 다듬은 뒤 맡기는 식으로 작업 유형마다 모드를 나눈다.

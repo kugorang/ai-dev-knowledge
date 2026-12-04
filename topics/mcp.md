@@ -6,8 +6,11 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 80개, 최신순 / 80 entries, newest first.
+항목 83개, 최신순 / 83 entries, newest first.
 
+- [Antigravity 데스크톱 Computer Use 미리 보기와 Windows·Linux용 Cua Driver 연결](../entries/2026-12.md#antigravity-데스크톱-computer-use-미리-보기와-windowslinux용-cua-driver-연결) (2026-12-04): Antigravity에 데스크톱 앱을 직접 조작하는 Computer Use가 macOS용으로 준비 중이며, 여러 앱을 서브에이전트가 하나씩 맡아 동시에 돌리고 열린 앱은 전용 창에 보여 줘 진행 상황을 Antigravity 안에서 볼 수 있다.
+- [claude-code-setup: 프로젝트를 훑고 맞는 hooks·skills·MCP를 추천해 주는 Claude Code 공식 플러그인](../entries/2026-12.md#claude-code-setup-프로젝트를-훑고-맞는-hooksskillsmcp를-추천해-주는-claude-code-공식-플러그인) (2026-12-04): Anthropic 공식 플러그인 마켓플레이스에 있는 claude-code-setup은 코드베이스를 분석해 MCP 서버, Skills, Hooks, 서브에이전트, 슬래시 커맨드 분야별로 이 프로젝트에 맞는 자동화를 1~2개씩 추천해 준다.
+- [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
 - [Gemini API, 대화 중간에 시스템 지시·도구를 바꿔도 프롬프트 캐시 유지 (system_input)](../entries/2026-12.md#gemini-api-대화-중간에-시스템-지시도구를-바꿔도-프롬프트-캐시-유지-system_input) (2026-12-04): Gemini API의 Interactions API에 system_input 단계가 프리뷰로 추가돼, 긴 에이전트 세션 도중 새 규칙을 넣거나 함수 도구를 추가·제거해도 앞선 대화의 프롬프트 캐시가 깨지지 않는다.
 - [팀 봇 만들기 모범 사례: 사내 계정 발급 봇을 Grok Bot에 MCP로 붙이며 얻은 5가지 교훈](../entries/2026-12.md#팀-봇-만들기-모범-사례-사내-계정-발급-봇을-grok-bot에-mcp로-붙이며-얻은-5가지-교훈) (2026-12-03): 영업·채용·엔지니어링·지원팀이 계정과 크레딧을 발급하던 웹 폼을 Grok Bot 팀 봇으로 옮긴 경험담으로, 먼저 기존 API를 감싸 MCP로 만들고 기존 로그인·권한을 그대로 쓰되, 사용자별 한도·허용 도메인·위험 작업 승인 같은 제한은 봇의 기억이 아니라 MCP 자체에 박아 두라고 한다.
 - [Chrome DevTools MCP: 코딩 에이전트가 Chrome을 직접 열어 콘솔·네트워크·성능을 확인](../entries/2026-12.md#chrome-devtools-mcp-코딩-에이전트가-chrome을-직접-열어-콘솔네트워크성능을-확인) (2026-12-03): Chrome 팀이 만든 Chrome DevTools MCP를 연결하면 에이전트가 브라우저에서 페이지를 열고 클릭·폼 입력·스크린샷을 하고, 콘솔 오류와 네트워크 요청을 읽고 페이지가 느린 이유까지 측정할 수 있다는 소개다.

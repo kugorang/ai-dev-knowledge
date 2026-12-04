@@ -6,8 +6,9 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 109개, 최신순 / 109 entries, newest first.
+항목 110개, 최신순 / 110 entries, newest first.
 
+- [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
 - [여러 코딩 에이전트를 결과 중심으로 굴리는 개인 워크플로: 작업 유형별 모드, worktree, coordinator](../entries/2026-12.md#여러-코딩-에이전트를-결과-중심으로-굴리는-개인-워크플로-작업-유형별-모드-worktree-coordinator) (2026-12-03): 모델과 에이전트(Claude Code, Codex, agy 등)는 상황에 따라 바꿔 쓰되 TUI 과정을 지켜보지 않고 결과와 사람이 결정할 지점만 보도록 짠 작업법 정리로, 문구 수정처럼 확실한 일은 바로 실행, 버그·작은 기능은 '분석 후 구현'으로 근본 원인을 찾게 하고 갈림길이 있으면 사람에게 묻게, 큰 기능은 설계를 여러 차례 다듬은 뒤 맡기는 식으로 작업 유형마다 모드를 나눈다.
 - [Switch: Slack·Discord 채널을 Claude Code·Codex와 사람이 함께 쓰는 작업방으로 만드는 오픈소스](../entries/2026-12.md#switch-slackdiscord-채널을-claude-codecodex와-사람이-함께-쓰는-작업방으로-만드는-오픈소스) (2026-12-03): Switch는 Slack·Teams·Discord·Telegram·Mattermost 채널이나 자체 콘솔을 사람과 여러 코딩 에이전트가 같이 들어가는 '방'으로 묶는 오픈소스 오케스트레이션 계층으로, 대화·결정·문서·지시가 에이전트 세션이 아니라 방에 붙어 남는다.
 - [회사 데이터 창구를 MCP 서버 하나로: 역할별로 도구 자체를 만들어 Claude·Codex에 붙인 사례](../entries/2026-12.md#회사-데이터-창구를-mcp-서버-하나로-역할별로-도구-자체를-만들어-claudecodex에-붙인-사례) (2026-12-03): 10명 규모 핀테크 Cresium이 Slack에서 동료에게 데이터를 물어본 질문을 모아 세어 보고 가장 많은 질문(고객 계정 상태)부터 모듈로 만들어, 전 직원이 Claude·Codex에서 쓰는 사내 MCP 서버 Warden 하나로 데이터와 업무 작업을 묶은 과정을 정리한 글이다.

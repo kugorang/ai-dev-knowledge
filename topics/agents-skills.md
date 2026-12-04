@@ -6,8 +6,12 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 285개, 최신순 / 285 entries, newest first.
+항목 289개, 최신순 / 289 entries, newest first.
 
+- [Antigravity 데스크톱 Computer Use 미리 보기와 Windows·Linux용 Cua Driver 연결](../entries/2026-12.md#antigravity-데스크톱-computer-use-미리-보기와-windowslinux용-cua-driver-연결) (2026-12-04): Antigravity에 데스크톱 앱을 직접 조작하는 Computer Use가 macOS용으로 준비 중이며, 여러 앱을 서브에이전트가 하나씩 맡아 동시에 돌리고 열린 앱은 전용 창에 보여 줘 진행 상황을 Antigravity 안에서 볼 수 있다.
+- [Anthropic Terraform provider 공개 베타: Claude Managed Agents를 코드로 관리](../entries/2026-12.md#anthropic-terraform-provider-공개-베타-claude-managed-agents를-코드로-관리) (2026-12-04): Anthropic이 Terraform provider를 공개 베타로 내놓아 Claude Managed Agents, 워크스페이스, 멤버를 Terraform 코드로 정의하고 다른 인프라와 함께 버전 관리할 수 있게 했다.
+- [claude-code-setup: 프로젝트를 훑고 맞는 hooks·skills·MCP를 추천해 주는 Claude Code 공식 플러그인](../entries/2026-12.md#claude-code-setup-프로젝트를-훑고-맞는-hooksskillsmcp를-추천해-주는-claude-code-공식-플러그인) (2026-12-04): Anthropic 공식 플러그인 마켓플레이스에 있는 claude-code-setup은 코드베이스를 분석해 MCP 서버, Skills, Hooks, 서브에이전트, 슬래시 커맨드 분야별로 이 프로젝트에 맞는 자동화를 1~2개씩 추천해 준다.
+- [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
 - [Gemini API, 대화 중간에 시스템 지시·도구를 바꿔도 프롬프트 캐시 유지 (system_input)](../entries/2026-12.md#gemini-api-대화-중간에-시스템-지시도구를-바꿔도-프롬프트-캐시-유지-system_input) (2026-12-04): Gemini API의 Interactions API에 system_input 단계가 프리뷰로 추가돼, 긴 에이전트 세션 도중 새 규칙을 넣거나 함수 도구를 추가·제거해도 앞선 대화의 프롬프트 캐시가 깨지지 않는다.
 - [Antigravity에서 Gemini 4 Neon을 '회사'처럼 돌리는 하네스 10단계](../entries/2026-12.md#antigravity에서-gemini-4-neon을-회사처럼-돌리는-하네스-10단계) (2026-12-04): Gemini 4 Neon을 채팅창 한 번으로 쓰지 말고 Antigravity 안에서 계획하는 Neon(CEO), 병렬로 일하는 Hydrogen(직원), 결과를 검사하는 검증기(QA), 비용을 재는 스크립트(CFO)로 역할을 나눈 하네스로 돌리라는 글로, 저장소 파일을 '회사 규칙'으로 두고 하루치 AI 뉴스 스레드 작성 작업을 예로 설정·프롬프트·Python 코드를 단계별로 보여 준다.
 - [Claude Managed Agents, Amazon Bedrock에서 퍼블릭 프리뷰](../entries/2026-12.md#claude-managed-agents-amazon-bedrock에서-퍼블릭-프리뷰) (2026-12-03): Claude Managed Agents를 Amazon Bedrock에서 퍼블릭 프리뷰로 쓸 수 있게 됐다.
