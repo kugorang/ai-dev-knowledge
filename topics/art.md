@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 48개, 최신순 / 48 entries, newest first.
+항목 49개, 최신순 / 49 entries, newest first.
 
+- [Google AI Pro 할당량 아끼기: 풀별로 나눠 쓰고 Gemini·Antigravity 진행 상황을 MCP로 동기화](../entries/2026-12.md#google-ai-pro-할당량-아끼기-풀별로-나눠-쓰고-geminiantigravity-진행-상황을-mcp로-동기화) (2026-12-04): Gemini 앱, Antigravity, Google AI Studio, NotebookLM은 할당량을 따로 계산하므로 구독 할당량은 글쓰기·코딩에 남기고 이미지·영상 생성은 AI Studio 쪽으로 돌리라는 정리 글이다(글쓴이 실측으로 영상 한 번에 5시간 할당량의 절반이 사라졌다고 함).
 - [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
 - [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.
 - [이미지 모델 대신 코드로 그리게 하기: SVG·HTML·Blender 스크립트로 만든 AI 일러스트는 계속 고칠 수 있다](../entries/2026-12.md#이미지-모델-대신-코드로-그리게-하기-svghtmlblender-스크립트로-만든-ai-일러스트는-계속-고칠-수-있다) (2026-12-02): Simon Willison이 2026년 하반기 모델들이 시각적 디자인 능력이 좋아져, 이미지 생성 모델보다 코드로 그림을 그리게 하는 편이 더 쓸모 있다고 정리한 글이다.

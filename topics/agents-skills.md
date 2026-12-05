@@ -6,8 +6,15 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 289개, 최신순 / 289 entries, newest first.
+항목 296개, 최신순 / 296 entries, newest first.
 
+- [Antigravity 병렬 에이전트 새 UI: 컴포저에서 바로 worktree·클라우드 에이전트 실행, 사이드 스레드](../entries/2026-12.md#antigravity-병렬-에이전트-새-ui-컴포저에서-바로-worktree클라우드-에이전트-실행-사이드-스레드) (2026-12-05): Google Antigravity에 병렬 코딩 에이전트를 다루는 새 UI가 들어와, 컴포저에서 새 Git worktree나 클라우드 에이전트로 바로 작업을 띄울 수 있다.
+- [Claude Code 데스크톱 앱 개선: CLAUDE.md 자동 초안, /goal 미달 이유 카드, 실행 중 서브에이전트에 메시지](../entries/2026-12.md#claude-code-데스크톱-앱-개선-claudemd-자동-초안-goal-미달-이유-카드-실행-중-서브에이전트에-메시지) (2026-12-05): Claude Code 데스크톱 앱에서 Claude가 CLAUDE.md 초안을 써 주고 CLAUDE.md·메모리·settings.json을 앱 안에서 바로 고칠 수 있게 됐다(유료 플랜, 로컬 폴더).
+- [Google AI Pro 할당량 아끼기: 풀별로 나눠 쓰고 Gemini·Antigravity 진행 상황을 MCP로 동기화](../entries/2026-12.md#google-ai-pro-할당량-아끼기-풀별로-나눠-쓰고-geminiantigravity-진행-상황을-mcp로-동기화) (2026-12-04): Gemini 앱, Antigravity, Google AI Studio, NotebookLM은 할당량을 따로 계산하므로 구독 할당량은 글쓰기·코딩에 남기고 이미지·영상 생성은 AI Studio 쪽으로 돌리라는 정리 글이다(글쓴이 실측으로 영상 한 번에 5시간 할당량의 절반이 사라졌다고 함).
+- [Skills over MCP: 작업 절차를 SKILL.md로 떼어 MCP Resources로 공유하고 AGENTS.md를 1/3로 줄이기](../entries/2026-12.md#skills-over-mcp-작업-절차를-skillmd로-떼어-mcp-resources로-공유하고-agentsmd를-13로-줄이기) (2026-12-04): 모든 작업 절차를 AGENTS.md 하나에 쓰지 않고 작업별 SKILL.md로 나눠 필요할 때만 읽게 해 불필요한 컨텍스트를 줄인 사례를 소개한다.
+- [에이전트를 잘 쓰는 7단계: 신입처럼 브리프, 텍스트 메모리 폴더, 직접 만든 Skill, eval로 검증](../entries/2026-12.md#에이전트를-잘-쓰는-7단계-신입처럼-브리프-텍스트-메모리-폴더-직접-만든-skill-eval로-검증) (2026-12-04): 같은 모델을 써도 차이를 만드는 건 모델 바깥의 설정이라며, 복사해 쓸 수 있는 프롬프트·파일 예시와 함께 7단계를 정리한 장문 가이드다.
+- [수백만 줄 모노레포에서 Claude Code 쓰는 법: 인덱스 대신 에이전트 검색, 하위 폴더 CLAUDE.md, Stop 훅, LSP](../entries/2026-12.md#수백만-줄-모노레포에서-claude-code-쓰는-법-인덱스-대신-에이전트-검색-하위-폴더-claudemd-stop-훅-lsp) (2026-12-04): Anthropic이 정리한 대형 코드베이스용 Claude Code 설정을 다섯 가지로 요약한 글이다.
+- [에이전트용 문서를 코드·린트·테스트로 바꾸고 남은 지시문은 블라인드 ablation으로 검증하는 감사 프롬프트](../entries/2026-12.md#에이전트용-문서를-코드린트테스트로-바꾸고-남은-지시문은-블라인드-ablation으로-검증하는-감사-프롬프트) (2026-12-04): 저장소의 AGENTS.md·스킬·Cursor 규칙·설계 문서 같은 비정형 텍스트를 전부 목록으로 만들고, 각 주장을 '코드가 이미 말하는 것(삭제)', '기계적으로 강제 가능한 것(린터·타입·테스트·CI로 옮기고 삭제)', '사람 판단이 필요한 것(짧게만 유지)'으로 나누게 하는 프롬프트다.
 - [Antigravity 데스크톱 Computer Use 미리 보기와 Windows·Linux용 Cua Driver 연결](../entries/2026-12.md#antigravity-데스크톱-computer-use-미리-보기와-windowslinux용-cua-driver-연결) (2026-12-04): Antigravity에 데스크톱 앱을 직접 조작하는 Computer Use가 macOS용으로 준비 중이며, 여러 앱을 서브에이전트가 하나씩 맡아 동시에 돌리고 열린 앱은 전용 창에 보여 줘 진행 상황을 Antigravity 안에서 볼 수 있다.
 - [Anthropic Terraform provider 공개 베타: Claude Managed Agents를 코드로 관리](../entries/2026-12.md#anthropic-terraform-provider-공개-베타-claude-managed-agents를-코드로-관리) (2026-12-04): Anthropic이 Terraform provider를 공개 베타로 내놓아 Claude Managed Agents, 워크스페이스, 멤버를 Terraform 코드로 정의하고 다른 인프라와 함께 버전 관리할 수 있게 했다.
 - [claude-code-setup: 프로젝트를 훑고 맞는 hooks·skills·MCP를 추천해 주는 Claude Code 공식 플러그인](../entries/2026-12.md#claude-code-setup-프로젝트를-훑고-맞는-hooksskillsmcp를-추천해-주는-claude-code-공식-플러그인) (2026-12-04): Anthropic 공식 플러그인 마켓플레이스에 있는 claude-code-setup은 코드베이스를 분석해 MCP 서버, Skills, Hooks, 서브에이전트, 슬래시 커맨드 분야별로 이 프로젝트에 맞는 자동화를 1~2개씩 추천해 준다.

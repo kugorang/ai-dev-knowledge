@@ -6,8 +6,9 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 71개, 최신순 / 71 entries, newest first.
+항목 72개, 최신순 / 72 entries, newest first.
 
+- [에이전트용 문서를 코드·린트·테스트로 바꾸고 남은 지시문은 블라인드 ablation으로 검증하는 감사 프롬프트](../entries/2026-12.md#에이전트용-문서를-코드린트테스트로-바꾸고-남은-지시문은-블라인드-ablation으로-검증하는-감사-프롬프트) (2026-12-04): 저장소의 AGENTS.md·스킬·Cursor 규칙·설계 문서 같은 비정형 텍스트를 전부 목록으로 만들고, 각 주장을 '코드가 이미 말하는 것(삭제)', '기계적으로 강제 가능한 것(린터·타입·테스트·CI로 옮기고 삭제)', '사람 판단이 필요한 것(짧게만 유지)'으로 나누게 하는 프롬프트다.
 - [Chrome DevTools MCP: 코딩 에이전트가 Chrome을 직접 열어 콘솔·네트워크·성능을 확인](../entries/2026-12.md#chrome-devtools-mcp-코딩-에이전트가-chrome을-직접-열어-콘솔네트워크성능을-확인) (2026-12-03): Chrome 팀이 만든 Chrome DevTools MCP를 연결하면 에이전트가 브라우저에서 페이지를 열고 클릭·폼 입력·스크린샷을 하고, 콘솔 오류와 네트워크 요청을 읽고 페이지가 느린 이유까지 측정할 수 있다는 소개다.
 - [OpenAI·SpaceX 새 합의: Astra 등 OpenAI 모델이 Grok Build(옛 Cursor)에서 계속 제공](../entries/2026-12.md#openaispacex-새-합의-astra-등-openai-모델이-grok-build옛-cursor에서-계속-제공) (2026-12-03): OpenAI가 SpaceX 측과 새 합의를 맺어 Astra를 포함한 OpenAI 모델을 Build(옛 Cursor)에서 계속 쓸 수 있게 됐다고 공식 계정으로 밝혔다.
 - [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.

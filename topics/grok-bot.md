@@ -8,8 +8,10 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 53개, 최신순 / 53 entries, newest first.
+항목 55개, 최신순 / 55 entries, newest first.
 
+- [Grok Bot이 작업을 나눠 맡기는 코딩 파이프라인: 일반 작업은 Antigravity CLI, 위험 작업은 Grok Build, PR 하나로 사람 승인](../entries/2026-12.md#grok-bot이-작업을-나눠-맡기는-코딩-파이프라인-일반-작업은-antigravity-cli-위험-작업은-grok-build-pr-하나로-사람-승인) (2026-12-05): 원하는 걸 Grok Bot에 말하면 봇이 도구를 고르는데, 대부분의 작업은 Gemini 4 Neon 기반 Antigravity CLI로 보내고 DB 변경·데이터 이전 같은 위험한 작업은 Grok Build로 보내며, Gemini 할당량이 떨어지면 Grok Build가 이어받는 구성이다.
+- [에이전트를 잘 쓰는 7단계: 신입처럼 브리프, 텍스트 메모리 폴더, 직접 만든 Skill, eval로 검증](../entries/2026-12.md#에이전트를-잘-쓰는-7단계-신입처럼-브리프-텍스트-메모리-폴더-직접-만든-skill-eval로-검증) (2026-12-04): 같은 모델을 써도 차이를 만드는 건 모델 바깥의 설정이라며, 복사해 쓸 수 있는 프롬프트·파일 예시와 함께 7단계를 정리한 장문 가이드다.
 - [팀 봇 만들기 모범 사례: 사내 계정 발급 봇을 Grok Bot에 MCP로 붙이며 얻은 5가지 교훈](../entries/2026-12.md#팀-봇-만들기-모범-사례-사내-계정-발급-봇을-grok-bot에-mcp로-붙이며-얻은-5가지-교훈) (2026-12-03): 영업·채용·엔지니어링·지원팀이 계정과 크레딧을 발급하던 웹 폼을 Grok Bot 팀 봇으로 옮긴 경험담으로, 먼저 기존 API를 감싸 MCP로 만들고 기존 로그인·권한을 그대로 쓰되, 사용자별 한도·허용 도메인·위험 작업 승인 같은 제한은 봇의 기억이 아니라 MCP 자체에 박아 두라고 한다.
 - [OpenAI·SpaceX 새 합의: Astra 등 OpenAI 모델이 Grok Build(옛 Cursor)에서 계속 제공](../entries/2026-12.md#openaispacex-새-합의-astra-등-openai-모델이-grok-build옛-cursor에서-계속-제공) (2026-12-03): OpenAI가 SpaceX 측과 새 합의를 맺어 Astra를 포함한 OpenAI 모델을 Build(옛 Cursor)에서 계속 쓸 수 있게 됐다고 공식 계정으로 밝혔다.
 - [Grok Bot + Orca: 로컬 Orca를 MCP로 붙여 Claude Code·Codex·Antigravity에 코딩 작업 나눠 맡기기](../entries/2026-12.md#grok-bot--orca-로컬-orca를-mcp로-붙여-claude-codecodexantigravity에-코딩-작업-나눠-맡기기) (2026-12-02): 로컬 에이전트 조율 도구 Orca를 설치한 컴퓨터에서 Claude·Codex·Grok·Antigravity에 로그인해 두고, 읽기 전용 작은 작업으로 먼저 동작을 확인한 뒤 orca-mcp와 터널로 Orca를 외부에 노출해 Grok Bot에 "add a custom mcp server called orca at <URL>"처럼 custom mcp server라고 명시해 추가하는 구성이다.

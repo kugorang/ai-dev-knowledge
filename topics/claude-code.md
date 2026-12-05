@@ -6,8 +6,13 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 193개, 최신순 / 193 entries, newest first.
+항목 198개, 최신순 / 198 entries, newest first.
 
+- [Claude Code 데스크톱 앱 개선: CLAUDE.md 자동 초안, /goal 미달 이유 카드, 실행 중 서브에이전트에 메시지](../entries/2026-12.md#claude-code-데스크톱-앱-개선-claudemd-자동-초안-goal-미달-이유-카드-실행-중-서브에이전트에-메시지) (2026-12-05): Claude Code 데스크톱 앱에서 Claude가 CLAUDE.md 초안을 써 주고 CLAUDE.md·메모리·settings.json을 앱 안에서 바로 고칠 수 있게 됐다(유료 플랜, 로컬 폴더).
+- [Skills over MCP: 작업 절차를 SKILL.md로 떼어 MCP Resources로 공유하고 AGENTS.md를 1/3로 줄이기](../entries/2026-12.md#skills-over-mcp-작업-절차를-skillmd로-떼어-mcp-resources로-공유하고-agentsmd를-13로-줄이기) (2026-12-04): 모든 작업 절차를 AGENTS.md 하나에 쓰지 않고 작업별 SKILL.md로 나눠 필요할 때만 읽게 해 불필요한 컨텍스트를 줄인 사례를 소개한다.
+- [에이전트를 잘 쓰는 7단계: 신입처럼 브리프, 텍스트 메모리 폴더, 직접 만든 Skill, eval로 검증](../entries/2026-12.md#에이전트를-잘-쓰는-7단계-신입처럼-브리프-텍스트-메모리-폴더-직접-만든-skill-eval로-검증) (2026-12-04): 같은 모델을 써도 차이를 만드는 건 모델 바깥의 설정이라며, 복사해 쓸 수 있는 프롬프트·파일 예시와 함께 7단계를 정리한 장문 가이드다.
+- [수백만 줄 모노레포에서 Claude Code 쓰는 법: 인덱스 대신 에이전트 검색, 하위 폴더 CLAUDE.md, Stop 훅, LSP](../entries/2026-12.md#수백만-줄-모노레포에서-claude-code-쓰는-법-인덱스-대신-에이전트-검색-하위-폴더-claudemd-stop-훅-lsp) (2026-12-04): Anthropic이 정리한 대형 코드베이스용 Claude Code 설정을 다섯 가지로 요약한 글이다.
+- [에이전트용 문서를 코드·린트·테스트로 바꾸고 남은 지시문은 블라인드 ablation으로 검증하는 감사 프롬프트](../entries/2026-12.md#에이전트용-문서를-코드린트테스트로-바꾸고-남은-지시문은-블라인드-ablation으로-검증하는-감사-프롬프트) (2026-12-04): 저장소의 AGENTS.md·스킬·Cursor 규칙·설계 문서 같은 비정형 텍스트를 전부 목록으로 만들고, 각 주장을 '코드가 이미 말하는 것(삭제)', '기계적으로 강제 가능한 것(린터·타입·테스트·CI로 옮기고 삭제)', '사람 판단이 필요한 것(짧게만 유지)'으로 나누게 하는 프롬프트다.
 - [claude-code-setup: 프로젝트를 훑고 맞는 hooks·skills·MCP를 추천해 주는 Claude Code 공식 플러그인](../entries/2026-12.md#claude-code-setup-프로젝트를-훑고-맞는-hooksskillsmcp를-추천해-주는-claude-code-공식-플러그인) (2026-12-04): Anthropic 공식 플러그인 마켓플레이스에 있는 claude-code-setup은 코드베이스를 분석해 MCP 서버, Skills, Hooks, 서브에이전트, 슬래시 커맨드 분야별로 이 프로젝트에 맞는 자동화를 1~2개씩 추천해 준다.
 - [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
 - [Claude Managed Agents, Amazon Bedrock에서 퍼블릭 프리뷰](../entries/2026-12.md#claude-managed-agents-amazon-bedrock에서-퍼블릭-프리뷰) (2026-12-03): Claude Managed Agents를 Amazon Bedrock에서 퍼블릭 프리뷰로 쓸 수 있게 됐다.

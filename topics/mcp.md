@@ -6,8 +6,11 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 83개, 최신순 / 83 entries, newest first.
+항목 86개, 최신순 / 86 entries, newest first.
 
+- [Google AI Pro 할당량 아끼기: 풀별로 나눠 쓰고 Gemini·Antigravity 진행 상황을 MCP로 동기화](../entries/2026-12.md#google-ai-pro-할당량-아끼기-풀별로-나눠-쓰고-geminiantigravity-진행-상황을-mcp로-동기화) (2026-12-04): Gemini 앱, Antigravity, Google AI Studio, NotebookLM은 할당량을 따로 계산하므로 구독 할당량은 글쓰기·코딩에 남기고 이미지·영상 생성은 AI Studio 쪽으로 돌리라는 정리 글이다(글쓴이 실측으로 영상 한 번에 5시간 할당량의 절반이 사라졌다고 함).
+- [Skills over MCP: 작업 절차를 SKILL.md로 떼어 MCP Resources로 공유하고 AGENTS.md를 1/3로 줄이기](../entries/2026-12.md#skills-over-mcp-작업-절차를-skillmd로-떼어-mcp-resources로-공유하고-agentsmd를-13로-줄이기) (2026-12-04): 모든 작업 절차를 AGENTS.md 하나에 쓰지 않고 작업별 SKILL.md로 나눠 필요할 때만 읽게 해 불필요한 컨텍스트를 줄인 사례를 소개한다.
+- [수백만 줄 모노레포에서 Claude Code 쓰는 법: 인덱스 대신 에이전트 검색, 하위 폴더 CLAUDE.md, Stop 훅, LSP](../entries/2026-12.md#수백만-줄-모노레포에서-claude-code-쓰는-법-인덱스-대신-에이전트-검색-하위-폴더-claudemd-stop-훅-lsp) (2026-12-04): Anthropic이 정리한 대형 코드베이스용 Claude Code 설정을 다섯 가지로 요약한 글이다.
 - [Antigravity 데스크톱 Computer Use 미리 보기와 Windows·Linux용 Cua Driver 연결](../entries/2026-12.md#antigravity-데스크톱-computer-use-미리-보기와-windowslinux용-cua-driver-연결) (2026-12-04): Antigravity에 데스크톱 앱을 직접 조작하는 Computer Use가 macOS용으로 준비 중이며, 여러 앱을 서브에이전트가 하나씩 맡아 동시에 돌리고 열린 앱은 전용 창에 보여 줘 진행 상황을 Antigravity 안에서 볼 수 있다.
 - [claude-code-setup: 프로젝트를 훑고 맞는 hooks·skills·MCP를 추천해 주는 Claude Code 공식 플러그인](../entries/2026-12.md#claude-code-setup-프로젝트를-훑고-맞는-hooksskillsmcp를-추천해-주는-claude-code-공식-플러그인) (2026-12-04): Anthropic 공식 플러그인 마켓플레이스에 있는 claude-code-setup은 코드베이스를 분석해 MCP 서버, Skills, Hooks, 서브에이전트, 슬래시 커맨드 분야별로 이 프로젝트에 맞는 자동화를 1~2개씩 추천해 준다.
 - [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
