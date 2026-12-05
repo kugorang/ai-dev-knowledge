@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 86개, 최신순 / 86 entries, newest first.
+항목 87개, 최신순 / 87 entries, newest first.
 
+- [ChatGPT 앱(원격 MCP) 위젯 도메인이 12월 15일부터 바뀜: CORS·frame-ancestors 허용 목록 점검](../entries/2026-12.md#chatgpt-앱원격-mcp-위젯-도메인이-12월-15일부터-바뀜-corsframe-ancestors-허용-목록-점검) (2026-12-05): ChatGPT에 등록한 원격 MCP 앱의 위젯 UI가 올라가는 서브도메인이 MCP 서버 URL의 SHA-256 해시 앞 32자리로 만든 mcp-endpoint-<해시>.web-sandbox.oaiusercontent.com 형식으로 바뀐다.
 - [Google AI Pro 할당량 아끼기: 풀별로 나눠 쓰고 Gemini·Antigravity 진행 상황을 MCP로 동기화](../entries/2026-12.md#google-ai-pro-할당량-아끼기-풀별로-나눠-쓰고-geminiantigravity-진행-상황을-mcp로-동기화) (2026-12-04): Gemini 앱, Antigravity, Google AI Studio, NotebookLM은 할당량을 따로 계산하므로 구독 할당량은 글쓰기·코딩에 남기고 이미지·영상 생성은 AI Studio 쪽으로 돌리라는 정리 글이다(글쓴이 실측으로 영상 한 번에 5시간 할당량의 절반이 사라졌다고 함).
 - [Skills over MCP: 작업 절차를 SKILL.md로 떼어 MCP Resources로 공유하고 AGENTS.md를 1/3로 줄이기](../entries/2026-12.md#skills-over-mcp-작업-절차를-skillmd로-떼어-mcp-resources로-공유하고-agentsmd를-13로-줄이기) (2026-12-04): 모든 작업 절차를 AGENTS.md 하나에 쓰지 않고 작업별 SKILL.md로 나눠 필요할 때만 읽게 해 불필요한 컨텍스트를 줄인 사례를 소개한다.
 - [수백만 줄 모노레포에서 Claude Code 쓰는 법: 인덱스 대신 에이전트 검색, 하위 폴더 CLAUDE.md, Stop 훅, LSP](../entries/2026-12.md#수백만-줄-모노레포에서-claude-code-쓰는-법-인덱스-대신-에이전트-검색-하위-폴더-claudemd-stop-훅-lsp) (2026-12-04): Anthropic이 정리한 대형 코드베이스용 Claude Code 설정을 다섯 가지로 요약한 글이다.

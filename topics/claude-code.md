@@ -6,9 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 198개, 최신순 / 198 entries, newest first.
+항목 199개, 최신순 / 199 entries, newest first.
 
 - [Claude Code 데스크톱 앱 개선: CLAUDE.md 자동 초안, /goal 미달 이유 카드, 실행 중 서브에이전트에 메시지](../entries/2026-12.md#claude-code-데스크톱-앱-개선-claudemd-자동-초안-goal-미달-이유-카드-실행-중-서브에이전트에-메시지) (2026-12-05): Claude Code 데스크톱 앱에서 Claude가 CLAUDE.md 초안을 써 주고 CLAUDE.md·메모리·settings.json을 앱 안에서 바로 고칠 수 있게 됐다(유료 플랜, 로컬 폴더).
+- [Uber의 에이전트 스킬 5,000개 운영법: 공유 저장소, 점진적 로딩, 도구 간 호환 계층 aifx](../entries/2026-12.md#uber의-에이전트-스킬-5000개-운영법-공유-저장소-점진적-로딩-도구-간-호환-계층-aifx) (2026-12-04): Uber는 사내 스킬을 Git 저장소 하나에 모으고, 스킬마다 SKILL.md와 선택적인 스크립트·참고 파일을 담은 디렉터리를 둬서 1년 만에 5,000개 넘게, 한 달 100만 회 넘는 호출 규모로 키웠다.
 - [Skills over MCP: 작업 절차를 SKILL.md로 떼어 MCP Resources로 공유하고 AGENTS.md를 1/3로 줄이기](../entries/2026-12.md#skills-over-mcp-작업-절차를-skillmd로-떼어-mcp-resources로-공유하고-agentsmd를-13로-줄이기) (2026-12-04): 모든 작업 절차를 AGENTS.md 하나에 쓰지 않고 작업별 SKILL.md로 나눠 필요할 때만 읽게 해 불필요한 컨텍스트를 줄인 사례를 소개한다.
 - [에이전트를 잘 쓰는 7단계: 신입처럼 브리프, 텍스트 메모리 폴더, 직접 만든 Skill, eval로 검증](../entries/2026-12.md#에이전트를-잘-쓰는-7단계-신입처럼-브리프-텍스트-메모리-폴더-직접-만든-skill-eval로-검증) (2026-12-04): 같은 모델을 써도 차이를 만드는 건 모델 바깥의 설정이라며, 복사해 쓸 수 있는 프롬프트·파일 예시와 함께 7단계를 정리한 장문 가이드다.
 - [수백만 줄 모노레포에서 Claude Code 쓰는 법: 인덱스 대신 에이전트 검색, 하위 폴더 CLAUDE.md, Stop 훅, LSP](../entries/2026-12.md#수백만-줄-모노레포에서-claude-code-쓰는-법-인덱스-대신-에이전트-검색-하위-폴더-claudemd-stop-훅-lsp) (2026-12-04): Anthropic이 정리한 대형 코드베이스용 Claude Code 설정을 다섯 가지로 요약한 글이다.

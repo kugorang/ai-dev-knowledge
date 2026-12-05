@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 26개, 최신순 / 26 entries, newest first.
+항목 27개, 최신순 / 27 entries, newest first.
 
+- [ChatGPT 앱(원격 MCP) 위젯 도메인이 12월 15일부터 바뀜: CORS·frame-ancestors 허용 목록 점검](../entries/2026-12.md#chatgpt-앱원격-mcp-위젯-도메인이-12월-15일부터-바뀜-corsframe-ancestors-허용-목록-점검) (2026-12-05): ChatGPT에 등록한 원격 MCP 앱의 위젯 UI가 올라가는 서브도메인이 MCP 서버 URL의 SHA-256 해시 앞 32자리로 만든 mcp-endpoint-<해시>.web-sandbox.oaiusercontent.com 형식으로 바뀐다.
 - [OpenAI·SpaceX 새 합의: Astra 등 OpenAI 모델이 Grok Build(옛 Cursor)에서 계속 제공](../entries/2026-12.md#openaispacex-새-합의-astra-등-openai-모델이-grok-build옛-cursor에서-계속-제공) (2026-12-03): OpenAI가 SpaceX 측과 새 합의를 맺어 Astra를 포함한 OpenAI 모델을 Build(옛 Cursor)에서 계속 쓸 수 있게 됐다고 공식 계정으로 밝혔다.
 - [OpenAI Developers 플러그인에 기존 LLM 앱을 Responses API로 옮기는 마이그레이션 스킬 추가](../entries/2026-12.md#openai-developers-플러그인에-기존-llm-앱을-responses-api로-옮기는-마이그레이션-스킬-추가) (2026-12-03): ChatGPT와 Codex에서 쓰는 OpenAI Developers 플러그인에 기존 LLM 앱을 OpenAI Responses API로 이전해 주는 스킬이 기본으로 들어갔다.
 - [ChatGPT dot, Plus·Pro·Business·Enterprise에 전 세계 포함: EU·영국 등도 출시](../entries/2026-12.md#chatgpt-dot-plusprobusinessenterprise에-전-세계-포함-eu영국-등도-출시) (2026-12-02): OpenAI가 dot을 Plus, Pro, Business, Enterprise 요금제에 전 세계적으로 포함시켰고, 그동안 빠져 있던 EU·영국·아이슬란드·노르웨이·스위스·리히텐슈타인에도 ChatGPT에서 순차 배포한다.
