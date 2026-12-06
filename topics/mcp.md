@@ -6,8 +6,13 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 87개, 최신순 / 87 entries, newest first.
+항목 92개, 최신순 / 92 entries, newest first.
 
+- [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.
+- [Gemini 웹 Task 모드: VM에서 리눅스 명령·Claude Code·Codex CLI 실행, 네트워크 접근은 설정에서 켜기](../entries/2026-12.md#gemini-웹-task-모드-vm에서-리눅스-명령claude-codecodex-cli-실행-네트워크-접근은-설정에서-켜기) (2026-12-06): Gemini 웹의 Task 모드는 내부 가상 머신에서 AI가 리눅스 명령을 실행하고 APT·npm·pip로 도구를 설치하며, Python·Node.js 실행, GitHub·Hugging Face에서 받아 오기, Claude Code·Codex CLI 실행, MCP로 외부 개발 환경 조작, 파일·도구 유지, 예약 실행까지 할 수 있다고 한다.
+- [OpenAI mcpfs: MCP 서버를 읽기 전용 파일시스템으로 마운트해 도구를 셸 명령처럼 쓰기](../entries/2026-12.md#openai-mcpfs-mcp-서버를-읽기-전용-파일시스템으로-마운트해-도구를-셸-명령처럼-쓰기) (2026-12-05): OpenAI가 공개한 개발자 데모 mcpfs는 하나 이상의 MCP 서버를 Linux FUSE나 virtio-fs로 읽기 전용 파일시스템에 마운트해, 리소스와 스킬 파일은 일반 유닉스 도구로 열고 각 도구는 이름 있는 옵션이나 JSON 입력을 받는 셸 명령으로 실행하게 한다.
+- [is-agentic 점수를 기준으로 주고 프롬프트 한 줄로 사이트를 에이전트 친화적으로](../entries/2026-12.md#is-agentic-점수를-기준으로-주고-프롬프트-한-줄로-사이트를-에이전트-친화적으로) (2026-12-05): 작성자는 자기 사이트(ismywebsitepostquantum.vercel.app)에 "is-agentic 기준으로 100% 에이전트 친화적으로 만들어"라는 프롬프트 하나만 줘서 MCP를 붙이고 is-agentic 점수 100/100을 받았다고 한다.
+- [Google Workspace 공식 CLI gwscli와 Drive MCP: Antigravity·Claude Code·Codex에서 Drive 다루기](../entries/2026-12.md#google-workspace-공식-cli-gwscli와-drive-mcp-antigravityclaude-codecodex에서-drive-다루기) (2026-12-05): Google 공식 Workspace CLI `gwscli`는 Claude Code·Codex·Antigravity 같은 에이전트를 Workspace 서비스에 연결하는 터미널 클라이언트로, 설치 뒤 `gwscli auth login`으로 계정을 연결하고 `gwscli skills install --dir ~/.agents/skills`(Claude Code는 `~/.claude/skills`)로 패키지된 스킬을 깔면 평소 말로 Drive 파일 검색·읽기·업로드를 시킬 수 있다.
 - [ChatGPT 앱(원격 MCP) 위젯 도메인이 12월 15일부터 바뀜: CORS·frame-ancestors 허용 목록 점검](../entries/2026-12.md#chatgpt-앱원격-mcp-위젯-도메인이-12월-15일부터-바뀜-corsframe-ancestors-허용-목록-점검) (2026-12-05): ChatGPT에 등록한 원격 MCP 앱의 위젯 UI가 올라가는 서브도메인이 MCP 서버 URL의 SHA-256 해시 앞 32자리로 만든 mcp-endpoint-<해시>.web-sandbox.oaiusercontent.com 형식으로 바뀐다.
 - [Google AI Pro 할당량 아끼기: 풀별로 나눠 쓰고 Gemini·Antigravity 진행 상황을 MCP로 동기화](../entries/2026-12.md#google-ai-pro-할당량-아끼기-풀별로-나눠-쓰고-geminiantigravity-진행-상황을-mcp로-동기화) (2026-12-04): Gemini 앱, Antigravity, Google AI Studio, NotebookLM은 할당량을 따로 계산하므로 구독 할당량은 글쓰기·코딩에 남기고 이미지·영상 생성은 AI Studio 쪽으로 돌리라는 정리 글이다(글쓴이 실측으로 영상 한 번에 5시간 할당량의 절반이 사라졌다고 함).
 - [Skills over MCP: 작업 절차를 SKILL.md로 떼어 MCP Resources로 공유하고 AGENTS.md를 1/3로 줄이기](../entries/2026-12.md#skills-over-mcp-작업-절차를-skillmd로-떼어-mcp-resources로-공유하고-agentsmd를-13로-줄이기) (2026-12-04): 모든 작업 절차를 AGENTS.md 하나에 쓰지 않고 작업별 SKILL.md로 나눠 필요할 때만 읽게 해 불필요한 컨텍스트를 줄인 사례를 소개한다.

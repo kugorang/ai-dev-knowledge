@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 115개, 최신순 / 115 entries, newest first.
+항목 117개, 최신순 / 117 entries, newest first.
 
+- [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.
+- [Google Workspace 공식 CLI gwscli와 Drive MCP: Antigravity·Claude Code·Codex에서 Drive 다루기](../entries/2026-12.md#google-workspace-공식-cli-gwscli와-drive-mcp-antigravityclaude-codecodex에서-drive-다루기) (2026-12-05): Google 공식 Workspace CLI `gwscli`는 Claude Code·Codex·Antigravity 같은 에이전트를 Workspace 서비스에 연결하는 터미널 클라이언트로, 설치 뒤 `gwscli auth login`으로 계정을 연결하고 `gwscli skills install --dir ~/.agents/skills`(Claude Code는 `~/.claude/skills`)로 패키지된 스킬을 깔면 평소 말로 Drive 파일 검색·읽기·업로드를 시킬 수 있다.
 - [Codex CLI 0.174.0: codex --cloud로 터미널에서 클라우드 채팅, /status 사용량 탭](../entries/2026-12.md#codex-cli-01740-codex---cloud로-터미널에서-클라우드-채팅-status-사용량-탭) (2026-12-04): Codex CLI 0.174.0부터 `codex --cloud`로 클라우드 채팅을 시작하고 `codex resume --cloud`로 다시 열 수 있으며, `--env <ENV_ID>`로 환경을 고르면 프로젝트별로 기억한다.
 - [Uber의 에이전트 스킬 5,000개 운영법: 공유 저장소, 점진적 로딩, 도구 간 호환 계층 aifx](../entries/2026-12.md#uber의-에이전트-스킬-5000개-운영법-공유-저장소-점진적-로딩-도구-간-호환-계층-aifx) (2026-12-04): Uber는 사내 스킬을 Git 저장소 하나에 모으고, 스킬마다 SKILL.md와 선택적인 스크립트·참고 파일을 담은 디렉터리를 둬서 1년 만에 5,000개 넘게, 한 달 100만 회 넘는 호출 규모로 키웠다.
 - [Skills over MCP: 작업 절차를 SKILL.md로 떼어 MCP Resources로 공유하고 AGENTS.md를 1/3로 줄이기](../entries/2026-12.md#skills-over-mcp-작업-절차를-skillmd로-떼어-mcp-resources로-공유하고-agentsmd를-13로-줄이기) (2026-12-04): 모든 작업 절차를 AGENTS.md 하나에 쓰지 않고 작업별 SKILL.md로 나눠 필요할 때만 읽게 해 불필요한 컨텍스트를 줄인 사례를 소개한다.

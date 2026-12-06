@@ -6,9 +6,11 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 44개, 최신순 / 44 entries, newest first.
+항목 46개, 최신순 / 46 entries, newest first.
 
+- [LEST: Claude Code로 만든 C64용 1인칭 3D 게임과 빌드·테스트 구성](../entries/2026-12.md#lest-claude-code로-만든-c64용-1인칭-3d-게임과-빌드테스트-구성) (2026-12-05): Commodore 64 실기에서 도는 1인칭 3D 게임 LEST의 코드·아트·음악·레벨 디자인을 작성자가 Claude Code와 함께 만들어 MIT로 공개했다.
 - [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.
+- [아는 단어만큼만 요청할 수 있다: 에이전트에게 쓸 설계 용어 익히기](../entries/2026-12.md#아는-단어만큼만-요청할-수-있다-에이전트에게-쓸-설계-용어-익히기) (2026-12-03): pstack 작성자 Lauren Tan(@poteto)은 상상할 수 있는 것만 요청할 수 있으니 새 단어를 배우라며, 에이전트에게 원하는 동작을 정확히 주문할 때 쓸 용어를 나열했다.
 - [Gemini 4 Live 출시: 첫 음성 응답 3배 이상 빨라진 실시간 음성 모델, AI Studio·Gemini API에서 사용](../entries/2026-12.md#gemini-4-live-출시-첫-음성-응답-3배-이상-빨라진-실시간-음성-모델-ai-studiogemini-api에서-사용) (2026-12-03): Google이 Gemini Audio 계열 새 모델 Gemini 4 Live와 Gemini 4 Live Translate를 공개했다.
 - [Scenario 3D OS: 코딩 에이전트에 리깅·모델링·PBR·월드·엔진 내보내기까지 3D 제작 스킬을 통째로 붙이는 오픈소스 스킬 모음](../entries/2026-12.md#scenario-3d-os-코딩-에이전트에-리깅모델링pbr월드엔진-내보내기까지-3d-제작-스킬을-통째로-붙이는-오픈소스-스킬-모음) (2026-12-03): Scenario가 코딩 에이전트용 3D 제작 스킬 묶음 '3D OS'를 GitHub에 공개했다.
 - [Codex의 SVG & 3D Design 플러그인: 편집 가능한 일러스트·인터랙티브 그래픽·3D 모델 만들기](../entries/2026-12.md#codex의-svg--3d-design-플러그인-편집-가능한-일러스트인터랙티브-그래픽3d-모델-만들기) (2026-12-02): OpenAI Developers가 Codex의 SVG & 3D Design 플러그인으로 SVG를 만들어 본 적 없거나 Blender를 열어 본 적 없는 사람도 편집 가능한 일러스트, 인터랙티브 그래픽, 3D 모델을 만드는 과정을 영상으로 소개했다.
