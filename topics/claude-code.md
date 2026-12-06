@@ -6,9 +6,12 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 204개, 최신순 / 204 entries, newest first.
+항목 207개, 최신순 / 207 entries, newest first.
 
+- [Anthropic의 기업용 코딩 에이전트 보안 가이드: 단기 토큰, 권한 규칙·훅·샌드박스, 잠긴 관리 설정](../entries/2026-12.md#anthropic의-기업용-코딩-에이전트-보안-가이드-단기-토큰-권한-규칙훅샌드박스-잠긴-관리-설정) (2026-12-06): 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 움직이므로, 모델의 위험 판단과 별개로 실행 전 검사·격리·중앙 정책을 겹쳐 피해 범위를 줄이라는 Claude Team·Enterprise 대상 가이드다.
+- [EOS: Claude Code·Codex·Antigravity·Grok Build가 한 저장소를 충돌 없이 나눠 쓰게 하는 Git 기반 작업 관리 오픈소스](../entries/2026-12.md#eos-claude-codecodexantigravitygrok-build가-한-저장소를-충돌-없이-나눠-쓰게-하는-git-기반-작업-관리-오픈소스) (2026-12-06): Nova Spivack이 공개한 EOS는 저장소 안의 Markdown·YAML 파일로 에픽·스펙·작업 카드·결정·증거를 관리해, 여러 코딩 에이전트와 사람이 같은 저장소에서 동시에 일해도 기억이 끊기거나 서로 덮어쓰지 않게 하는 도구다.
 - [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.
+- [Claude Code로 1년 뒤에도 믿을 수 있는 세컨드 브레인 만들기: raw는 deny로 잠그고, 인용 검사 스크립트와 훅으로 자동 점검](../entries/2026-12.md#claude-code로-1년-뒤에도-믿을-수-있는-세컨드-브레인-만들기-raw는-deny로-잠그고-인용-검사-스크립트와-훅으로-자동-점검) (2026-12-05): Karpathy의 마크다운 위키 아이디어를 Claude Code로 실제 구축하는 단계별 가이드로, 원본은 raw/, 모델이 쓰는 페이지는 wiki/에 두고 CLAUDE.md는 직접 쓰지 말고 Claude가 인터뷰해서 200줄 이하로 만들게 한다.
 - [LEST: Claude Code로 만든 C64용 1인칭 3D 게임과 빌드·테스트 구성](../entries/2026-12.md#lest-claude-code로-만든-c64용-1인칭-3d-게임과-빌드테스트-구성) (2026-12-05): Commodore 64 실기에서 도는 1인칭 3D 게임 LEST의 코드·아트·음악·레벨 디자인을 작성자가 Claude Code와 함께 만들어 MIT로 공개했다.
 - [claude.ai/changelog: Claude·Claude Code·Claude Platform 업데이트를 한곳에서](../entries/2026-12.md#claudeaichangelog-claudeclaude-codeclaude-platform-업데이트를-한곳에서) (2026-12-05): Claude, Claude Code, Claude Platform의 업데이트 소식을 한곳에 모은 새 페이지 claude.ai/changelog가 생겼다.
 - [Google Workspace 공식 CLI gwscli와 Drive MCP: Antigravity·Claude Code·Codex에서 Drive 다루기](../entries/2026-12.md#google-workspace-공식-cli-gwscli와-drive-mcp-antigravityclaude-codecodex에서-drive-다루기) (2026-12-05): Google 공식 Workspace CLI `gwscli`는 Claude Code·Codex·Antigravity 같은 에이전트를 Workspace 서비스에 연결하는 터미널 클라이언트로, 설치 뒤 `gwscli auth login`으로 계정을 연결하고 `gwscli skills install --dir ~/.agents/skills`(Claude Code는 `~/.claude/skills`)로 패키지된 스킬을 깔면 평소 말로 Drive 파일 검색·읽기·업로드를 시킬 수 있다.

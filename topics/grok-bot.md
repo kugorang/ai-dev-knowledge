@@ -8,9 +8,12 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 57개, 최신순 / 57 entries, newest first.
+항목 60개, 최신순 / 60 entries, newest first.
 
+- [Grok Bot에 무료 Google Voice 번호를 주면 봇이 자기 번호로 문자·전화](../entries/2026-12.md#grok-bot에-무료-google-voice-번호를-주면-봇이-자기-번호로-문자전화) (2026-12-06): 무료 Google Voice 계정을 하나 만들어 Grok Bot이 쓰게 하면, 봇이 그 고정 번호로 나에게 문자를 보내거나 전화를 걸 수 있다는 설정 팁이다.
+- [EOS: Claude Code·Codex·Antigravity·Grok Build가 한 저장소를 충돌 없이 나눠 쓰게 하는 Git 기반 작업 관리 오픈소스](../entries/2026-12.md#eos-claude-codecodexantigravitygrok-build가-한-저장소를-충돌-없이-나눠-쓰게-하는-git-기반-작업-관리-오픈소스) (2026-12-06): Nova Spivack이 공개한 EOS는 저장소 안의 Markdown·YAML 파일로 에픽·스펙·작업 카드·결정·증거를 관리해, 여러 코딩 에이전트와 사람이 같은 저장소에서 동시에 일해도 기억이 끊기거나 서로 덮어쓰지 않게 하는 도구다.
 - [samwise: PR과 코드베이스의 '잡초'를 뽑아 규칙으로 바꾸는 Grok Bot](../entries/2026-12.md#samwise-pr과-코드베이스의-잡초를-뽑아-규칙으로-바꾸는-grok-bot) (2026-12-06): pstack 작성자 Lauren Tan(@poteto)이 코드베이스 정원사 봇 samwise를 공유 봇 페이지로 공개했다.
+- [Grok Build v1.0.104: 표를 Outlook·Teams에 서식째 붙여넣기, grok mcp doctor가 Cursor의 mcp.json 인식](../entries/2026-12.md#grok-build-v10104-표를-outlookteams에-서식째-붙여넣기-grok-mcp-doctor가-cursor의-mcpjson-인식) (2026-12-05): Grok Build v1.0.104에서 Grok이 만든 표를 복사하면 Outlook·Teams 등 HTML을 받는 앱에 표 서식 그대로 붙는다.
 - [Grok Bot이 작업을 나눠 맡기는 코딩 파이프라인: 일반 작업은 Antigravity CLI, 위험 작업은 Grok Build, PR 하나로 사람 승인](../entries/2026-12.md#grok-bot이-작업을-나눠-맡기는-코딩-파이프라인-일반-작업은-antigravity-cli-위험-작업은-grok-build-pr-하나로-사람-승인) (2026-12-05): 원하는 걸 Grok Bot에 말하면 봇이 도구를 고르는데, 대부분의 작업은 Gemini 4 Neon 기반 Antigravity CLI로 보내고 DB 변경·데이터 이전 같은 위험한 작업은 Grok Build로 보내며, Gemini 할당량이 떨어지면 Grok Build가 이어받는 구성이다.
 - [Grok Bot 에이전트 팀 설정 규칙: 대화는 주 봇 하나, 전문 봇은 한 가지 일, 위험한 작업은 승인 카드](../entries/2026-12.md#grok-bot-에이전트-팀-설정-규칙-대화는-주-봇-하나-전문-봇은-한-가지-일-위험한-작업은-승인-카드) (2026-12-04): SpaceXSI 이름으로 공개된 Notion 페이지로, Grok Bot 여러 개를 팀으로 꾸리는 규칙을 봇에게 그대로 읽힐 다섯 페이지짜리 프롬프트로 정리했다.
 - [에이전트를 잘 쓰는 7단계: 신입처럼 브리프, 텍스트 메모리 폴더, 직접 만든 Skill, eval로 검증](../entries/2026-12.md#에이전트를-잘-쓰는-7단계-신입처럼-브리프-텍스트-메모리-폴더-직접-만든-skill-eval로-검증) (2026-12-04): 같은 모델을 써도 차이를 만드는 건 모델 바깥의 설정이라며, 복사해 쓸 수 있는 프롬프트·파일 예시와 함께 7단계를 정리한 장문 가이드다.

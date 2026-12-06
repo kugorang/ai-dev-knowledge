@@ -6,10 +6,12 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 92개, 최신순 / 92 entries, newest first.
+항목 94개, 최신순 / 94 entries, newest first.
 
+- [Anthropic의 기업용 코딩 에이전트 보안 가이드: 단기 토큰, 권한 규칙·훅·샌드박스, 잠긴 관리 설정](../entries/2026-12.md#anthropic의-기업용-코딩-에이전트-보안-가이드-단기-토큰-권한-규칙훅샌드박스-잠긴-관리-설정) (2026-12-06): 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 움직이므로, 모델의 위험 판단과 별개로 실행 전 검사·격리·중앙 정책을 겹쳐 피해 범위를 줄이라는 Claude Team·Enterprise 대상 가이드다.
 - [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.
 - [Gemini 웹 Task 모드: VM에서 리눅스 명령·Claude Code·Codex CLI 실행, 네트워크 접근은 설정에서 켜기](../entries/2026-12.md#gemini-웹-task-모드-vm에서-리눅스-명령claude-codecodex-cli-실행-네트워크-접근은-설정에서-켜기) (2026-12-06): Gemini 웹의 Task 모드는 내부 가상 머신에서 AI가 리눅스 명령을 실행하고 APT·npm·pip로 도구를 설치하며, Python·Node.js 실행, GitHub·Hugging Face에서 받아 오기, Claude Code·Codex CLI 실행, MCP로 외부 개발 환경 조작, 파일·도구 유지, 예약 실행까지 할 수 있다고 한다.
+- [Grok Build v1.0.104: 표를 Outlook·Teams에 서식째 붙여넣기, grok mcp doctor가 Cursor의 mcp.json 인식](../entries/2026-12.md#grok-build-v10104-표를-outlookteams에-서식째-붙여넣기-grok-mcp-doctor가-cursor의-mcpjson-인식) (2026-12-05): Grok Build v1.0.104에서 Grok이 만든 표를 복사하면 Outlook·Teams 등 HTML을 받는 앱에 표 서식 그대로 붙는다.
 - [OpenAI mcpfs: MCP 서버를 읽기 전용 파일시스템으로 마운트해 도구를 셸 명령처럼 쓰기](../entries/2026-12.md#openai-mcpfs-mcp-서버를-읽기-전용-파일시스템으로-마운트해-도구를-셸-명령처럼-쓰기) (2026-12-05): OpenAI가 공개한 개발자 데모 mcpfs는 하나 이상의 MCP 서버를 Linux FUSE나 virtio-fs로 읽기 전용 파일시스템에 마운트해, 리소스와 스킬 파일은 일반 유닉스 도구로 열고 각 도구는 이름 있는 옵션이나 JSON 입력을 받는 셸 명령으로 실행하게 한다.
 - [is-agentic 점수를 기준으로 주고 프롬프트 한 줄로 사이트를 에이전트 친화적으로](../entries/2026-12.md#is-agentic-점수를-기준으로-주고-프롬프트-한-줄로-사이트를-에이전트-친화적으로) (2026-12-05): 작성자는 자기 사이트(ismywebsitepostquantum.vercel.app)에 "is-agentic 기준으로 100% 에이전트 친화적으로 만들어"라는 프롬프트 하나만 줘서 MCP를 붙이고 is-agentic 점수 100/100을 받았다고 한다.
 - [Google Workspace 공식 CLI gwscli와 Drive MCP: Antigravity·Claude Code·Codex에서 Drive 다루기](../entries/2026-12.md#google-workspace-공식-cli-gwscli와-drive-mcp-antigravityclaude-codecodex에서-drive-다루기) (2026-12-05): Google 공식 Workspace CLI `gwscli`는 Claude Code·Codex·Antigravity 같은 에이전트를 Workspace 서비스에 연결하는 터미널 클라이언트로, 설치 뒤 `gwscli auth login`으로 계정을 연결하고 `gwscli skills install --dir ~/.agents/skills`(Claude Code는 `~/.claude/skills`)로 패키지된 스킬을 깔면 평소 말로 Drive 파일 검색·읽기·업로드를 시킬 수 있다.
