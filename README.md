@@ -11,25 +11,25 @@ Claude Code, OpenAI, Cursor 등 LLM 코딩 도구의 팁·업데이트·워크�
 - X(트위터) 게시물과 공식 공지를 다 따라가지 않고, 한국어 요약으로 바로 적용할 방법만 확인하고 싶은 사람
 
 ## 주제별 색인
-도구와 주제별로 항목을 모은 색인은 [topics/](topics/README.md)에 있습니다. 한 항목이 여러 페이지에 나올 수 있고, 각 페이지는 최신순입니다. 괄호 안 숫자는 2026-11-14 기준 항목 수이며, 최신 수치는 [topics/README.md](topics/README.md)에서 확인합니다.
+도구와 주제별로 항목을 모은 색인은 [topics/](topics/README.md)에 있습니다. 한 항목이 여러 페이지에 나올 수 있고, 각 페이지는 최신순입니다. 전체 항목 수와 분류별 항목 수는 색인에서 확인할 수 있습니다.
 
 도구별
-- [Claude Code](topics/claude-code.md) (101)
-- [Codex](topics/codex.md) (46)
-- [Cursor](topics/cursor.md) (36)
-- [ChatGPT / OpenAI](topics/chatgpt.md) (15)
-- [Grok Bot](topics/grok-bot.md) (22)
+- [Claude Code](topics/claude-code.md)
+- [Codex](topics/codex.md)
+- [Cursor](topics/cursor.md)
+- [ChatGPT / OpenAI](topics/chatgpt.md)
+- [Grok Bot](topics/grok-bot.md)
 
 주제별
-- [MCP (Model Context Protocol)](topics/mcp.md) (36)
-- [에이전트·스킬 (Agents & Skills)](topics/agents-skills.md) (158)
-- [게임·Unity (Game Dev & Unity)](topics/game-unity.md) (27)
-- [아트·영상 (Art, 3D & Video)](topics/art.md) (32)
+- [MCP (Model Context Protocol)](topics/mcp.md)
+- [에이전트·스킬 (Agents & Skills)](topics/agents-skills.md)
+- [게임·Unity (Game Dev & Unity)](topics/game-unity.md)
+- [아트·영상 (Art, 3D & Video)](topics/art.md)
 
 가이드
 - [Grok Bot 사용 팁](guides/grok-bot-tips.md): @poteto와 @bot의 X 게시물에서 뽑은 일반 사용 팁 11가지
 
-전체 항목은 220개입니다([entries/2026-10.md](entries/2026-10.md) 7개, [entries/2026-11.md](entries/2026-11.md) 185개, [entries/bookmarks.md](entries/bookmarks.md) 28개).
+월별 기록과 북마크는 [entries/](entries/)에서 볼 수 있습니다.
 
 ## 형식
 - 항목은 월별 파일 `entries/YYYY-MM.md`에 추가된 순서(대체로 날짜순)로 기록합니다.

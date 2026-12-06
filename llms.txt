@@ -34,6 +34,7 @@
 
 ## Entries
 
+- [2026-12](https://raw.githubusercontent.com/kugorang/ai-dev-knowledge/main/entries/2026-12.md): Entries added in December 2026
 - [2026-11](https://raw.githubusercontent.com/kugorang/ai-dev-knowledge/main/entries/2026-11.md): Entries added in November 2026
 - [2026-10](https://raw.githubusercontent.com/kugorang/ai-dev-knowledge/main/entries/2026-10.md): Entries added in October 2026
 - [Bookmarks](https://raw.githubusercontent.com/kugorang/ai-dev-knowledge/main/entries/bookmarks.md): Curated tips grouped by category (Claude Code, Codex, agents and skills, apps/games/art)
