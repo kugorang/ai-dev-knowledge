@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 118개, 최신순 / 118 entries, newest first.
+항목 120개, 최신순 / 120 entries, newest first.
 
+- [LLM이 만든 UI의 '슬롭' 냄새 8가지와 출시 전 점검표](../entries/2026-12.md#llm이-만든-ui의-슬롭-냄새-8가지와-출시-전-점검표) (2026-12-06): 코딩 에이전트가 만든 화면에 반복해서 나오는 과한 장식을 영화의 '동기 없는 카메라 무빙'에 빗대어 정리한 가이드로, 모델이 통계적 평균(보라색 그라데이션·둥근 카드·3열 그리드)에 수렴하고 프롬프트의 구현 맥락을 사용자 문구에 흘리는 것을 원인으로 든다.
+- [Paseo로 코딩 에이전트 팀 돌리기: PLAN.md 하나와 코디네이터 프롬프트 하나로 작업 분할·리뷰·머지까지](../entries/2026-12.md#paseo로-코딩-에이전트-팀-돌리기-planmd-하나와-코디네이터-프롬프트-하나로-작업-분할리뷰머지까지) (2026-12-06): 먼저 Opus로 요구사항과 구현 계획을 쓰고 다른 모델에게 허점을 찾게 한 뒤, 수락 기준을 항목별로 고정한 PLAN.md를 저장소 루트에 두고 모든 에이전트가 이 파일만 기준으로 일하게 한다.
 - [EOS: Claude Code·Codex·Antigravity·Grok Build가 한 저장소를 충돌 없이 나눠 쓰게 하는 Git 기반 작업 관리 오픈소스](../entries/2026-12.md#eos-claude-codecodexantigravitygrok-build가-한-저장소를-충돌-없이-나눠-쓰게-하는-git-기반-작업-관리-오픈소스) (2026-12-06): Nova Spivack이 공개한 EOS는 저장소 안의 Markdown·YAML 파일로 에픽·스펙·작업 카드·결정·증거를 관리해, 여러 코딩 에이전트와 사람이 같은 저장소에서 동시에 일해도 기억이 끊기거나 서로 덮어쓰지 않게 하는 도구다.
 - [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.
 - [Google Workspace 공식 CLI gwscli와 Drive MCP: Antigravity·Claude Code·Codex에서 Drive 다루기](../entries/2026-12.md#google-workspace-공식-cli-gwscli와-drive-mcp-antigravityclaude-codecodex에서-drive-다루기) (2026-12-05): Google 공식 Workspace CLI `gwscli`는 Claude Code·Codex·Antigravity 같은 에이전트를 Workspace 서비스에 연결하는 터미널 클라이언트로, 설치 뒤 `gwscli auth login`으로 계정을 연결하고 `gwscli skills install --dir ~/.agents/skills`(Claude Code는 `~/.claude/skills`)로 패키지된 스킬을 깔면 평소 말로 Drive 파일 검색·읽기·업로드를 시킬 수 있다.

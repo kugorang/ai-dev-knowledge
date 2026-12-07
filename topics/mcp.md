@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 94개, 최신순 / 94 entries, newest first.
+항목 95개, 최신순 / 95 entries, newest first.
 
+- [Google 공식 에이전트 스킬 모음: Gemini API·Jules·Chrome DevTools·Firebase 스킬과 MCP Toolbox를 Antigravity·Claude Code에 붙이기](../entries/2026-12.md#google-공식-에이전트-스킬-모음-gemini-apijuleschrome-devtoolsfirebase-스킬과-mcp-toolbox를-antigravityclaude-code에-붙이기) (2026-12-06): Google이 GitHub에 공개한 에이전트 스킬 저장소들을 한데 모은 목록으로, google-gemini/gemini-skills는 모델이 학습 시점 이후 바뀐 Gemini API·SDK 사용법(구조화 출력, Live API 실시간 음성·영상 등)을 스킬로 주입해 낡은 코드를 줄이고, demolab의 deep-research는 병렬 서브에이전트로 1차 출처를 확인하며 리서치 브리프를 쓴다.
 - [Anthropic의 기업용 코딩 에이전트 보안 가이드: 단기 토큰, 권한 규칙·훅·샌드박스, 잠긴 관리 설정](../entries/2026-12.md#anthropic의-기업용-코딩-에이전트-보안-가이드-단기-토큰-권한-규칙훅샌드박스-잠긴-관리-설정) (2026-12-06): 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 움직이므로, 모델의 위험 판단과 별개로 실행 전 검사·격리·중앙 정책을 겹쳐 피해 범위를 줄이라는 Claude Team·Enterprise 대상 가이드다.
 - [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.
 - [Gemini 웹 Task 모드: VM에서 리눅스 명령·Claude Code·Codex CLI 실행, 네트워크 접근은 설정에서 켜기](../entries/2026-12.md#gemini-웹-task-모드-vm에서-리눅스-명령claude-codecodex-cli-실행-네트워크-접근은-설정에서-켜기) (2026-12-06): Gemini 웹의 Task 모드는 내부 가상 머신에서 AI가 리눅스 명령을 실행하고 APT·npm·pip로 도구를 설치하며, Python·Node.js 실행, GitHub·Hugging Face에서 받아 오기, Claude Code·Codex CLI 실행, MCP로 외부 개발 환경 조작, 파일·도구 유지, 예약 실행까지 할 수 있다고 한다.

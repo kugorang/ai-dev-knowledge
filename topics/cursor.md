@@ -6,8 +6,10 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 73개, 최신순 / 73 entries, newest first.
+항목 75개, 최신순 / 75 entries, newest first.
 
+- [LLM이 만든 UI의 '슬롭' 냄새 8가지와 출시 전 점검표](../entries/2026-12.md#llm이-만든-ui의-슬롭-냄새-8가지와-출시-전-점검표) (2026-12-06): 코딩 에이전트가 만든 화면에 반복해서 나오는 과한 장식을 영화의 '동기 없는 카메라 무빙'에 빗대어 정리한 가이드로, 모델이 통계적 평균(보라색 그라데이션·둥근 카드·3열 그리드)에 수렴하고 프롬프트의 구현 맥락을 사용자 문구에 흘리는 것을 원인으로 든다.
+- [Google 공식 에이전트 스킬 모음: Gemini API·Jules·Chrome DevTools·Firebase 스킬과 MCP Toolbox를 Antigravity·Claude Code에 붙이기](../entries/2026-12.md#google-공식-에이전트-스킬-모음-gemini-apijuleschrome-devtoolsfirebase-스킬과-mcp-toolbox를-antigravityclaude-code에-붙이기) (2026-12-06): Google이 GitHub에 공개한 에이전트 스킬 저장소들을 한데 모은 목록으로, google-gemini/gemini-skills는 모델이 학습 시점 이후 바뀐 Gemini API·SDK 사용법(구조화 출력, Live API 실시간 음성·영상 등)을 스킬로 주입해 낡은 코드를 줄이고, demolab의 deep-research는 병렬 서브에이전트로 1차 출처를 확인하며 리서치 브리프를 쓴다.
 - [Uber의 에이전트 스킬 5,000개 운영법: 공유 저장소, 점진적 로딩, 도구 간 호환 계층 aifx](../entries/2026-12.md#uber의-에이전트-스킬-5000개-운영법-공유-저장소-점진적-로딩-도구-간-호환-계층-aifx) (2026-12-04): Uber는 사내 스킬을 Git 저장소 하나에 모으고, 스킬마다 SKILL.md와 선택적인 스크립트·참고 파일을 담은 디렉터리를 둬서 1년 만에 5,000개 넘게, 한 달 100만 회 넘는 호출 규모로 키웠다.
 - [에이전트용 문서를 코드·린트·테스트로 바꾸고 남은 지시문은 블라인드 ablation으로 검증하는 감사 프롬프트](../entries/2026-12.md#에이전트용-문서를-코드린트테스트로-바꾸고-남은-지시문은-블라인드-ablation으로-검증하는-감사-프롬프트) (2026-12-04): 저장소의 AGENTS.md·스킬·Cursor 규칙·설계 문서 같은 비정형 텍스트를 전부 목록으로 만들고, 각 주장을 '코드가 이미 말하는 것(삭제)', '기계적으로 강제 가능한 것(린터·타입·테스트·CI로 옮기고 삭제)', '사람 판단이 필요한 것(짧게만 유지)'으로 나누게 하는 프롬프트다.
 - [Chrome DevTools MCP: 코딩 에이전트가 Chrome을 직접 열어 콘솔·네트워크·성능을 확인](../entries/2026-12.md#chrome-devtools-mcp-코딩-에이전트가-chrome을-직접-열어-콘솔네트워크성능을-확인) (2026-12-03): Chrome 팀이 만든 Chrome DevTools MCP를 연결하면 에이전트가 브라우저에서 페이지를 열고 클릭·폼 입력·스크린샷을 하고, 콘솔 오류와 네트워크 요청을 읽고 페이지가 느린 이유까지 측정할 수 있다는 소개다.

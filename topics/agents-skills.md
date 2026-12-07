@@ -6,8 +6,12 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 312개, 최신순 / 312 entries, newest first.
+항목 316개, 최신순 / 316 entries, newest first.
 
+- [Meta Muse로 PC를 꺼도 Claude Code 돌리기: Remote Control과의 차이](../entries/2026-12.md#meta-muse로-pc를-꺼도-claude-code-돌리기-remote-control과의-차이) (2026-12-06): Claude Code 공식 Remote Control은 PC 앱의 Code 탭에서 `/remote-control`을 보낸 뒤 휴대폰 Claude 앱에서 실행 중인 세션을 골라 이어서 지시하는 방식이라, 작업은 여전히 내 PC에서 돌아 PC가 잠들거나 꺼지면 끊긴다.
+- [LLM이 만든 UI의 '슬롭' 냄새 8가지와 출시 전 점검표](../entries/2026-12.md#llm이-만든-ui의-슬롭-냄새-8가지와-출시-전-점검표) (2026-12-06): 코딩 에이전트가 만든 화면에 반복해서 나오는 과한 장식을 영화의 '동기 없는 카메라 무빙'에 빗대어 정리한 가이드로, 모델이 통계적 평균(보라색 그라데이션·둥근 카드·3열 그리드)에 수렴하고 프롬프트의 구현 맥락을 사용자 문구에 흘리는 것을 원인으로 든다.
+- [Paseo로 코딩 에이전트 팀 돌리기: PLAN.md 하나와 코디네이터 프롬프트 하나로 작업 분할·리뷰·머지까지](../entries/2026-12.md#paseo로-코딩-에이전트-팀-돌리기-planmd-하나와-코디네이터-프롬프트-하나로-작업-분할리뷰머지까지) (2026-12-06): 먼저 Opus로 요구사항과 구현 계획을 쓰고 다른 모델에게 허점을 찾게 한 뒤, 수락 기준을 항목별로 고정한 PLAN.md를 저장소 루트에 두고 모든 에이전트가 이 파일만 기준으로 일하게 한다.
+- [Google 공식 에이전트 스킬 모음: Gemini API·Jules·Chrome DevTools·Firebase 스킬과 MCP Toolbox를 Antigravity·Claude Code에 붙이기](../entries/2026-12.md#google-공식-에이전트-스킬-모음-gemini-apijuleschrome-devtoolsfirebase-스킬과-mcp-toolbox를-antigravityclaude-code에-붙이기) (2026-12-06): Google이 GitHub에 공개한 에이전트 스킬 저장소들을 한데 모은 목록으로, google-gemini/gemini-skills는 모델이 학습 시점 이후 바뀐 Gemini API·SDK 사용법(구조화 출력, Live API 실시간 음성·영상 등)을 스킬로 주입해 낡은 코드를 줄이고, demolab의 deep-research는 병렬 서브에이전트로 1차 출처를 확인하며 리서치 브리프를 쓴다.
 - [Anthropic의 기업용 코딩 에이전트 보안 가이드: 단기 토큰, 권한 규칙·훅·샌드박스, 잠긴 관리 설정](../entries/2026-12.md#anthropic의-기업용-코딩-에이전트-보안-가이드-단기-토큰-권한-규칙훅샌드박스-잠긴-관리-설정) (2026-12-06): 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 움직이므로, 모델의 위험 판단과 별개로 실행 전 검사·격리·중앙 정책을 겹쳐 피해 범위를 줄이라는 Claude Team·Enterprise 대상 가이드다.
 - [EOS: Claude Code·Codex·Antigravity·Grok Build가 한 저장소를 충돌 없이 나눠 쓰게 하는 Git 기반 작업 관리 오픈소스](../entries/2026-12.md#eos-claude-codecodexantigravitygrok-build가-한-저장소를-충돌-없이-나눠-쓰게-하는-git-기반-작업-관리-오픈소스) (2026-12-06): Nova Spivack이 공개한 EOS는 저장소 안의 Markdown·YAML 파일로 에픽·스펙·작업 카드·결정·증거를 관리해, 여러 코딩 에이전트와 사람이 같은 저장소에서 동시에 일해도 기억이 끊기거나 서로 덮어쓰지 않게 하는 도구다.
 - [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.
