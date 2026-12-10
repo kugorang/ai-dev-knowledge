@@ -6,8 +6,9 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 75개, 최신순 / 75 entries, newest first.
+항목 76개, 최신순 / 76 entries, newest first.
 
+- [mirroir-mcp: Claude Code·Codex·Cursor가 Mac의 아이폰 미러링으로 실제 아이폰 앱을 조작·테스트](../entries/2026-12.md#mirroir-mcp-claude-codecodexcursor가-mac의-아이폰-미러링으로-실제-아이폰-앱을-조작테스트) (2026-12-10): mirroir-mcp는 Mac의 아이폰 미러링을 통해 에이전트가 실제 아이폰에서 앱을 열고 화면을 읽고 탭·입력하게 하는 MCP 서버로, 아이폰에 앱 설치나 개발자 모드 없이 이미 로그인된 앱을 그대로 쓴다.
 - [LLM이 만든 UI의 '슬롭' 냄새 8가지와 출시 전 점검표](../entries/2026-12.md#llm이-만든-ui의-슬롭-냄새-8가지와-출시-전-점검표) (2026-12-06): 코딩 에이전트가 만든 화면에 반복해서 나오는 과한 장식을 영화의 '동기 없는 카메라 무빙'에 빗대어 정리한 가이드로, 모델이 통계적 평균(보라색 그라데이션·둥근 카드·3열 그리드)에 수렴하고 프롬프트의 구현 맥락을 사용자 문구에 흘리는 것을 원인으로 든다.
 - [Google 공식 에이전트 스킬 모음: Gemini API·Jules·Chrome DevTools·Firebase 스킬과 MCP Toolbox를 Antigravity·Claude Code에 붙이기](../entries/2026-12.md#google-공식-에이전트-스킬-모음-gemini-apijuleschrome-devtoolsfirebase-스킬과-mcp-toolbox를-antigravityclaude-code에-붙이기) (2026-12-06): Google이 GitHub에 공개한 에이전트 스킬 저장소들을 한데 모은 목록으로, google-gemini/gemini-skills는 모델이 학습 시점 이후 바뀐 Gemini API·SDK 사용법(구조화 출력, Live API 실시간 음성·영상 등)을 스킬로 주입해 낡은 코드를 줄이고, demolab의 deep-research는 병렬 서브에이전트로 1차 출처를 확인하며 리서치 브리프를 쓴다.
 - [Uber의 에이전트 스킬 5,000개 운영법: 공유 저장소, 점진적 로딩, 도구 간 호환 계층 aifx](../entries/2026-12.md#uber의-에이전트-스킬-5000개-운영법-공유-저장소-점진적-로딩-도구-간-호환-계층-aifx) (2026-12-04): Uber는 사내 스킬을 Git 저장소 하나에 모으고, 스킬마다 SKILL.md와 선택적인 스크립트·참고 파일을 담은 디렉터리를 둬서 1년 만에 5,000개 넘게, 한 달 100만 회 넘는 호출 규모로 키웠다.

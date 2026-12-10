@@ -6,8 +6,11 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 50개, 최신순 / 50 entries, newest first.
+항목 53개, 최신순 / 53 entries, newest first.
 
+- [Nano Banana 3 출시: Gemini API에서 레이어 SVG 출력, 투명 배경, 객체 단위 편집](../entries/2026-12.md#nano-banana-3-출시-gemini-api에서-레이어-svg-출력-투명-배경-객체-단위-편집) (2026-12-10): Google DeepMind가 이미지 모델 Nano Banana 3를 내놓으며, Gemini API(및 Google Flow)에서 평면 이미지 대신 레이어로 나뉜 벡터 SVG를 받을 수 있게 했다.
+- [Nano Banana 3로 세그멘테이션·깊이·노멀 맵 뽑기: Google AI Studio 공식 가이드](../entries/2026-12.md#nano-banana-3로-세그멘테이션깊이노멀-맵-뽑기-google-ai-studio-공식-가이드) (2026-12-10): Google이 이미지 모델 Nano Banana 3를 비전 도구로 쓰는 공식 가이드를 냈다.
+- [opengame: Claude Code·Codex 같은 코딩 에이전트를 게임 제작 에이전트로 바꾸는 오픈소스 도구](../entries/2026-12.md#opengame-claude-codecodex-같은-코딩-에이전트를-게임-제작-에이전트로-바꾸는-오픈소스-도구) (2026-12-09): nexu-io/opengame은 Claude Code·Codex 등 20개 넘는 코딩 에이전트에 붙여 Unity·Unreal 게임 제작을 맡기는 '게임 에이전트' 저장소로, 100개 넘는 기존 인기 게임을 템플릿 삼아 고쳐 만드는 리믹스 방식을 기본으로 한다.
 - [LEST: Claude Code로 만든 C64용 1인칭 3D 게임과 빌드·테스트 구성](../entries/2026-12.md#lest-claude-code로-만든-c64용-1인칭-3d-게임과-빌드테스트-구성) (2026-12-05): Commodore 64 실기에서 도는 1인칭 3D 게임 LEST의 코드·아트·음악·레벨 디자인을 작성자가 Claude Code와 함께 만들어 MIT로 공개했다.
 - [Google AI Pro 할당량 아끼기: 풀별로 나눠 쓰고 Gemini·Antigravity 진행 상황을 MCP로 동기화](../entries/2026-12.md#google-ai-pro-할당량-아끼기-풀별로-나눠-쓰고-geminiantigravity-진행-상황을-mcp로-동기화) (2026-12-04): Gemini 앱, Antigravity, Google AI Studio, NotebookLM은 할당량을 따로 계산하므로 구독 할당량은 글쓰기·코딩에 남기고 이미지·영상 생성은 AI Studio 쪽으로 돌리라는 정리 글이다(글쓴이 실측으로 영상 한 번에 5시간 할당량의 절반이 사라졌다고 함).
 - [Claude Code·Codex·Antigravity로 게임 만들 때 에이전트에 붙일 오픈소스 20개](../entries/2026-12.md#claude-codecodexantigravity로-게임-만들-때-에이전트에-붙일-오픈소스-20개) (2026-12-04): 데모는 빨리 나와도 완성도에서 스튜디오와 차이가 나는 지점(개발 흐름, 엔진 조작, 아트·사운드, 자동 플레이테스트)을 메우는 무료 오픈소스 20개를 분야별로 묶은 목록이다.

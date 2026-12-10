@@ -6,8 +6,12 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 120개, 최신순 / 120 entries, newest first.
+항목 124개, 최신순 / 124 entries, newest first.
 
+- [mirroir-mcp: Claude Code·Codex·Cursor가 Mac의 아이폰 미러링으로 실제 아이폰 앱을 조작·테스트](../entries/2026-12.md#mirroir-mcp-claude-codecodexcursor가-mac의-아이폰-미러링으로-실제-아이폰-앱을-조작테스트) (2026-12-10): mirroir-mcp는 Mac의 아이폰 미러링을 통해 에이전트가 실제 아이폰에서 앱을 열고 화면을 읽고 탭·입력하게 하는 MCP 서버로, 아이폰에 앱 설치나 개발자 모드 없이 이미 로그인된 앱을 그대로 쓴다.
+- [Gemini API CLI 0.7.0: Nano Banana 3 기본 탑재와 gemini-api decide로 에이전트 산출물 자동 검수](../entries/2026-12.md#gemini-api-cli-070-nano-banana-3-기본-탑재와-gemini-api-decide로-에이전트-산출물-자동-검수) (2026-12-10): Google의 공식 명령줄 도구 gemini-api(코딩 하네스가 아니라 Antigravity·Codex·Claude Code 같은 에이전트나 CI에서 미디어 생성·파일 분석을 부르는 도구)가 0.7.0에서 gemini-api image의 기본 모델을 Nano Banana 3로 바꾸고 투명 배경, 마스크 편집, 프롬프트 없는 4K·8K 업스케일, 편집 가능한 레이어드 SVG, 영상→이미지 입력 플래그를 넣었다.
+- [spaceguard: 코딩 에이전트가 쌓는 worktree·체크포인트·트랜스크립트로 Mac 디스크가 차는 문제 정리](../entries/2026-12.md#spaceguard-코딩-에이전트가-쌓는-worktree체크포인트트랜스크립트로-mac-디스크가-차는-문제-정리) (2026-12-09): 에이전트로 코딩하다 Mac 용량이 모자라 원인을 파 보니, Codex 등이 작업 중 남기는 숨은 git 체크포인트에 gitignore 안 된 output 폴더가 반복해서 들어가고, 60개 넘는 중복 worktree(환경·빌드 산출물 포함), 에이전트 루프가 만든 heartbeat 폴더, 수 GB짜리 SQLite·Claude Code 트랜스크립트(cleanupPeriodDays를 크게 잡은 탓), 흩어진 node_modules/.venv가 주범이었다.
+- [opengame: Claude Code·Codex 같은 코딩 에이전트를 게임 제작 에이전트로 바꾸는 오픈소스 도구](../entries/2026-12.md#opengame-claude-codecodex-같은-코딩-에이전트를-게임-제작-에이전트로-바꾸는-오픈소스-도구) (2026-12-09): nexu-io/opengame은 Claude Code·Codex 등 20개 넘는 코딩 에이전트에 붙여 Unity·Unreal 게임 제작을 맡기는 '게임 에이전트' 저장소로, 100개 넘는 기존 인기 게임을 템플릿 삼아 고쳐 만드는 리믹스 방식을 기본으로 한다.
 - [LLM이 만든 UI의 '슬롭' 냄새 8가지와 출시 전 점검표](../entries/2026-12.md#llm이-만든-ui의-슬롭-냄새-8가지와-출시-전-점검표) (2026-12-06): 코딩 에이전트가 만든 화면에 반복해서 나오는 과한 장식을 영화의 '동기 없는 카메라 무빙'에 빗대어 정리한 가이드로, 모델이 통계적 평균(보라색 그라데이션·둥근 카드·3열 그리드)에 수렴하고 프롬프트의 구현 맥락을 사용자 문구에 흘리는 것을 원인으로 든다.
 - [Paseo로 코딩 에이전트 팀 돌리기: PLAN.md 하나와 코디네이터 프롬프트 하나로 작업 분할·리뷰·머지까지](../entries/2026-12.md#paseo로-코딩-에이전트-팀-돌리기-planmd-하나와-코디네이터-프롬프트-하나로-작업-분할리뷰머지까지) (2026-12-06): 먼저 Opus로 요구사항과 구현 계획을 쓰고 다른 모델에게 허점을 찾게 한 뒤, 수락 기준을 항목별로 고정한 PLAN.md를 저장소 루트에 두고 모든 에이전트가 이 파일만 기준으로 일하게 한다.
 - [EOS: Claude Code·Codex·Antigravity·Grok Build가 한 저장소를 충돌 없이 나눠 쓰게 하는 Git 기반 작업 관리 오픈소스](../entries/2026-12.md#eos-claude-codecodexantigravitygrok-build가-한-저장소를-충돌-없이-나눠-쓰게-하는-git-기반-작업-관리-오픈소스) (2026-12-06): Nova Spivack이 공개한 EOS는 저장소 안의 Markdown·YAML 파일로 에픽·스펙·작업 카드·결정·증거를 관리해, 여러 코딩 에이전트와 사람이 같은 저장소에서 동시에 일해도 기억이 끊기거나 서로 덮어쓰지 않게 하는 도구다.
