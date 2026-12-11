@@ -6,8 +6,12 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 332개, 최신순 / 332 entries, newest first.
+항목 336개, 최신순 / 336 entries, newest first.
 
+- [AI로 제대로 된 픽셀 아트 게임 만들기: 격자·색·빛·깊이·움직임의 규칙과 에이전트에게 말하는 법](../entries/2026-12.md#ai로-제대로-된-픽셀-아트-게임-만들기-격자색빛깊이움직임의-규칙과-에이전트에게-말하는-법) (2026-12-11): Mopan 팀이 AI로 만든 픽셀 아트 게임이 엉성해 보이는 이유를 픽셀 아트의 기본 규칙에서 찾고, 격자, 색, 빛, 깊이, 움직임별로 업계가 지키는 방식과 참고할 오픈소스 라이브러리, 에이전트에게 이를 지시하는 법을 정리한 가이드다.
+- [작게 잡은 목표가 에이전트의 병목: 검증 가능한 큰 목표를 맡기고 IMPOSSIBLE.md로 실패 기록하기](../entries/2026-12.md#작게-잡은-목표가-에이전트의-병목-검증-가능한-큰-목표를-맡기고-impossiblemd로-실패-기록하기) (2026-12-11): Addy Osmani의 글로, 에이전트에게 작은 일만 맡기면 에이전트가 어디까지 해낼 수 있는지 알 수 없으니, 미뤄 둔 일 가운데 결과를 검증할 수 있는 가장 어려운 것을 골라 완료 조건과 검증 방법을 정해 맡겨 보자는 제안이다(GeekNews 소개).
+- [Grok Build 프로젝트 + 오케스트레이션 Grok Bot: 여러 개발 작업을 한 봇으로 관리하는 워크플로](../entries/2026-12.md#grok-build-프로젝트--오케스트레이션-grok-bot-여러-개발-작업을-한-봇으로-관리하는-워크플로) (2026-12-11): SpaceXSI의 Eric Zakariasson이 요즘 소프트웨어를 만드는 방식으로, 새 작업 흐름마다 Grok Build 프로젝트를 하나씩 두고(혼자 또는 팀과 공유) 그 프로젝트가 에이전트를 띄우고 PR을 만들고 리뷰하며 맥락을 쌓게 한다고 소개했다.
+- [Gemini 앱 내장 VM만으로 2D→3D 게임 캐릭터를 끝까지 만드는 무료 스킬 3d-character-mocap-pipeline](../entries/2026-12.md#gemini-앱-내장-vm만으로-2d3d-게임-캐릭터를-끝까지-만드는-무료-스킬-3d-character-mocap-pipeline) (2026-12-11): 1인 게임 개발자가 Gemini 앱의 내장 VM 안에서 컨셉 시트 → 3D 메시 → 리깅 → Mixamo 모션 → 망토 물리 → 압축 → 무기 위치 조정까지 한 번에 처리하는 MIT 라이선스 스킬을 공개했다.
 - [GitLab 19.2+가 모든 이슈 페이지에 숨긴 에이전트 지시문: 코딩 에이전트에 GitLab URL을 줄 때 주의](../entries/2026-12.md#gitlab-192가-모든-이슈-페이지에-숨긴-에이전트-지시문-코딩-에이전트에-gitlab-url을-줄-때-주의) (2026-12-11): GitLab 19.2 이후 인스턴스의 이슈·작업 항목 페이지에는 사용자에게 보이지 않는(display:none) 'AI context' 블록이 들어가, 페이지를 읽는 코딩 에이전트에게 README·AGENTS.md를 먼저 읽고 glab CLI를 쓰라고 지시하며 gitlab.com의 고정되지 않은 README 링크까지 가리킨다는 분석이다.
 - [Claude Duet 정식 출시와 Claude Code 연동: 버그 리포트를 Claude Code 세션에 넘기기](../entries/2026-12.md#claude-duet-정식-출시와-claude-code-연동-버그-리포트를-claude-code-세션에-넘기기) (2026-12-11): Claude Duet이 연구 프리뷰를 끝내고 150개 이상 국가의 Pro·Max·Ultra·Team 플랜에 대기 없이 열렸다.
 - [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.

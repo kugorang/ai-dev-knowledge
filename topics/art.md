@@ -6,8 +6,11 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 54개, 최신순 / 54 entries, newest first.
+항목 57개, 최신순 / 57 entries, newest first.
 
+- [AI로 제대로 된 픽셀 아트 게임 만들기: 격자·색·빛·깊이·움직임의 규칙과 에이전트에게 말하는 법](../entries/2026-12.md#ai로-제대로-된-픽셀-아트-게임-만들기-격자색빛깊이움직임의-규칙과-에이전트에게-말하는-법) (2026-12-11): Mopan 팀이 AI로 만든 픽셀 아트 게임이 엉성해 보이는 이유를 픽셀 아트의 기본 규칙에서 찾고, 격자, 색, 빛, 깊이, 움직임별로 업계가 지키는 방식과 참고할 오픈소스 라이브러리, 에이전트에게 이를 지시하는 법을 정리한 가이드다.
+- [Gemini 앱 내장 VM만으로 2D→3D 게임 캐릭터를 끝까지 만드는 무료 스킬 3d-character-mocap-pipeline](../entries/2026-12.md#gemini-앱-내장-vm만으로-2d3d-게임-캐릭터를-끝까지-만드는-무료-스킬-3d-character-mocap-pipeline) (2026-12-11): 1인 게임 개발자가 Gemini 앱의 내장 VM 안에서 컨셉 시트 → 3D 메시 → 리깅 → Mixamo 모션 → 망토 물리 → 압축 → 무기 위치 조정까지 한 번에 처리하는 MIT 라이선스 스킬을 공개했다.
+- [사진 한 장으로 리깅된 MetaHuman 머리 만들기: Claude Code + Nano Banana 3 + Meshy + Blender MCP 작업 기록](../entries/2026-12.md#사진-한-장으로-리깅된-metahuman-머리-만들기-claude-code--nano-banana-3--meshy--blender-mcp-작업-기록) (2026-12-11): 작성자가 Claude Code(Claude Fable 5.2 Max Effort)로 언리얼 엔진의 MetaHuman 제작 과정을 자동화해, AI 초상화 한 장을 수염·문신·표정 리깅까지 갖춘 MetaHuman 머리로 2시간 안에 만든 기록이다.
 - [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
 - [Nano Banana 3 출시: Gemini API에서 레이어 SVG 출력, 투명 배경, 객체 단위 편집](../entries/2026-12.md#nano-banana-3-출시-gemini-api에서-레이어-svg-출력-투명-배경-객체-단위-편집) (2026-12-10): Google DeepMind가 이미지 모델 Nano Banana 3를 내놓으며, Gemini API(및 Google Flow)에서 평면 이미지 대신 레이어로 나뉜 벡터 SVG를 받을 수 있게 했다.
 - [Nano Banana 3로 세그멘테이션·깊이·노멀 맵 뽑기: Google AI Studio 공식 가이드](../entries/2026-12.md#nano-banana-3로-세그멘테이션깊이노멀-맵-뽑기-google-ai-studio-공식-가이드) (2026-12-10): Google이 이미지 모델 Nano Banana 3를 비전 도구로 쓰는 공식 가이드를 냈다.

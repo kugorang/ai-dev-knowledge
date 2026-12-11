@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 61개, 최신순 / 61 entries, newest first.
+항목 62개, 최신순 / 62 entries, newest first.
 
+- [Grok Build 프로젝트 + 오케스트레이션 Grok Bot: 여러 개발 작업을 한 봇으로 관리하는 워크플로](../entries/2026-12.md#grok-build-프로젝트--오케스트레이션-grok-bot-여러-개발-작업을-한-봇으로-관리하는-워크플로) (2026-12-11): SpaceXSI의 Eric Zakariasson이 요즘 소프트웨어를 만드는 방식으로, 새 작업 흐름마다 Grok Build 프로젝트를 하나씩 두고(혼자 또는 팀과 공유) 그 프로젝트가 에이전트를 띄우고 PR을 만들고 리뷰하며 맥락을 쌓게 한다고 소개했다.
 - [Grok Bot 공식 프로 팁 20가지 가이드: 봇에게 내 설정을 이 가이드로 점검시키기](../entries/2026-12.md#grok-bot-공식-프로-팁-20가지-가이드-봇에게-내-설정을-이-가이드로-점검시키기) (2026-12-10): Grok Bot 팀이 봇을 잘 쓰는 요령 20가지를 공식 가이드 문서(learn.grok.com)로 묶어 냈다.
 - [Grok Bot에 무료 Google Voice 번호를 주면 봇이 자기 번호로 문자·전화](../entries/2026-12.md#grok-bot에-무료-google-voice-번호를-주면-봇이-자기-번호로-문자전화) (2026-12-06): 무료 Google Voice 계정을 하나 만들어 Grok Bot이 쓰게 하면, 봇이 그 고정 번호로 나에게 문자를 보내거나 전화를 걸 수 있다는 설정 팁이다.
 - [EOS: Claude Code·Codex·Antigravity·Grok Build가 한 저장소를 충돌 없이 나눠 쓰게 하는 Git 기반 작업 관리 오픈소스](../entries/2026-12.md#eos-claude-codecodexantigravitygrok-build가-한-저장소를-충돌-없이-나눠-쓰게-하는-git-기반-작업-관리-오픈소스) (2026-12-06): Nova Spivack이 공개한 EOS는 저장소 안의 Markdown·YAML 파일로 에픽·스펙·작업 카드·결정·증거를 관리해, 여러 코딩 에이전트와 사람이 같은 저장소에서 동시에 일해도 기억이 끊기거나 서로 덮어쓰지 않게 하는 도구다.

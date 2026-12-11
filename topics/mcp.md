@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 100개, 최신순 / 100 entries, newest first.
+항목 101개, 최신순 / 101 entries, newest first.
 
+- [사진 한 장으로 리깅된 MetaHuman 머리 만들기: Claude Code + Nano Banana 3 + Meshy + Blender MCP 작업 기록](../entries/2026-12.md#사진-한-장으로-리깅된-metahuman-머리-만들기-claude-code--nano-banana-3--meshy--blender-mcp-작업-기록) (2026-12-11): 작성자가 Claude Code(Claude Fable 5.2 Max Effort)로 언리얼 엔진의 MetaHuman 제작 과정을 자동화해, AI 초상화 한 장을 수염·문신·표정 리깅까지 갖춘 MetaHuman 머리로 2시간 안에 만든 기록이다.
 - [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
 - [Claude Managed Agents auto mode, 커스텀 도구까지 사전 검토](../entries/2026-12.md#claude-managed-agents-auto-mode-커스텀-도구까지-사전-검토) (2026-12-10): Claude Managed Agents의 auto mode는 내장 도구와 MCP 도구 호출을 실행 전에 검토해 하나하나 승인하지 않아도 되게 해 주는데, 이제 직접 만든 커스텀 도구도 지원한다.
 - [Playwright CLI + Skill: 브라우저 테스트를 MCP 대신 CLI로 돌려 토큰 줄이기](../entries/2026-12.md#playwright-cli--skill-브라우저-테스트를-mcp-대신-cli로-돌려-토큰-줄이기) (2026-12-10): Microsoft가 코딩 에이전트용으로 내놓은 Playwright CLI(`npm install -g @playwright/cli@latest`)를 Skill과 함께 쓰면, Playwright MCP처럼 DOM과 도구 정의를 매번 컨텍스트에 싣지 않고 필요할 때만 페이지 스냅샷을 읽는다.

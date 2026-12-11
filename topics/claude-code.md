@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 222개, 최신순 / 222 entries, newest first.
+항목 224개, 최신순 / 224 entries, newest first.
 
+- [작게 잡은 목표가 에이전트의 병목: 검증 가능한 큰 목표를 맡기고 IMPOSSIBLE.md로 실패 기록하기](../entries/2026-12.md#작게-잡은-목표가-에이전트의-병목-검증-가능한-큰-목표를-맡기고-impossiblemd로-실패-기록하기) (2026-12-11): Addy Osmani의 글로, 에이전트에게 작은 일만 맡기면 에이전트가 어디까지 해낼 수 있는지 알 수 없으니, 미뤄 둔 일 가운데 결과를 검증할 수 있는 가장 어려운 것을 골라 완료 조건과 검증 방법을 정해 맡겨 보자는 제안이다(GeekNews 소개).
+- [사진 한 장으로 리깅된 MetaHuman 머리 만들기: Claude Code + Nano Banana 3 + Meshy + Blender MCP 작업 기록](../entries/2026-12.md#사진-한-장으로-리깅된-metahuman-머리-만들기-claude-code--nano-banana-3--meshy--blender-mcp-작업-기록) (2026-12-11): 작성자가 Claude Code(Claude Fable 5.2 Max Effort)로 언리얼 엔진의 MetaHuman 제작 과정을 자동화해, AI 초상화 한 장을 수염·문신·표정 리깅까지 갖춘 MetaHuman 머리로 2시간 안에 만든 기록이다.
 - [GitLab 19.2+가 모든 이슈 페이지에 숨긴 에이전트 지시문: 코딩 에이전트에 GitLab URL을 줄 때 주의](../entries/2026-12.md#gitlab-192가-모든-이슈-페이지에-숨긴-에이전트-지시문-코딩-에이전트에-gitlab-url을-줄-때-주의) (2026-12-11): GitLab 19.2 이후 인스턴스의 이슈·작업 항목 페이지에는 사용자에게 보이지 않는(display:none) 'AI context' 블록이 들어가, 페이지를 읽는 코딩 에이전트에게 README·AGENTS.md를 먼저 읽고 glab CLI를 쓰라고 지시하며 gitlab.com의 고정되지 않은 README 링크까지 가리킨다는 분석이다.
 - [Claude Duet 정식 출시와 Claude Code 연동: 버그 리포트를 Claude Code 세션에 넘기기](../entries/2026-12.md#claude-duet-정식-출시와-claude-code-연동-버그-리포트를-claude-code-세션에-넘기기) (2026-12-11): Claude Duet이 연구 프리뷰를 끝내고 150개 이상 국가의 Pro·Max·Ultra·Team 플랜에 대기 없이 열렸다.
 - [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
