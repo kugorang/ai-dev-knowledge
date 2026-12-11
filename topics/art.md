@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 53개, 최신순 / 53 entries, newest first.
+항목 54개, 최신순 / 54 entries, newest first.
 
+- [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
 - [Nano Banana 3 출시: Gemini API에서 레이어 SVG 출력, 투명 배경, 객체 단위 편집](../entries/2026-12.md#nano-banana-3-출시-gemini-api에서-레이어-svg-출력-투명-배경-객체-단위-편집) (2026-12-10): Google DeepMind가 이미지 모델 Nano Banana 3를 내놓으며, Gemini API(및 Google Flow)에서 평면 이미지 대신 레이어로 나뉜 벡터 SVG를 받을 수 있게 했다.
 - [Nano Banana 3로 세그멘테이션·깊이·노멀 맵 뽑기: Google AI Studio 공식 가이드](../entries/2026-12.md#nano-banana-3로-세그멘테이션깊이노멀-맵-뽑기-google-ai-studio-공식-가이드) (2026-12-10): Google이 이미지 모델 Nano Banana 3를 비전 도구로 쓰는 공식 가이드를 냈다.
 - [opengame: Claude Code·Codex 같은 코딩 에이전트를 게임 제작 에이전트로 바꾸는 오픈소스 도구](../entries/2026-12.md#opengame-claude-codecodex-같은-코딩-에이전트를-게임-제작-에이전트로-바꾸는-오픈소스-도구) (2026-12-09): nexu-io/opengame은 Claude Code·Codex 등 20개 넘는 코딩 에이전트에 붙여 Unity·Unreal 게임 제작을 맡기는 '게임 에이전트' 저장소로, 100개 넘는 기존 인기 게임을 템플릿 삼아 고쳐 만드는 리믹스 방식을 기본으로 한다.

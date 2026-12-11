@@ -6,9 +6,13 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 96개, 최신순 / 96 entries, newest first.
+항목 100개, 최신순 / 100 entries, newest first.
 
+- [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
+- [Claude Managed Agents auto mode, 커스텀 도구까지 사전 검토](../entries/2026-12.md#claude-managed-agents-auto-mode-커스텀-도구까지-사전-검토) (2026-12-10): Claude Managed Agents의 auto mode는 내장 도구와 MCP 도구 호출을 실행 전에 검토해 하나하나 승인하지 않아도 되게 해 주는데, 이제 직접 만든 커스텀 도구도 지원한다.
+- [Playwright CLI + Skill: 브라우저 테스트를 MCP 대신 CLI로 돌려 토큰 줄이기](../entries/2026-12.md#playwright-cli--skill-브라우저-테스트를-mcp-대신-cli로-돌려-토큰-줄이기) (2026-12-10): Microsoft가 코딩 에이전트용으로 내놓은 Playwright CLI(`npm install -g @playwright/cli@latest`)를 Skill과 함께 쓰면, Playwright MCP처럼 DOM과 도구 정의를 매번 컨텍스트에 싣지 않고 필요할 때만 페이지 스냅샷을 읽는다.
 - [mirroir-mcp: Claude Code·Codex·Cursor가 Mac의 아이폰 미러링으로 실제 아이폰 앱을 조작·테스트](../entries/2026-12.md#mirroir-mcp-claude-codecodexcursor가-mac의-아이폰-미러링으로-실제-아이폰-앱을-조작테스트) (2026-12-10): mirroir-mcp는 Mac의 아이폰 미러링을 통해 에이전트가 실제 아이폰에서 앱을 열고 화면을 읽고 탭·입력하게 하는 MCP 서버로, 아이폰에 앱 설치나 개발자 모드 없이 이미 로그인된 앱을 그대로 쓴다.
+- [Notion 공식 에이전트 설정 프롬프트: 여러 코딩 에이전트의 공용 컨텍스트로 Notion 붙이기](../entries/2026-12.md#notion-공식-에이전트-설정-프롬프트-여러-코딩-에이전트의-공용-컨텍스트로-notion-붙이기) (2026-12-08): Notion이 에이전트에게 그대로 넘기면 되는 공식 설정 문서(developers.notion.com/prompts/setup)를 공개했다.
 - [Google 공식 에이전트 스킬 모음: Gemini API·Jules·Chrome DevTools·Firebase 스킬과 MCP Toolbox를 Antigravity·Claude Code에 붙이기](../entries/2026-12.md#google-공식-에이전트-스킬-모음-gemini-apijuleschrome-devtoolsfirebase-스킬과-mcp-toolbox를-antigravityclaude-code에-붙이기) (2026-12-06): Google이 GitHub에 공개한 에이전트 스킬 저장소들을 한데 모은 목록으로, google-gemini/gemini-skills는 모델이 학습 시점 이후 바뀐 Gemini API·SDK 사용법(구조화 출력, Live API 실시간 음성·영상 등)을 스킬로 주입해 낡은 코드를 줄이고, demolab의 deep-research는 병렬 서브에이전트로 1차 출처를 확인하며 리서치 브리프를 쓴다.
 - [Anthropic의 기업용 코딩 에이전트 보안 가이드: 단기 토큰, 권한 규칙·훅·샌드박스, 잠긴 관리 설정](../entries/2026-12.md#anthropic의-기업용-코딩-에이전트-보안-가이드-단기-토큰-권한-규칙훅샌드박스-잠긴-관리-설정) (2026-12-06): 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 움직이므로, 모델의 위험 판단과 별개로 실행 전 검사·격리·중앙 정책을 겹쳐 피해 범위를 줄이라는 Claude Team·Enterprise 대상 가이드다.
 - [T3 Code 0.1.14: 작업 중인 에이전트를 다른 컴퓨터로 옮기기, MCP 게이트웨이(Labs)](../entries/2026-12.md#t3-code-0114-작업-중인-에이전트를-다른-컴퓨터로-옮기기-mcp-게이트웨이labs) (2026-12-06): Claude Code·Codex 같은 에이전트를 한 화면에서 돌리는 T3 Code 0.1.14에서는 노트북에서 돌던 에이전트에게 작업을 다른 곳으로 옮기라고 하거나 "Continue on another machine"을 고르면 대화, 브랜치, 커밋하지 않은 변경까지 넘어가 그 자리에서 이어서 작업한다.

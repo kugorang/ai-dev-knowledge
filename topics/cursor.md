@@ -6,8 +6,10 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 76개, 최신순 / 76 entries, newest first.
+항목 78개, 최신순 / 78 entries, newest first.
 
+- [GitLab 19.2+가 모든 이슈 페이지에 숨긴 에이전트 지시문: 코딩 에이전트에 GitLab URL을 줄 때 주의](../entries/2026-12.md#gitlab-192가-모든-이슈-페이지에-숨긴-에이전트-지시문-코딩-에이전트에-gitlab-url을-줄-때-주의) (2026-12-11): GitLab 19.2 이후 인스턴스의 이슈·작업 항목 페이지에는 사용자에게 보이지 않는(display:none) 'AI context' 블록이 들어가, 페이지를 읽는 코딩 에이전트에게 README·AGENTS.md를 먼저 읽고 glab CLI를 쓰라고 지시하며 gitlab.com의 고정되지 않은 README 링크까지 가리킨다는 분석이다.
+- [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
 - [mirroir-mcp: Claude Code·Codex·Cursor가 Mac의 아이폰 미러링으로 실제 아이폰 앱을 조작·테스트](../entries/2026-12.md#mirroir-mcp-claude-codecodexcursor가-mac의-아이폰-미러링으로-실제-아이폰-앱을-조작테스트) (2026-12-10): mirroir-mcp는 Mac의 아이폰 미러링을 통해 에이전트가 실제 아이폰에서 앱을 열고 화면을 읽고 탭·입력하게 하는 MCP 서버로, 아이폰에 앱 설치나 개발자 모드 없이 이미 로그인된 앱을 그대로 쓴다.
 - [LLM이 만든 UI의 '슬롭' 냄새 8가지와 출시 전 점검표](../entries/2026-12.md#llm이-만든-ui의-슬롭-냄새-8가지와-출시-전-점검표) (2026-12-06): 코딩 에이전트가 만든 화면에 반복해서 나오는 과한 장식을 영화의 '동기 없는 카메라 무빙'에 빗대어 정리한 가이드로, 모델이 통계적 평균(보라색 그라데이션·둥근 카드·3열 그리드)에 수렴하고 프롬프트의 구현 맥락을 사용자 문구에 흘리는 것을 원인으로 든다.
 - [Google 공식 에이전트 스킬 모음: Gemini API·Jules·Chrome DevTools·Firebase 스킬과 MCP Toolbox를 Antigravity·Claude Code에 붙이기](../entries/2026-12.md#google-공식-에이전트-스킬-모음-gemini-apijuleschrome-devtoolsfirebase-스킬과-mcp-toolbox를-antigravityclaude-code에-붙이기) (2026-12-06): Google이 GitHub에 공개한 에이전트 스킬 저장소들을 한데 모은 목록으로, google-gemini/gemini-skills는 모델이 학습 시점 이후 바뀐 Gemini API·SDK 사용법(구조화 출력, Live API 실시간 음성·영상 등)을 스킬로 주입해 낡은 코드를 줄이고, demolab의 deep-research는 병렬 서브에이전트로 1차 출처를 확인하며 리서치 브리프를 쓴다.
