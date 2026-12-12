@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 28개, 최신순 / 28 entries, newest first.
+항목 29개, 최신순 / 29 entries, newest first.
 
+- [GPT-6.3 Astra 출시: 공식 가이드로 AGENTS.md·프롬프트를 점검하는 법과 persistent 모드](../entries/2026-12.md#gpt-63-astra-출시-공식-가이드로-agentsmd프롬프트를-점검하는-법과-persistent-모드) (2026-12-12): OpenAI가 코딩·디자인용 새 플래그십 GPT-6.3 Astra를 Codex와 API에 내놓았고, 유료 플랜 사용량은 이전 Astra 대비 3배이며 데스크톱 앱이나 CLI를 업데이트하면(`/model`에 없으면 `codex update`) 쓸 수 있다.
 - [OpenAI mcpfs: MCP 서버를 읽기 전용 파일시스템으로 마운트해 도구를 셸 명령처럼 쓰기](../entries/2026-12.md#openai-mcpfs-mcp-서버를-읽기-전용-파일시스템으로-마운트해-도구를-셸-명령처럼-쓰기) (2026-12-05): OpenAI가 공개한 개발자 데모 mcpfs는 하나 이상의 MCP 서버를 Linux FUSE나 virtio-fs로 읽기 전용 파일시스템에 마운트해, 리소스와 스킬 파일은 일반 유닉스 도구로 열고 각 도구는 이름 있는 옵션이나 JSON 입력을 받는 셸 명령으로 실행하게 한다.
 - [ChatGPT 앱(원격 MCP) 위젯 도메인이 12월 15일부터 바뀜: CORS·frame-ancestors 허용 목록 점검](../entries/2026-12.md#chatgpt-앱원격-mcp-위젯-도메인이-12월-15일부터-바뀜-corsframe-ancestors-허용-목록-점검) (2026-12-05): ChatGPT에 등록한 원격 MCP 앱의 위젯 UI가 올라가는 서브도메인이 MCP 서버 URL의 SHA-256 해시 앞 32자리로 만든 mcp-endpoint-<해시>.web-sandbox.oaiusercontent.com 형식으로 바뀐다.
 - [OpenAI·SpaceX 새 합의: Astra 등 OpenAI 모델이 Grok Build(옛 Cursor)에서 계속 제공](../entries/2026-12.md#openaispacex-새-합의-astra-등-openai-모델이-grok-build옛-cursor에서-계속-제공) (2026-12-03): OpenAI가 SpaceX 측과 새 합의를 맺어 Astra를 포함한 OpenAI 모델을 Build(옛 Cursor)에서 계속 쓸 수 있게 됐다고 공식 계정으로 밝혔다.

@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 101개, 최신순 / 101 entries, newest first.
+항목 103개, 최신순 / 103 entries, newest first.
 
+- [Claude Code 샌드박스는 보안 경계가 아니라 안전망: 훅·MCP 서버·파일 도구는 범위 밖](../entries/2026-12.md#claude-code-샌드박스는-보안-경계가-아니라-안전망-훅mcp-서버파일-도구는-범위-밖) (2026-12-12): Claude Code 샌드박스 문서가 샌드박스는 안전망일 뿐 보안 경계가 아니라는 점이 분명히 드러나도록 고쳐졌다.
+- [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.
 - [사진 한 장으로 리깅된 MetaHuman 머리 만들기: Claude Code + Nano Banana 3 + Meshy + Blender MCP 작업 기록](../entries/2026-12.md#사진-한-장으로-리깅된-metahuman-머리-만들기-claude-code--nano-banana-3--meshy--blender-mcp-작업-기록) (2026-12-11): 작성자가 Claude Code(Claude Fable 5.2 Max Effort)로 언리얼 엔진의 MetaHuman 제작 과정을 자동화해, AI 초상화 한 장을 수염·문신·표정 리깅까지 갖춘 MetaHuman 머리로 2시간 안에 만든 기록이다.
 - [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
 - [Claude Managed Agents auto mode, 커스텀 도구까지 사전 검토](../entries/2026-12.md#claude-managed-agents-auto-mode-커스텀-도구까지-사전-검토) (2026-12-10): Claude Managed Agents의 auto mode는 내장 도구와 MCP 도구 호출을 실행 전에 검토해 하나하나 승인하지 않아도 되게 해 주는데, 이제 직접 만든 커스텀 도구도 지원한다.

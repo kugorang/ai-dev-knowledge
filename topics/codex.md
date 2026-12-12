@@ -6,8 +6,13 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 129개, 최신순 / 129 entries, newest first.
+항목 134개, 최신순 / 134 entries, newest first.
 
+- [GPT-6.3 Astra 출시: 공식 가이드로 AGENTS.md·프롬프트를 점검하는 법과 persistent 모드](../entries/2026-12.md#gpt-63-astra-출시-공식-가이드로-agentsmd프롬프트를-점검하는-법과-persistent-모드) (2026-12-12): OpenAI가 코딩·디자인용 새 플래그십 GPT-6.3 Astra를 Codex와 API에 내놓았고, 유료 플랜 사용량은 이전 Astra 대비 3배이며 데스크톱 앱이나 CLI를 업데이트하면(`/model`에 없으면 `codex update`) 쓸 수 있다.
+- [Grok Bot으로 59분 만에 디렉터리 사이트를 만들어 배포한 기록: 클라우드 에이전트용 빌드 프롬프트는 따로 써야 한다](../entries/2026-12.md#grok-bot으로-59분-만에-디렉터리-사이트를-만들어-배포한-기록-클라우드-에이전트용-빌드-프롬프트는-따로-써야-한다) (2026-12-12): 디렉터리 사이트 아이디어와 에이전트용 빌드 프롬프트를 파는 작성자가 Grok Bot 지원을 추가하면서 문구점 디렉터리 사이트를 시험 삼아 만든 기록이다(자사 서비스 홍보 포함).
+- [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.
+- [GPT-6.3 Astra·Claude Code·Nano Banana 3로 만든 오픈소스 산수화 비행 웹 게임 OpenShanshui](../entries/2026-12.md#gpt-63-astraclaude-codenano-banana-3로-만든-오픈소스-산수화-비행-웹-게임-openshanshui) (2026-12-11): Nano Banana 3로 산 17개를 그리고, 코드로 이를 실제 3D 봉우리 570개로 확장한 뒤 Blender 패스 트레이싱으로 10km 비행 장면을 렌더링해, 영상 생성 모델 없이 영화이면서 직접 날아다닐 수 있는 웹 게임을 만든 사례다.
+- [CLAUDE.md·AGENTS.md 군살 빼기: 산문 규칙을 린트·타입·테스트로 옮기고 남은 지침을 블라인드 실험으로 검증하는 감사 프롬프트](../entries/2026-12.md#claudemdagentsmd-군살-빼기-산문-규칙을-린트타입테스트로-옮기고-남은-지침을-블라인드-실험으로-검증하는-감사-프롬프트) (2026-12-11): 에이전트가 실수할 때마다 CLAUDE.md·AGENTS.md에 규칙을 덧붙이면 매 턴 컨텍스트만 차지하고 세션 중간에 또 어기며, 남겨 둔 폐기 계획 문서는 에이전트가 검색해 그대로 따라 만들 위험이 있다며 저장소 감사 프롬프트를 공유했다.
 - [GitLab 19.2+가 모든 이슈 페이지에 숨긴 에이전트 지시문: 코딩 에이전트에 GitLab URL을 줄 때 주의](../entries/2026-12.md#gitlab-192가-모든-이슈-페이지에-숨긴-에이전트-지시문-코딩-에이전트에-gitlab-url을-줄-때-주의) (2026-12-11): GitLab 19.2 이후 인스턴스의 이슈·작업 항목 페이지에는 사용자에게 보이지 않는(display:none) 'AI context' 블록이 들어가, 페이지를 읽는 코딩 에이전트에게 README·AGENTS.md를 먼저 읽고 glab CLI를 쓰라고 지시하며 gitlab.com의 고정되지 않은 README 링크까지 가리킨다는 분석이다.
 - [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
 - [Playwright CLI + Skill: 브라우저 테스트를 MCP 대신 CLI로 돌려 토큰 줄이기](../entries/2026-12.md#playwright-cli--skill-브라우저-테스트를-mcp-대신-cli로-돌려-토큰-줄이기) (2026-12-10): Microsoft가 코딩 에이전트용으로 내놓은 Playwright CLI(`npm install -g @playwright/cli@latest`)를 Skill과 함께 쓰면, Playwright MCP처럼 DOM과 도구 정의를 매번 컨텍스트에 싣지 않고 필요할 때만 페이지 스냅샷을 읽는다.

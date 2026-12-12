@@ -8,8 +8,11 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 62개, 최신순 / 62 entries, newest first.
+항목 65개, 최신순 / 65 entries, newest first.
 
+- [Grok Bot 업데이트: 화면의 무엇이든 가리켜 묻는 Point, 페이지 속 인터랙티브 지도, 팀 간 봇 공유](../entries/2026-12.md#grok-bot-업데이트-화면의-무엇이든-가리켜-묻는-point-페이지-속-인터랙티브-지도-팀-간-봇-공유) (2026-12-12): Grok Bot에 화면에서 Slack 스레드, 스프레드시트의 표, 캘린더의 하루 등을 선택해 앱을 바꾸지 않고 바로 질문하는 Point 기능이 들어왔다(공식 계정도 같은 날 발표).
+- [Grok Bot으로 59분 만에 디렉터리 사이트를 만들어 배포한 기록: 클라우드 에이전트용 빌드 프롬프트는 따로 써야 한다](../entries/2026-12.md#grok-bot으로-59분-만에-디렉터리-사이트를-만들어-배포한-기록-클라우드-에이전트용-빌드-프롬프트는-따로-써야-한다) (2026-12-12): 디렉터리 사이트 아이디어와 에이전트용 빌드 프롬프트를 파는 작성자가 Grok Bot 지원을 추가하면서 문구점 디렉터리 사이트를 시험 삼아 만든 기록이다(자사 서비스 홍보 포함).
+- [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.
 - [Grok Build 프로젝트 + 오케스트레이션 Grok Bot: 여러 개발 작업을 한 봇으로 관리하는 워크플로](../entries/2026-12.md#grok-build-프로젝트--오케스트레이션-grok-bot-여러-개발-작업을-한-봇으로-관리하는-워크플로) (2026-12-11): SpaceXSI의 Eric Zakariasson이 요즘 소프트웨어를 만드는 방식으로, 새 작업 흐름마다 Grok Build 프로젝트를 하나씩 두고(혼자 또는 팀과 공유) 그 프로젝트가 에이전트를 띄우고 PR을 만들고 리뷰하며 맥락을 쌓게 한다고 소개했다.
 - [Grok Bot 공식 프로 팁 20가지 가이드: 봇에게 내 설정을 이 가이드로 점검시키기](../entries/2026-12.md#grok-bot-공식-프로-팁-20가지-가이드-봇에게-내-설정을-이-가이드로-점검시키기) (2026-12-10): Grok Bot 팀이 봇을 잘 쓰는 요령 20가지를 공식 가이드 문서(learn.grok.com)로 묶어 냈다.
 - [Grok Bot에 무료 Google Voice 번호를 주면 봇이 자기 번호로 문자·전화](../entries/2026-12.md#grok-bot에-무료-google-voice-번호를-주면-봇이-자기-번호로-문자전화) (2026-12-06): 무료 Google Voice 계정을 하나 만들어 Grok Bot이 쓰게 하면, 봇이 그 고정 번호로 나에게 문자를 보내거나 전화를 걸 수 있다는 설정 팁이다.

@@ -6,8 +6,14 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 224개, 최신순 / 224 entries, newest first.
+항목 230개, 최신순 / 230 entries, newest first.
 
+- [Claude Code 샌드박스는 보안 경계가 아니라 안전망: 훅·MCP 서버·파일 도구는 범위 밖](../entries/2026-12.md#claude-code-샌드박스는-보안-경계가-아니라-안전망-훅mcp-서버파일-도구는-범위-밖) (2026-12-12): Claude Code 샌드박스 문서가 샌드박스는 안전망일 뿐 보안 경계가 아니라는 점이 분명히 드러나도록 고쳐졌다.
+- [Grok Bot으로 59분 만에 디렉터리 사이트를 만들어 배포한 기록: 클라우드 에이전트용 빌드 프롬프트는 따로 써야 한다](../entries/2026-12.md#grok-bot으로-59분-만에-디렉터리-사이트를-만들어-배포한-기록-클라우드-에이전트용-빌드-프롬프트는-따로-써야-한다) (2026-12-12): 디렉터리 사이트 아이디어와 에이전트용 빌드 프롬프트를 파는 작성자가 Grok Bot 지원을 추가하면서 문구점 디렉터리 사이트를 시험 삼아 만든 기록이다(자사 서비스 홍보 포함).
+- [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.
+- [Atlas: 저장소를 컨테이너·관계 구조도로 보여 주고 커밋 위치까지 짚는 Claude Code 플러그인](../entries/2026-12.md#atlas-저장소를-컨테이너관계-구조도로-보여-주고-커밋-위치까지-짚는-claude-code-플러그인) (2026-12-11): LLM이 코드를 설명할 때 쏟아내는 긴 텍스트 대신, 저장소를 사용자·앱·외부 서비스 컨테이너와 그 사이의 통신 관계로 시각화해 주는 Claude 플러그인 atlas를 소개한 글이다.
+- [GPT-6.3 Astra·Claude Code·Nano Banana 3로 만든 오픈소스 산수화 비행 웹 게임 OpenShanshui](../entries/2026-12.md#gpt-63-astraclaude-codenano-banana-3로-만든-오픈소스-산수화-비행-웹-게임-openshanshui) (2026-12-11): Nano Banana 3로 산 17개를 그리고, 코드로 이를 실제 3D 봉우리 570개로 확장한 뒤 Blender 패스 트레이싱으로 10km 비행 장면을 렌더링해, 영상 생성 모델 없이 영화이면서 직접 날아다닐 수 있는 웹 게임을 만든 사례다.
+- [CLAUDE.md·AGENTS.md 군살 빼기: 산문 규칙을 린트·타입·테스트로 옮기고 남은 지침을 블라인드 실험으로 검증하는 감사 프롬프트](../entries/2026-12.md#claudemdagentsmd-군살-빼기-산문-규칙을-린트타입테스트로-옮기고-남은-지침을-블라인드-실험으로-검증하는-감사-프롬프트) (2026-12-11): 에이전트가 실수할 때마다 CLAUDE.md·AGENTS.md에 규칙을 덧붙이면 매 턴 컨텍스트만 차지하고 세션 중간에 또 어기며, 남겨 둔 폐기 계획 문서는 에이전트가 검색해 그대로 따라 만들 위험이 있다며 저장소 감사 프롬프트를 공유했다.
 - [작게 잡은 목표가 에이전트의 병목: 검증 가능한 큰 목표를 맡기고 IMPOSSIBLE.md로 실패 기록하기](../entries/2026-12.md#작게-잡은-목표가-에이전트의-병목-검증-가능한-큰-목표를-맡기고-impossiblemd로-실패-기록하기) (2026-12-11): Addy Osmani의 글로, 에이전트에게 작은 일만 맡기면 에이전트가 어디까지 해낼 수 있는지 알 수 없으니, 미뤄 둔 일 가운데 결과를 검증할 수 있는 가장 어려운 것을 골라 완료 조건과 검증 방법을 정해 맡겨 보자는 제안이다(GeekNews 소개).
 - [사진 한 장으로 리깅된 MetaHuman 머리 만들기: Claude Code + Nano Banana 3 + Meshy + Blender MCP 작업 기록](../entries/2026-12.md#사진-한-장으로-리깅된-metahuman-머리-만들기-claude-code--nano-banana-3--meshy--blender-mcp-작업-기록) (2026-12-11): 작성자가 Claude Code(Claude Fable 5.2 Max Effort)로 언리얼 엔진의 MetaHuman 제작 과정을 자동화해, AI 초상화 한 장을 수염·문신·표정 리깅까지 갖춘 MetaHuman 머리로 2시간 안에 만든 기록이다.
 - [GitLab 19.2+가 모든 이슈 페이지에 숨긴 에이전트 지시문: 코딩 에이전트에 GitLab URL을 줄 때 주의](../entries/2026-12.md#gitlab-192가-모든-이슈-페이지에-숨긴-에이전트-지시문-코딩-에이전트에-gitlab-url을-줄-때-주의) (2026-12-11): GitLab 19.2 이후 인스턴스의 이슈·작업 항목 페이지에는 사용자에게 보이지 않는(display:none) 'AI context' 블록이 들어가, 페이지를 읽는 코딩 에이전트에게 README·AGENTS.md를 먼저 읽고 glab CLI를 쓰라고 지시하며 gitlab.com의 고정되지 않은 README 링크까지 가리킨다는 분석이다.
