@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 58개, 최신순 / 58 entries, newest first.
+항목 59개, 최신순 / 59 entries, newest first.
 
+- [Claude 에이전트로 컨셉아트 한 장에서 게임용 3D 로봇 만들기: 제작·채점 에이전트 분리와 그림에 직접 표시하기](../entries/2026-12.md#claude-에이전트로-컨셉아트-한-장에서-게임용-3d-로봇-만들기-제작채점-에이전트-분리와-그림에-직접-표시하기) (2026-12-11): 컨셉아트 한 장을 Claude Code(Fable 5.2) 에이전트들에게 주고 게임용 대형 로봇 3D 모델을 만든 과정을 작성자가 X 아티클로 공개했다(일본어 정리 글 기준).
 - [GPT-6.3 Astra·Claude Code·Nano Banana 3로 만든 오픈소스 산수화 비행 웹 게임 OpenShanshui](../entries/2026-12.md#gpt-63-astraclaude-codenano-banana-3로-만든-오픈소스-산수화-비행-웹-게임-openshanshui) (2026-12-11): Nano Banana 3로 산 17개를 그리고, 코드로 이를 실제 3D 봉우리 570개로 확장한 뒤 Blender 패스 트레이싱으로 10km 비행 장면을 렌더링해, 영상 생성 모델 없이 영화이면서 직접 날아다닐 수 있는 웹 게임을 만든 사례다.
 - [AI로 제대로 된 픽셀 아트 게임 만들기: 격자·색·빛·깊이·움직임의 규칙과 에이전트에게 말하는 법](../entries/2026-12.md#ai로-제대로-된-픽셀-아트-게임-만들기-격자색빛깊이움직임의-규칙과-에이전트에게-말하는-법) (2026-12-11): Mopan 팀이 AI로 만든 픽셀 아트 게임이 엉성해 보이는 이유를 픽셀 아트의 기본 규칙에서 찾고, 격자, 색, 빛, 깊이, 움직임별로 업계가 지키는 방식과 참고할 오픈소스 라이브러리, 에이전트에게 이를 지시하는 법을 정리한 가이드다.
 - [Gemini 앱 내장 VM만으로 2D→3D 게임 캐릭터를 끝까지 만드는 무료 스킬 3d-character-mocap-pipeline](../entries/2026-12.md#gemini-앱-내장-vm만으로-2d3d-게임-캐릭터를-끝까지-만드는-무료-스킬-3d-character-mocap-pipeline) (2026-12-11): 1인 게임 개발자가 Gemini 앱의 내장 VM 안에서 컨셉 시트 → 3D 메시 → 리깅 → Mixamo 모션 → 망토 물리 → 압축 → 무기 위치 조정까지 한 번에 처리하는 MIT 라이선스 스킬을 공개했다.

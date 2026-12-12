@@ -6,12 +6,14 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 103개, 최신순 / 103 entries, newest first.
+항목 105개, 최신순 / 105 entries, newest first.
 
 - [Claude Code 샌드박스는 보안 경계가 아니라 안전망: 훅·MCP 서버·파일 도구는 범위 밖](../entries/2026-12.md#claude-code-샌드박스는-보안-경계가-아니라-안전망-훅mcp-서버파일-도구는-범위-밖) (2026-12-12): Claude Code 샌드박스 문서가 샌드박스는 안전망일 뿐 보안 경계가 아니라는 점이 분명히 드러나도록 고쳐졌다.
 - [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.
+- [Claude 에이전트로 컨셉아트 한 장에서 게임용 3D 로봇 만들기: 제작·채점 에이전트 분리와 그림에 직접 표시하기](../entries/2026-12.md#claude-에이전트로-컨셉아트-한-장에서-게임용-3d-로봇-만들기-제작채점-에이전트-분리와-그림에-직접-표시하기) (2026-12-11): 컨셉아트 한 장을 Claude Code(Fable 5.2) 에이전트들에게 주고 게임용 대형 로봇 3D 모델을 만든 과정을 작성자가 X 아티클로 공개했다(일본어 정리 글 기준).
 - [사진 한 장으로 리깅된 MetaHuman 머리 만들기: Claude Code + Nano Banana 3 + Meshy + Blender MCP 작업 기록](../entries/2026-12.md#사진-한-장으로-리깅된-metahuman-머리-만들기-claude-code--nano-banana-3--meshy--blender-mcp-작업-기록) (2026-12-11): 작성자가 Claude Code(Claude Fable 5.2 Max Effort)로 언리얼 엔진의 MetaHuman 제작 과정을 자동화해, AI 초상화 한 장을 수염·문신·표정 리깅까지 갖춘 MetaHuman 머리로 2시간 안에 만든 기록이다.
 - [Unreal Engine 5.9: Unreal Assistant로 에디터 안에서 Claude Code·Codex·Cursor 쓰기와 Unreal MCP](../entries/2026-12.md#unreal-engine-59-unreal-assistant로-에디터-안에서-claude-codecodexcursor-쓰기와-unreal-mcp) (2026-12-11): Unreal Engine 5.9에서 Unreal Assistant(옛 Epic Developer Assistant)가 Claude Code·Codex·Cursor·OpenCode를 에디터 안에서 바로 쓰게 해 주고, Unreal MCP(실험 기능)에 연결돼 에이전트가 에디터 도구와 씬 맥락에 접근한다.
+- [xo: Claude Code·Codex·Antigravity가 실행 중인 Godot 에디터를 직접 조작하게 하는 오픈소스 CLI와 스킬](../entries/2026-12.md#xo-claude-codecodexantigravity가-실행-중인-godot-에디터를-직접-조작하게-하는-오픈소스-cli와-스킬) (2026-12-10): Godot 에디터 앱 Xogot 팀이 자사 앱에서 쓰던 AI 도구를 Windows·Linux용 Godot 애드온으로 MIT 공개했다.
 - [Claude Managed Agents auto mode, 커스텀 도구까지 사전 검토](../entries/2026-12.md#claude-managed-agents-auto-mode-커스텀-도구까지-사전-검토) (2026-12-10): Claude Managed Agents의 auto mode는 내장 도구와 MCP 도구 호출을 실행 전에 검토해 하나하나 승인하지 않아도 되게 해 주는데, 이제 직접 만든 커스텀 도구도 지원한다.
 - [Playwright CLI + Skill: 브라우저 테스트를 MCP 대신 CLI로 돌려 토큰 줄이기](../entries/2026-12.md#playwright-cli--skill-브라우저-테스트를-mcp-대신-cli로-돌려-토큰-줄이기) (2026-12-10): Microsoft가 코딩 에이전트용으로 내놓은 Playwright CLI(`npm install -g @playwright/cli@latest`)를 Skill과 함께 쓰면, Playwright MCP처럼 DOM과 도구 정의를 매번 컨텍스트에 싣지 않고 필요할 때만 페이지 스냅샷을 읽는다.
 - [mirroir-mcp: Claude Code·Codex·Cursor가 Mac의 아이폰 미러링으로 실제 아이폰 앱을 조작·테스트](../entries/2026-12.md#mirroir-mcp-claude-codecodexcursor가-mac의-아이폰-미러링으로-실제-아이폰-앱을-조작테스트) (2026-12-10): mirroir-mcp는 Mac의 아이폰 미러링을 통해 에이전트가 실제 아이폰에서 앱을 열고 화면을 읽고 탭·입력하게 하는 MCP 서버로, 아이폰에 앱 설치나 개발자 모드 없이 이미 로그인된 앱을 그대로 쓴다.
