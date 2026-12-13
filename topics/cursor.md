@@ -6,8 +6,9 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 81개, 최신순 / 81 entries, newest first.
+항목 82개, 최신순 / 82 entries, newest first.
 
+- [nb3-pixel-character-craft: Nano Banana 3로 8방향 픽셀 캐릭터 스프라이트 시트를 뽑는 오픈소스 에이전트 스킬](../entries/2026-12.md#nb3-pixel-character-craft-nano-banana-3로-8방향-픽셀-캐릭터-스프라이트-시트를-뽑는-오픈소스-에이전트-스킬) (2026-12-13): 2D 등각 RPG를 만들던 개발자가 AI 이미지 생성으로 스프라이트를 만들 때 생기는 번진 픽셀, 방향마다 바뀌는 얼굴, 캐릭터에 붙어 버리는 가구 문제를 피하려고 만든 파이프라인을 스킬로 공개했다.
 - [free-game-3dassets-plugin: 에이전트가 CC0 게임 3D 에셋 2,625점을 찾아 엔진 설정에 맞춰 저장해 주는 스킬](../entries/2026-12.md#free-game-3dassets-plugin-에이전트가-cc0-게임-3d-에셋-2625점을-찾아-엔진-설정에-맞춰-저장해-주는-스킬) (2026-12-12): 일본 개발자가 공개한 Free Game 3D Assets(3D 모델 547점, PBR 재질 573점, 데칼 1,259점, MatCap 142점, 스카이박스 104점)는 가입 없이 상업 게임에도 출처 표기 없이 쓸 수 있는 CC0 에셋이고, 이를 에이전트에서 바로 쓰게 하는 스킬과 CLI(`npx freegame3d`)가 함께 나왔다.
 - [blender-skills: 블록아웃부터 엔진 내보내기까지 MCP로 잇는 Blender 전문 스킬 94종](../entries/2026-12.md#blender-skills-블록아웃부터-엔진-내보내기까지-mcp로-잇는-blender-전문-스킬-94종) (2026-12-12): 코딩 에이전트가 Blender를 MCP로 조작해 3D 모델링, 캐릭터 디자인, 애니메이션, 건축 모델링, 텍스처·재질, 조명·렌더, Unity·Unreal 내보내기까지 이어서 처리하게 하는 오픈소스 스킬 묶음이다.
 - [unslop-anything: AI 티 나는 UI와 실제 사용을 막는 문제를 찾아 고치는 에이전트 스킬](../entries/2026-12.md#unslop-anything-ai-티-나는-ui와-실제-사용을-막는-문제를-찾아-고치는-에이전트-스킬) (2026-12-12): 모바일 앱·웹앱·웹사이트에서 카드 안의 카드, 흰 카드마다 두른 회색 테두리 같은 흔한 AI 디자인과 함께 반응 없는 버튼, 키보드에 가려지는 입력란, 웹을 그대로 옮긴 햄버거 메뉴, 측정하지 않은 통계나 '문제가 발생했습니다'로 끝나는 오류 문구를 잡아내는 MIT 스킬이다(GeekNews 소개).
