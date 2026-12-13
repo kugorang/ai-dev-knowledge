@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 105개, 최신순 / 105 entries, newest first.
+항목 106개, 최신순 / 106 entries, newest first.
 
+- [blender-skills: 블록아웃부터 엔진 내보내기까지 MCP로 잇는 Blender 전문 스킬 94종](../entries/2026-12.md#blender-skills-블록아웃부터-엔진-내보내기까지-mcp로-잇는-blender-전문-스킬-94종) (2026-12-12): 코딩 에이전트가 Blender를 MCP로 조작해 3D 모델링, 캐릭터 디자인, 애니메이션, 건축 모델링, 텍스처·재질, 조명·렌더, Unity·Unreal 내보내기까지 이어서 처리하게 하는 오픈소스 스킬 묶음이다.
 - [Claude Code 샌드박스는 보안 경계가 아니라 안전망: 훅·MCP 서버·파일 도구는 범위 밖](../entries/2026-12.md#claude-code-샌드박스는-보안-경계가-아니라-안전망-훅mcp-서버파일-도구는-범위-밖) (2026-12-12): Claude Code 샌드박스 문서가 샌드박스는 안전망일 뿐 보안 경계가 아니라는 점이 분명히 드러나도록 고쳐졌다.
 - [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.
 - [Claude 에이전트로 컨셉아트 한 장에서 게임용 3D 로봇 만들기: 제작·채점 에이전트 분리와 그림에 직접 표시하기](../entries/2026-12.md#claude-에이전트로-컨셉아트-한-장에서-게임용-3d-로봇-만들기-제작채점-에이전트-분리와-그림에-직접-표시하기) (2026-12-11): 컨셉아트 한 장을 Claude Code(Fable 5.2) 에이전트들에게 주고 게임용 대형 로봇 3D 모델을 만든 과정을 작성자가 X 아티클로 공개했다(일본어 정리 글 기준).

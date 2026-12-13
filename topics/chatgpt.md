@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 29개, 최신순 / 29 entries, newest first.
+항목 30개, 최신순 / 30 entries, newest first.
 
+- [GPT-6.3 Astra에는 시간 제약을 말로 주기: "2분 안에 급하게" vs "20분 써도 되니 완성도 높게"](../entries/2026-12.md#gpt-63-astra에는-시간-제약을-말로-주기-2분-안에-급하게-vs-20분-써도-되니-완성도-높게) (2026-12-12): Codex 팀의 thsottiaux가 GPT-6.3 Astra는 작업에 쓸 시간을 지시하면 잘 따른다고 알렸다.
 - [GPT-6.3 Astra 출시: 공식 가이드로 AGENTS.md·프롬프트를 점검하는 법과 persistent 모드](../entries/2026-12.md#gpt-63-astra-출시-공식-가이드로-agentsmd프롬프트를-점검하는-법과-persistent-모드) (2026-12-12): OpenAI가 코딩·디자인용 새 플래그십 GPT-6.3 Astra를 Codex와 API에 내놓았고, 유료 플랜 사용량은 이전 Astra 대비 3배이며 데스크톱 앱이나 CLI를 업데이트하면(`/model`에 없으면 `codex update`) 쓸 수 있다.
 - [OpenAI mcpfs: MCP 서버를 읽기 전용 파일시스템으로 마운트해 도구를 셸 명령처럼 쓰기](../entries/2026-12.md#openai-mcpfs-mcp-서버를-읽기-전용-파일시스템으로-마운트해-도구를-셸-명령처럼-쓰기) (2026-12-05): OpenAI가 공개한 개발자 데모 mcpfs는 하나 이상의 MCP 서버를 Linux FUSE나 virtio-fs로 읽기 전용 파일시스템에 마운트해, 리소스와 스킬 파일은 일반 유닉스 도구로 열고 각 도구는 이름 있는 옵션이나 JSON 입력을 받는 셸 명령으로 실행하게 한다.
 - [ChatGPT 앱(원격 MCP) 위젯 도메인이 12월 15일부터 바뀜: CORS·frame-ancestors 허용 목록 점검](../entries/2026-12.md#chatgpt-앱원격-mcp-위젯-도메인이-12월-15일부터-바뀜-corsframe-ancestors-허용-목록-점검) (2026-12-05): ChatGPT에 등록한 원격 MCP 앱의 위젯 UI가 올라가는 서브도메인이 MCP 서버 URL의 SHA-256 해시 앞 32자리로 만든 mcp-endpoint-<해시>.web-sandbox.oaiusercontent.com 형식으로 바뀐다.
