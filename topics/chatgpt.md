@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 30개, 최신순 / 30 entries, newest first.
+항목 31개, 최신순 / 31 entries, newest first.
 
+- [ChatGPT Dots와 Meta Muse에 직접 만든 MCP 서버를 붙여 로컬 서비스 알림 받기](../entries/2026-12.md#chatgpt-dots와-meta-muse에-직접-만든-mcp-서버를-붙여-로컬-서비스-알림-받기) (2026-12-13): 로컬에서 도는 서비스를 Cloudflare Named Tunnel로 고정 HTTPS 주소(예: /mcp)에 노출하고, OAuth를 붙인 MCP 서버를 ChatGPT의 사용자 지정 MCP 커넥터와 Muse 커스텀 커넥터에 같은 주소로 연결하는 한국어 가이드다.
 - [GPT-6.3 Astra에는 시간 제약을 말로 주기: "2분 안에 급하게" vs "20분 써도 되니 완성도 높게"](../entries/2026-12.md#gpt-63-astra에는-시간-제약을-말로-주기-2분-안에-급하게-vs-20분-써도-되니-완성도-높게) (2026-12-12): Codex 팀의 thsottiaux가 GPT-6.3 Astra는 작업에 쓸 시간을 지시하면 잘 따른다고 알렸다.
 - [GPT-6.3 Astra 출시: 공식 가이드로 AGENTS.md·프롬프트를 점검하는 법과 persistent 모드](../entries/2026-12.md#gpt-63-astra-출시-공식-가이드로-agentsmd프롬프트를-점검하는-법과-persistent-모드) (2026-12-12): OpenAI가 코딩·디자인용 새 플래그십 GPT-6.3 Astra를 Codex와 API에 내놓았고, 유료 플랜 사용량은 이전 Astra 대비 3배이며 데스크톱 앱이나 CLI를 업데이트하면(`/model`에 없으면 `codex update`) 쓸 수 있다.
 - [OpenAI mcpfs: MCP 서버를 읽기 전용 파일시스템으로 마운트해 도구를 셸 명령처럼 쓰기](../entries/2026-12.md#openai-mcpfs-mcp-서버를-읽기-전용-파일시스템으로-마운트해-도구를-셸-명령처럼-쓰기) (2026-12-05): OpenAI가 공개한 개발자 데모 mcpfs는 하나 이상의 MCP 서버를 Linux FUSE나 virtio-fs로 읽기 전용 파일시스템에 마운트해, 리소스와 스킬 파일은 일반 유닉스 도구로 열고 각 도구는 이름 있는 옵션이나 JSON 입력을 받는 셸 명령으로 실행하게 한다.

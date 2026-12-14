@@ -6,8 +6,9 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 62개, 최신순 / 62 entries, newest first.
+항목 63개, 최신순 / 63 entries, newest first.
 
+- [음성으로 Codex를 부려 고향 마을 144km² 오픈월드를 3주 만에 만든 기록(Blender + Three.js)](../entries/2026-12.md#음성으로-codex를-부려-고향-마을-144km²-오픈월드를-3주-만에-만든-기록blender--threejs) (2026-12-13): 게임도 3D 모델도 만들어 본 적 없는 개발자가 Codex와 GPT Astra로 폴란드 소도시와 주변을 걷고 자전거·차·글라이더로 다닐 수 있는 브라우저 게임을 만들었고, OpenStreetMap과 국경 양쪽의 라이다·공공 자료를 Python으로 엮어 Blender로 모델을 뽑고 Three.js가 이동에 맞춰 불러오게 했다.
 - [Codex + GPT-6.3 Astra persistent 모드로 Unity 던전 크롤러를 한 세션에 만든 기록과 프롬프트·비용 공개](../entries/2026-12.md#codex--gpt-63-astra-persistent-모드로-unity-던전-크롤러를-한-세션에-만든-기록과-프롬프트비용-공개) (2026-12-13): 작성자가 이전과 같은 프롬프트로 GPT-6.3 Astra를 시험해 3인칭 던전 크롤러 Cryptbound를 만들고 프롬프트 2개, 컨셉 이미지, 개발·아트 문서를 GitHub에 올렸다.
 - [nb3-pixel-character-craft: Nano Banana 3로 8방향 픽셀 캐릭터 스프라이트 시트를 뽑는 오픈소스 에이전트 스킬](../entries/2026-12.md#nb3-pixel-character-craft-nano-banana-3로-8방향-픽셀-캐릭터-스프라이트-시트를-뽑는-오픈소스-에이전트-스킬) (2026-12-13): 2D 등각 RPG를 만들던 개발자가 AI 이미지 생성으로 스프라이트를 만들 때 생기는 번진 픽셀, 방향마다 바뀌는 얼굴, 캐릭터에 붙어 버리는 가구 문제를 피하려고 만든 파이프라인을 스킬로 공개했다.
 - [free-game-3dassets-plugin: 에이전트가 CC0 게임 3D 에셋 2,625점을 찾아 엔진 설정에 맞춰 저장해 주는 스킬](../entries/2026-12.md#free-game-3dassets-plugin-에이전트가-cc0-게임-3d-에셋-2625점을-찾아-엔진-설정에-맞춰-저장해-주는-스킬) (2026-12-12): 일본 개발자가 공개한 Free Game 3D Assets(3D 모델 547점, PBR 재질 573점, 데칼 1,259점, MatCap 142점, 스카이박스 104점)는 가입 없이 상업 게임에도 출처 표기 없이 쓸 수 있는 CC0 에셋이고, 이를 에이전트에서 바로 쓰게 하는 스킬과 CLI(`npx freegame3d`)가 함께 나왔다.

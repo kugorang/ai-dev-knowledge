@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 106개, 최신순 / 106 entries, newest first.
+항목 108개, 최신순 / 108 entries, newest first.
 
+- [DroidPod: 남는 안드로이드폰을 원격 MCP 서버로 만들어 Claude Code·Codex가 실기기 앱을 조작하게 하기](../entries/2026-12.md#droidpod-남는-안드로이드폰을-원격-mcp-서버로-만들어-claude-codecodex가-실기기-앱을-조작하게-하기) (2026-12-14): 오픈소스 앱 DroidPod의 APK를 여분 안드로이드폰(9 이상, arm64)에 설치하면 폰 자체가 원격 MCP 서버가 되어, 에이전트가 케이블이나 루팅 없이 앱을 열고 화면을 읽고 탭·입력·스크롤·스크린샷을 할 수 있다.
+- [ChatGPT Dots와 Meta Muse에 직접 만든 MCP 서버를 붙여 로컬 서비스 알림 받기](../entries/2026-12.md#chatgpt-dots와-meta-muse에-직접-만든-mcp-서버를-붙여-로컬-서비스-알림-받기) (2026-12-13): 로컬에서 도는 서비스를 Cloudflare Named Tunnel로 고정 HTTPS 주소(예: /mcp)에 노출하고, OAuth를 붙인 MCP 서버를 ChatGPT의 사용자 지정 MCP 커넥터와 Muse 커스텀 커넥터에 같은 주소로 연결하는 한국어 가이드다.
 - [blender-skills: 블록아웃부터 엔진 내보내기까지 MCP로 잇는 Blender 전문 스킬 94종](../entries/2026-12.md#blender-skills-블록아웃부터-엔진-내보내기까지-mcp로-잇는-blender-전문-스킬-94종) (2026-12-12): 코딩 에이전트가 Blender를 MCP로 조작해 3D 모델링, 캐릭터 디자인, 애니메이션, 건축 모델링, 텍스처·재질, 조명·렌더, Unity·Unreal 내보내기까지 이어서 처리하게 하는 오픈소스 스킬 묶음이다.
 - [Claude Code 샌드박스는 보안 경계가 아니라 안전망: 훅·MCP 서버·파일 도구는 범위 밖](../entries/2026-12.md#claude-code-샌드박스는-보안-경계가-아니라-안전망-훅mcp-서버파일-도구는-범위-밖) (2026-12-12): Claude Code 샌드박스 문서가 샌드박스는 안전망일 뿐 보안 경계가 아니라는 점이 분명히 드러나도록 고쳐졌다.
 - [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.

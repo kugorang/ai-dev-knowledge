@@ -6,8 +6,10 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 65개, 최신순 / 65 entries, newest first.
+항목 67개, 최신순 / 67 entries, newest first.
 
+- [음성으로 Codex를 부려 고향 마을 144km² 오픈월드를 3주 만에 만든 기록(Blender + Three.js)](../entries/2026-12.md#음성으로-codex를-부려-고향-마을-144km²-오픈월드를-3주-만에-만든-기록blender--threejs) (2026-12-13): 게임도 3D 모델도 만들어 본 적 없는 개발자가 Codex와 GPT Astra로 폴란드 소도시와 주변을 걷고 자전거·차·글라이더로 다닐 수 있는 브라우저 게임을 만들었고, OpenStreetMap과 국경 양쪽의 라이다·공공 자료를 Python으로 엮어 Blender로 모델을 뽑고 Three.js가 이동에 맞춰 불러오게 했다.
+- [이미지 한 장에서 GPT-6.3 Astra + Blender로 3D 캐릭터를 코드로 만드는 8단계 워크플로](../entries/2026-12.md#이미지-한-장에서-gpt-63-astra--blender로-3d-캐릭터를-코드로-만드는-8단계-워크플로) (2026-12-13): 전신 레퍼런스 이미지 한 장을 Codex에 넣고 OpenAI의 SVG·3D 디자인 플러그인을 불러 GPT-6.3 Astra가 Blender에서 몸 메시와 비율을 코드로 만들게 한 캐릭터 제작 과정이다.
 - [Codex + GPT-6.3 Astra persistent 모드로 Unity 던전 크롤러를 한 세션에 만든 기록과 프롬프트·비용 공개](../entries/2026-12.md#codex--gpt-63-astra-persistent-모드로-unity-던전-크롤러를-한-세션에-만든-기록과-프롬프트비용-공개) (2026-12-13): 작성자가 이전과 같은 프롬프트로 GPT-6.3 Astra를 시험해 3인칭 던전 크롤러 Cryptbound를 만들고 프롬프트 2개, 컨셉 이미지, 개발·아트 문서를 GitHub에 올렸다.
 - [nb3-pixel-character-craft: Nano Banana 3로 8방향 픽셀 캐릭터 스프라이트 시트를 뽑는 오픈소스 에이전트 스킬](../entries/2026-12.md#nb3-pixel-character-craft-nano-banana-3로-8방향-픽셀-캐릭터-스프라이트-시트를-뽑는-오픈소스-에이전트-스킬) (2026-12-13): 2D 등각 RPG를 만들던 개발자가 AI 이미지 생성으로 스프라이트를 만들 때 생기는 번진 픽셀, 방향마다 바뀌는 얼굴, 캐릭터에 붙어 버리는 가구 문제를 피하려고 만든 파이프라인을 스킬로 공개했다.
 - [Baku: 에이전트용 헤드리스 Blender, 파이썬 대신 제한된 언어로 조작하고 스냅샷·정확한 롤백 지원](../entries/2026-12.md#baku-에이전트용-헤드리스-blender-파이썬-대신-제한된-언어로-조작하고-스냅샷정확한-롤백-지원) (2026-12-13): Baku는 에이전트가 애드온이나 임의의 파이썬 없이 Psychoscript라는 제한된 언어로 Blender를 조작하게 하는 도구로, 헤드리스 Blender를 계속 띄워 둔 채(warm) 작업하고 스냅샷과 정확한 롤백을 제공한다.
