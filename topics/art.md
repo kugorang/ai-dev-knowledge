@@ -6,8 +6,10 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 67개, 최신순 / 67 entries, newest first.
+항목 69개, 최신순 / 69 entries, newest first.
 
+- [브라우저 축구 장면 'Training' 제작 스택: GPT-6.3 Astra 총괄 + Three.js·GLSL + MetaHuman + 모션캡처 IK](../entries/2026-12.md#브라우저-축구-장면-training-제작-스택-gpt-63-astra-총괄--threejsglsl--metahuman--모션캡처-ik) (2026-12-14): 작성자가 기성 3D 모델 없이 브라우저에서 도는 사실적인 축구 훈련 장면을 만들며 도구별 역할을 공개했다.
+- [GPT-6.3 Astra에 Three.js 포토리얼 씬을 맡기는 프롬프트 구조: 무대·조명·카메라·검증 워크플로를 블록으로 나누기](../entries/2026-12.md#gpt-63-astra에-threejs-포토리얼-씬을-맡기는-프롬프트-구조-무대조명카메라검증-워크플로를-블록으로-나누기) (2026-12-13): 작성자가 GPT-6.3 Astra(max)로 33분 만에 받아 낸 비 갠 저녁 일본 주택가 골목 1인칭 워킹 씬과 그 프롬프트를 공개했다(비행기와 까마귀만 나중에 추가).
 - [음성으로 Codex를 부려 고향 마을 144km² 오픈월드를 3주 만에 만든 기록(Blender + Three.js)](../entries/2026-12.md#음성으로-codex를-부려-고향-마을-144km²-오픈월드를-3주-만에-만든-기록blender--threejs) (2026-12-13): 게임도 3D 모델도 만들어 본 적 없는 개발자가 Codex와 GPT Astra로 폴란드 소도시와 주변을 걷고 자전거·차·글라이더로 다닐 수 있는 브라우저 게임을 만들었고, OpenStreetMap과 국경 양쪽의 라이다·공공 자료를 Python으로 엮어 Blender로 모델을 뽑고 Three.js가 이동에 맞춰 불러오게 했다.
 - [이미지 한 장에서 GPT-6.3 Astra + Blender로 3D 캐릭터를 코드로 만드는 8단계 워크플로](../entries/2026-12.md#이미지-한-장에서-gpt-63-astra--blender로-3d-캐릭터를-코드로-만드는-8단계-워크플로) (2026-12-13): 전신 레퍼런스 이미지 한 장을 Codex에 넣고 OpenAI의 SVG·3D 디자인 플러그인을 불러 GPT-6.3 Astra가 Blender에서 몸 메시와 비율을 코드로 만들게 한 캐릭터 제작 과정이다.
 - [Codex + GPT-6.3 Astra persistent 모드로 Unity 던전 크롤러를 한 세션에 만든 기록과 프롬프트·비용 공개](../entries/2026-12.md#codex--gpt-63-astra-persistent-모드로-unity-던전-크롤러를-한-세션에-만든-기록과-프롬프트비용-공개) (2026-12-13): 작성자가 이전과 같은 프롬프트로 GPT-6.3 Astra를 시험해 3인칭 던전 크롤러 Cryptbound를 만들고 프롬프트 2개, 컨셉 이미지, 개발·아트 문서를 GitHub에 올렸다.

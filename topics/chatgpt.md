@@ -6,8 +6,11 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 31개, 최신순 / 31 entries, newest first.
+항목 34개, 최신순 / 34 entries, newest first.
 
+- [ChatGPT Dot 사용자 지정 지침으로 Dot를 기술 총괄로 쓰기: 하위 에이전트 분업과 실행 증거 요구](../entries/2026-12.md#chatgpt-dot-사용자-지정-지침으로-dot를-기술-총괄로-쓰기-하위-에이전트-분업과-실행-증거-요구) (2026-12-14): 중국 개발자 커뮤니티에서 돌던 Dot용 지침으로, ChatGPT 설정 → 개인 맞춤 → Dot 사용자 지정 지침에 붙여 넣어 쓴다.
+- [브라우저 축구 장면 'Training' 제작 스택: GPT-6.3 Astra 총괄 + Three.js·GLSL + MetaHuman + 모션캡처 IK](../entries/2026-12.md#브라우저-축구-장면-training-제작-스택-gpt-63-astra-총괄--threejsglsl--metahuman--모션캡처-ik) (2026-12-14): 작성자가 기성 3D 모델 없이 브라우저에서 도는 사실적인 축구 훈련 장면을 만들며 도구별 역할을 공개했다.
+- [GPT-6.3 Astra에 Three.js 포토리얼 씬을 맡기는 프롬프트 구조: 무대·조명·카메라·검증 워크플로를 블록으로 나누기](../entries/2026-12.md#gpt-63-astra에-threejs-포토리얼-씬을-맡기는-프롬프트-구조-무대조명카메라검증-워크플로를-블록으로-나누기) (2026-12-13): 작성자가 GPT-6.3 Astra(max)로 33분 만에 받아 낸 비 갠 저녁 일본 주택가 골목 1인칭 워킹 씬과 그 프롬프트를 공개했다(비행기와 까마귀만 나중에 추가).
 - [ChatGPT Dots와 Meta Muse에 직접 만든 MCP 서버를 붙여 로컬 서비스 알림 받기](../entries/2026-12.md#chatgpt-dots와-meta-muse에-직접-만든-mcp-서버를-붙여-로컬-서비스-알림-받기) (2026-12-13): 로컬에서 도는 서비스를 Cloudflare Named Tunnel로 고정 HTTPS 주소(예: /mcp)에 노출하고, OAuth를 붙인 MCP 서버를 ChatGPT의 사용자 지정 MCP 커넥터와 Muse 커스텀 커넥터에 같은 주소로 연결하는 한국어 가이드다.
 - [GPT-6.3 Astra에는 시간 제약을 말로 주기: "2분 안에 급하게" vs "20분 써도 되니 완성도 높게"](../entries/2026-12.md#gpt-63-astra에는-시간-제약을-말로-주기-2분-안에-급하게-vs-20분-써도-되니-완성도-높게) (2026-12-12): Codex 팀의 thsottiaux가 GPT-6.3 Astra는 작업에 쓸 시간을 지시하면 잘 따른다고 알렸다.
 - [GPT-6.3 Astra 출시: 공식 가이드로 AGENTS.md·프롬프트를 점검하는 법과 persistent 모드](../entries/2026-12.md#gpt-63-astra-출시-공식-가이드로-agentsmd프롬프트를-점검하는-법과-persistent-모드) (2026-12-12): OpenAI가 코딩·디자인용 새 플래그십 GPT-6.3 Astra를 Codex와 API에 내놓았고, 유료 플랜 사용량은 이전 Astra 대비 3배이며 데스크톱 앱이나 CLI를 업데이트하면(`/model`에 없으면 `codex update`) 쓸 수 있다.

@@ -6,8 +6,11 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 83개, 최신순 / 83 entries, newest first.
+항목 86개, 최신순 / 86 entries, newest first.
 
+- [AI Hulud: 저장소에 심은 .claude·.gemini 훅과 Cursor 규칙으로 에이전트가 악성코드를 실행하게 하는 공격](../entries/2026-12.md#ai-hulud-저장소에-심은-claudegemini-훅과-cursor-규칙으로-에이전트가-악성코드를-실행하게-하는-공격) (2026-12-14): Shai-Hulud 웜 계열의 새 캠페인이 탈취한 GitHub 토큰으로 피해자 본인 저장소 약 385곳에 에이전트 설정 파일을 심고 있다고 AIR 보안 연구팀이 보고했다.
+- [PhoneBox: 남는 안드로이드폰을 Claude Code·Codex 세션 모니터와 승인 버튼으로 쓰기](../entries/2026-12.md#phonebox-남는-안드로이드폰을-claude-codecodex-세션-모니터와-승인-버튼으로-쓰기) (2026-12-14): 안 쓰는 안드로이드폰을 PC 모니터링 대시보드이자 Stream Deck 같은 터치 컨트롤러로 바꾸는 MIT 오픈소스 앱으로, 브라우저 편집기에서 위젯 163개·템플릿 33개를 조합해 화면을 꾸민다(GeekNews 소개).
+- [데이터로 작성하는 테스트: AI가 바꾼 코드를 믿으려면 기대 결과를 표로 떼어 사람이 지키기](../entries/2026-12.md#데이터로-작성하는-테스트-ai가-바꾼-코드를-믿으려면-기대-결과를-표로-떼어-사람이-지키기) (2026-12-14): Martin Fowler 사이트의 글로, AI 코딩 에이전트를 많이 쓰는 Thoughtworks 개발자 26명 모두 기존 테스트를 별로 믿지 않았다며, 에이전트가 기능을 넣으면서 코드와 테스트를 함께 바꾸고 목·스텁에 기대 구현에 묶인 테스트를 만들기 쉽다는 점을 이유로 든다(GeekNews 소개).
 - [Product Engineering: 무엇을 만들지 정하고 만들고 다른 모델로 리뷰해 출시까지 잇는 무료 스킬 38종](../entries/2026-12.md#product-engineering-무엇을-만들지-정하고-만들고-다른-모델로-리뷰해-출시까지-잇는-무료-스킬-38종) (2026-12-14): 실제 제품 네 개를 출시하며 쓴 에이전트 스킬 38개를 MIT 라이선스로 묶은 모음으로, SKILL.md 폴더를 읽는 Claude Code·Codex·Cursor·Gemini CLI 등에서 쓸 수 있다.
 - [nb3-pixel-character-craft: Nano Banana 3로 8방향 픽셀 캐릭터 스프라이트 시트를 뽑는 오픈소스 에이전트 스킬](../entries/2026-12.md#nb3-pixel-character-craft-nano-banana-3로-8방향-픽셀-캐릭터-스프라이트-시트를-뽑는-오픈소스-에이전트-스킬) (2026-12-13): 2D 등각 RPG를 만들던 개발자가 AI 이미지 생성으로 스프라이트를 만들 때 생기는 번진 픽셀, 방향마다 바뀌는 얼굴, 캐릭터에 붙어 버리는 가구 문제를 피하려고 만든 파이프라인을 스킬로 공개했다.
 - [free-game-3dassets-plugin: 에이전트가 CC0 게임 3D 에셋 2,625점을 찾아 엔진 설정에 맞춰 저장해 주는 스킬](../entries/2026-12.md#free-game-3dassets-plugin-에이전트가-cc0-게임-3d-에셋-2625점을-찾아-엔진-설정에-맞춰-저장해-주는-스킬) (2026-12-12): 일본 개발자가 공개한 Free Game 3D Assets(3D 모델 547점, PBR 재질 573점, 데칼 1,259점, MatCap 142점, 스카이박스 104점)는 가입 없이 상업 게임에도 출처 표기 없이 쓸 수 있는 CC0 에셋이고, 이를 에이전트에서 바로 쓰게 하는 스킬과 CLI(`npx freegame3d`)가 함께 나왔다.

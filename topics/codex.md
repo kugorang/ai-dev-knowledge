@@ -6,8 +6,12 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 153개, 최신순 / 153 entries, newest first.
+항목 157개, 최신순 / 157 entries, newest first.
 
+- [Codex 하위 에이전트 동시 실행 한도 올리기와 사용량 경고](../entries/2026-12.md#codex-하위-에이전트-동시-실행-한도-올리기와-사용량-경고) (2026-12-14): OpenAI Codex 리드가 Codex에게 시스템 설정을 바꿔 하위 에이전트를 128개까지 허용하고 persistent 모드를 쓰게 하라고 시키면 된다고 답했고, 이어서 전역 AGENTS.md(없으면 새로 만들기)에 '도움이 될 때마다 하위 에이전트를 최대 128개까지 스스로 병렬로 띄우라'는 지침을 덧붙이게 하는 프롬프트도 공유했다(인용한 사람에 따르면 기본 동시 실행은 4개).
+- [PhoneBox: 남는 안드로이드폰을 Claude Code·Codex 세션 모니터와 승인 버튼으로 쓰기](../entries/2026-12.md#phonebox-남는-안드로이드폰을-claude-codecodex-세션-모니터와-승인-버튼으로-쓰기) (2026-12-14): 안 쓰는 안드로이드폰을 PC 모니터링 대시보드이자 Stream Deck 같은 터치 컨트롤러로 바꾸는 MIT 오픈소스 앱으로, 브라우저 편집기에서 위젯 163개·템플릿 33개를 조합해 화면을 꾸민다(GeekNews 소개).
+- [데이터로 작성하는 테스트: AI가 바꾼 코드를 믿으려면 기대 결과를 표로 떼어 사람이 지키기](../entries/2026-12.md#데이터로-작성하는-테스트-ai가-바꾼-코드를-믿으려면-기대-결과를-표로-떼어-사람이-지키기) (2026-12-14): Martin Fowler 사이트의 글로, AI 코딩 에이전트를 많이 쓰는 Thoughtworks 개발자 26명 모두 기존 테스트를 별로 믿지 않았다며, 에이전트가 기능을 넣으면서 코드와 테스트를 함께 바꾸고 목·스텁에 기대 구현에 묶인 테스트를 만들기 쉽다는 점을 이유로 든다(GeekNews 소개).
+- [shot-scraper video: 에이전트가 storyboard.yml로 웹앱 시연 영상을 찍게 하기](../entries/2026-12.md#shot-scraper-video-에이전트가-storyboardyml로-웹앱-시연-영상을-찍게-하기) (2026-12-14): Simon Willison의 CLI shot-scraper(Playwright로 실제 Chrome을 띄워 스크린샷을 찍는 도구)에 storyboard.yml에 적은 대로 브라우저 조작을 녹화하는 `shot-scraper video` 기능이 생겼다.
 - [Product Engineering: 무엇을 만들지 정하고 만들고 다른 모델로 리뷰해 출시까지 잇는 무료 스킬 38종](../entries/2026-12.md#product-engineering-무엇을-만들지-정하고-만들고-다른-모델로-리뷰해-출시까지-잇는-무료-스킬-38종) (2026-12-14): 실제 제품 네 개를 출시하며 쓴 에이전트 스킬 38개를 MIT 라이선스로 묶은 모음으로, SKILL.md 폴더를 읽는 Claude Code·Codex·Cursor·Gemini CLI 등에서 쓸 수 있다.
 - [DroidPod: 남는 안드로이드폰을 원격 MCP 서버로 만들어 Claude Code·Codex가 실기기 앱을 조작하게 하기](../entries/2026-12.md#droidpod-남는-안드로이드폰을-원격-mcp-서버로-만들어-claude-codecodex가-실기기-앱을-조작하게-하기) (2026-12-14): 오픈소스 앱 DroidPod의 APK를 여분 안드로이드폰(9 이상, arm64)에 설치하면 폰 자체가 원격 MCP 서버가 되어, 에이전트가 케이블이나 루팅 없이 앱을 열고 화면을 읽고 탭·입력·스크롤·스크린샷을 할 수 있다.
 - [강한 모델에는 절차 스킬보다 결과를 검사하는 게이트가 낫다: Superpowers 비교 실험과 차단 로그](../entries/2026-12.md#강한-모델에는-절차-스킬보다-결과를-검사하는-게이트가-낫다-superpowers-비교-실험과-차단-로그) (2026-12-13): Codex로 실제 이슈 42개를 세 모델에 플러그인 유무로 풀게 한 비교에서 Superpowers 같은 절차형 스킬을 켜면 가장 강한 모델의 해결률이 65.5%에서 54.8%로 떨어지고 이슈당 비용은 세 배 가까이 늘었으며, 가장 약한 모델만 이득을 봤다는 결과를 소개한다.
