@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 108개, 최신순 / 108 entries, newest first.
+항목 109개, 최신순 / 109 entries, newest first.
 
+- [Anthropic이 Claude Code '카오스 루프'로 출시 전 2주간 스테이징을 부수고 고친 방법](../entries/2026-12.md#anthropic이-claude-code-카오스-루프로-출시-전-2주간-스테이징을-부수고-고친-방법) (2026-12-15): Claude Docs 팀은 출시 2주 전부터 프로덕션을 본뜬 스테이징에서 Claude Code 세션 하나를 코디네이터로 계속 돌려, 시나리오 선택→부하·장애 주입→Datadog MCP로 텔레메트리 읽기→수정안 제시→스테이징 배포를 반복하게 했다(바쁠 때 서브에이전트 약 11개, 최대 30개).
 - [DroidPod: 남는 안드로이드폰을 원격 MCP 서버로 만들어 Claude Code·Codex가 실기기 앱을 조작하게 하기](../entries/2026-12.md#droidpod-남는-안드로이드폰을-원격-mcp-서버로-만들어-claude-codecodex가-실기기-앱을-조작하게-하기) (2026-12-14): 오픈소스 앱 DroidPod의 APK를 여분 안드로이드폰(9 이상, arm64)에 설치하면 폰 자체가 원격 MCP 서버가 되어, 에이전트가 케이블이나 루팅 없이 앱을 열고 화면을 읽고 탭·입력·스크롤·스크린샷을 할 수 있다.
 - [ChatGPT Dots와 Meta Muse에 직접 만든 MCP 서버를 붙여 로컬 서비스 알림 받기](../entries/2026-12.md#chatgpt-dots와-meta-muse에-직접-만든-mcp-서버를-붙여-로컬-서비스-알림-받기) (2026-12-13): 로컬에서 도는 서비스를 Cloudflare Named Tunnel로 고정 HTTPS 주소(예: /mcp)에 노출하고, OAuth를 붙인 MCP 서버를 ChatGPT의 사용자 지정 MCP 커넥터와 Muse 커스텀 커넥터에 같은 주소로 연결하는 한국어 가이드다.
 - [blender-skills: 블록아웃부터 엔진 내보내기까지 MCP로 잇는 Blender 전문 스킬 94종](../entries/2026-12.md#blender-skills-블록아웃부터-엔진-내보내기까지-mcp로-잇는-blender-전문-스킬-94종) (2026-12-12): 코딩 에이전트가 Blender를 MCP로 조작해 3D 모델링, 캐릭터 디자인, 애니메이션, 건축 모델링, 텍스처·재질, 조명·렌더, Unity·Unreal 내보내기까지 이어서 처리하게 하는 오픈소스 스킬 묶음이다.

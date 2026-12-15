@@ -6,8 +6,12 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 372개, 최신순 / 372 entries, newest first.
+항목 376개, 최신순 / 376 entries, newest first.
 
+- [grill-me 스킬: 작업 전에 AI가 한 번에 하나씩 되물어 요구를 확정하게 하기(Claude Code·Codex·Muse)](../entries/2026-12.md#grill-me-스킬-작업-전에-ai가-한-번에-하나씩-되물어-요구를-확정하게-하기claude-codecodexmuse) (2026-12-15): 자율 실행이 강한 에이전트는 요구를 잘못 이해한 채 수십 번 도구를 호출해 사용량을 날리기 쉬운데, mattpocock/skills의 grill-me 스킬은 실행 전에 AI가 사용자를 거꾸로 인터뷰하게 만든다.
+- [Anthropic이 Claude Code '카오스 루프'로 출시 전 2주간 스테이징을 부수고 고친 방법](../entries/2026-12.md#anthropic이-claude-code-카오스-루프로-출시-전-2주간-스테이징을-부수고-고친-방법) (2026-12-15): Claude Docs 팀은 출시 2주 전부터 프로덕션을 본뜬 스테이징에서 Claude Code 세션 하나를 코디네이터로 계속 돌려, 시나리오 선택→부하·장애 주입→Datadog MCP로 텔레메트리 읽기→수정안 제시→스테이징 배포를 반복하게 했다(바쁠 때 서브에이전트 약 11개, 최대 30개).
+- [Claude Code로 3D 스노보드 게임을 만들며 정리한 10가지 방법: 통째로 맡기기, 스스로 플레이하게 만들기, /goal](../entries/2026-12.md#claude-code로-3d-스노보드-게임을-만들며-정리한-10가지-방법-통째로-맡기기-스스로-플레이하게-만들기-goal) (2026-12-15): 브라우저용 3D 스노보드 게임 'Shred The Halls'를 Claude Code로 만든 과정을 예로, 기능을 잘게 쪼개지 말고 플레이 느낌을 한 문단으로 설명해 전체를 맡기고 결과 확인용 녹화나 트레일러까지 요구하라고 권한다.
+- [에이전트가 사람 없이 품질을 지키도록 저장소 개발 프로세스를 다시 짜게 하는 감사 프롬프트(Grok Build 가이드 기반)](../entries/2026-12.md#에이전트가-사람-없이-품질을-지키도록-저장소-개발-프로세스를-다시-짜게-하는-감사-프롬프트grok-build-가이드-기반) (2026-12-15): Grok Build가 낸 'SDLC를 에이전트 중심으로 다시 설계하기' 가이드를 바탕으로, 저장소를 직접 감사하고 개선안을 내게 하는 긴 프롬프트가 공개됐다.
 - [에이전트가 읽은 .env 키가 유출된 뒤 정리한 로컬 보안 체크리스트: 디스크에 비밀 두지 않기와 Claude Code deny 규칙](../entries/2026-12.md#에이전트가-읽은-env-키가-유출된-뒤-정리한-로컬-보안-체크리스트-디스크에-비밀-두지-않기와-claude-code-deny-규칙) (2026-12-15): 작성자는 코딩 에이전트를 YOLO 모드로 돌리다 에이전트 세션이 .env 파일의 OpenAI 키를 읽은 것을 유일한 노출 경로로 추정했고, 한 달 뒤 그 키가 도용됐다.
 - [Astra 한도 아끼기: GPT-6.2 Sol로 내리지 말고 Astra의 추론 강도를 낮추기, 큰 턴과 하위 에이전트 많은 장기 테스트 피하기](../entries/2026-12.md#astra-한도-아끼기-gpt-62-sol로-내리지-말고-astra의-추론-강도를-낮추기-큰-턴과-하위-에이전트-많은-장기-테스트-피하기) (2026-12-15): 비용을 아끼려고 GPT-6.2 Sol을 쓰고 있다면 GPT-6.3 Astra의 reasoning effort를 낮추는 편이 대체로 결과가 더 좋고 Plus 한도도 덜 쓴다는 조언이다.
 - [Antigravity CLI 백그라운드 작업 로그가 매초 통째로 다시 쓰여 디스크 쓰기 폭증: 25MB 로그에 287GB](../entries/2026-12.md#antigravity-cli-백그라운드-작업-로그가-매초-통째로-다시-쓰여-디스크-쓰기-폭증-25mb-로그에-287gb) (2026-12-14): Antigravity CLI(agy)에서 `run_command`가 백그라운드로 넘어간 뒤 출력이 계속 나오면, 작업 로그 파일(~/.gemini/antigravity-cli/brain/…/tasks/task-N.log)을 이어 쓰지 않고 약 1초마다 처음부터 다시 써서 25MB 로그에 약 3.5시간 동안 287GB가 기록됐다는 GitHub 이슈다.

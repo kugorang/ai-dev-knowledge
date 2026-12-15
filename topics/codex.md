@@ -6,8 +6,12 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 163개, 최신순 / 163 entries, newest first.
+항목 167개, 최신순 / 167 entries, newest first.
 
+- [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.
+- [ChatGPT와 Codex가 사용량 한도 하나를 같이 쓰도록 변경, Instant 텍스트 대화는 한도 제외](../entries/2026-12.md#chatgpt와-codex가-사용량-한도-하나를-같이-쓰도록-변경-instant-텍스트-대화는-한도-제외) (2026-12-15): ChatGPT의 Chat과 Work가 하나로 합쳐지면서 ChatGPT와 Codex가 하나의 사용량 한도를 공유하게 됐다.
+- [grill-me 스킬: 작업 전에 AI가 한 번에 하나씩 되물어 요구를 확정하게 하기(Claude Code·Codex·Muse)](../entries/2026-12.md#grill-me-스킬-작업-전에-ai가-한-번에-하나씩-되물어-요구를-확정하게-하기claude-codecodexmuse) (2026-12-15): 자율 실행이 강한 에이전트는 요구를 잘못 이해한 채 수십 번 도구를 호출해 사용량을 날리기 쉬운데, mattpocock/skills의 grill-me 스킬은 실행 전에 AI가 사용자를 거꾸로 인터뷰하게 만든다.
+- [에이전트가 사람 없이 품질을 지키도록 저장소 개발 프로세스를 다시 짜게 하는 감사 프롬프트(Grok Build 가이드 기반)](../entries/2026-12.md#에이전트가-사람-없이-품질을-지키도록-저장소-개발-프로세스를-다시-짜게-하는-감사-프롬프트grok-build-가이드-기반) (2026-12-15): Grok Build가 낸 'SDLC를 에이전트 중심으로 다시 설계하기' 가이드를 바탕으로, 저장소를 직접 감사하고 개선안을 내게 하는 긴 프롬프트가 공개됐다.
 - [Skydive 출시: ChatGPT·Codex에서 컴퓨터를 실시간으로 조작하게 하고 음성·텍스트로 중간에 방향 바꾸기](../entries/2026-12.md#skydive-출시-chatgptcodex에서-컴퓨터를-실시간으로-조작하게-하고-음성텍스트로-중간에-방향-바꾸기) (2026-12-15): OpenAI가 말하거나 타이핑한 대로 화면을 보고 클릭·입력하며 앱을 다루는 Skydive를 내놓았고, 기존 ChatGPT 컴퓨터 사용보다 반응이 17배(Fastest 등급 26배) 빠르다고 밝혔다.
 - [Astra 한도 아끼기: GPT-6.2 Sol로 내리지 말고 Astra의 추론 강도를 낮추기, 큰 턴과 하위 에이전트 많은 장기 테스트 피하기](../entries/2026-12.md#astra-한도-아끼기-gpt-62-sol로-내리지-말고-astra의-추론-강도를-낮추기-큰-턴과-하위-에이전트-많은-장기-테스트-피하기) (2026-12-15): 비용을 아끼려고 GPT-6.2 Sol을 쓰고 있다면 GPT-6.3 Astra의 reasoning effort를 낮추는 편이 대체로 결과가 더 좋고 Plus 한도도 덜 쓴다는 조언이다.
 - [실제 장소 한 곳을 GPT-6.3 Astra + Three.js 코드로 짓는 8단계: 도쿄 기차 플랫폼 예시](../entries/2026-12.md#실제-장소-한-곳을-gpt-63-astra--threejs-코드로-짓는-8단계-도쿄-기차-플랫폼-예시) (2026-12-15): 실제 플랫폼 한 곳의 참고 사진을 모은 뒤 GPT-6.3 Astra에 "이 플랫폼을 Three.js로, 전부 코드로 만들어 달라"고 시키고, 지붕·기둥·가선 같은 구조물을 반복 부품으로 먼저 세운 다음 자판기·벤치·안내판 같은 소품과 열차를 차례로 코드로 추가하는 순서다.

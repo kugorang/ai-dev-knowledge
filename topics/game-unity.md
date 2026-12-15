@@ -6,8 +6,10 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 65개, 최신순 / 65 entries, newest first.
+항목 67개, 최신순 / 67 entries, newest first.
 
+- [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.
+- [Claude Code로 3D 스노보드 게임을 만들며 정리한 10가지 방법: 통째로 맡기기, 스스로 플레이하게 만들기, /goal](../entries/2026-12.md#claude-code로-3d-스노보드-게임을-만들며-정리한-10가지-방법-통째로-맡기기-스스로-플레이하게-만들기-goal) (2026-12-15): 브라우저용 3D 스노보드 게임 'Shred The Halls'를 Claude Code로 만든 과정을 예로, 기능을 잘게 쪼개지 말고 플레이 느낌을 한 문단으로 설명해 전체를 맡기고 결과 확인용 녹화나 트레일러까지 요구하라고 권한다.
 - [Codex + GPT-6.3 Astra로 애니메이션 클립 없이 C# 절차적 모션 만들기: Unity 실험 프로젝트와 비용 공개](../entries/2026-12.md#codex--gpt-63-astra로-애니메이션-클립-없이-c-절차적-모션-만들기-unity-실험-프로젝트와-비용-공개) (2026-12-14): Astra 작례 속 캐릭터 모션이 어떻게 만들어지는지 확인하려고, 휴머노이드 로봇 모델과 화면 조작 안내만 있는 Unity 프로젝트를 Codex에 맡겨 달리기·점프·펀치가 되는 캐릭터를 만든 실험이다.
 - [브라우저 축구 장면 'Training' 제작 스택: GPT-6.3 Astra 총괄 + Three.js·GLSL + MetaHuman + 모션캡처 IK](../entries/2026-12.md#브라우저-축구-장면-training-제작-스택-gpt-63-astra-총괄--threejsglsl--metahuman--모션캡처-ik) (2026-12-14): 작성자가 기성 3D 모델 없이 브라우저에서 도는 사실적인 축구 훈련 장면을 만들며 도구별 역할을 공개했다.
 - [음성으로 Codex를 부려 고향 마을 144km² 오픈월드를 3주 만에 만든 기록(Blender + Three.js)](../entries/2026-12.md#음성으로-codex를-부려-고향-마을-144km²-오픈월드를-3주-만에-만든-기록blender--threejs) (2026-12-13): 게임도 3D 모델도 만들어 본 적 없는 개발자가 Codex와 GPT Astra로 폴란드 소도시와 주변을 걷고 자전거·차·글라이더로 다닐 수 있는 브라우저 게임을 만들었고, OpenStreetMap과 국경 양쪽의 라이다·공공 자료를 Python으로 엮어 Blender로 모델을 뽑고 Three.js가 이동에 맞춰 불러오게 했다.
