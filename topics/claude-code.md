@@ -6,8 +6,12 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 253개, 최신순 / 253 entries, newest first.
+항목 257개, 최신순 / 257 entries, newest first.
 
+- [에이전트가 읽은 .env 키가 유출된 뒤 정리한 로컬 보안 체크리스트: 디스크에 비밀 두지 않기와 Claude Code deny 규칙](../entries/2026-12.md#에이전트가-읽은-env-키가-유출된-뒤-정리한-로컬-보안-체크리스트-디스크에-비밀-두지-않기와-claude-code-deny-규칙) (2026-12-15): 작성자는 코딩 에이전트를 YOLO 모드로 돌리다 에이전트 세션이 .env 파일의 OpenAI 키를 읽은 것을 유일한 노출 경로로 추정했고, 한 달 뒤 그 키가 도용됐다.
+- [Claude Code 자동 압축(auto-compact)이 백그라운드에서 미리 시작: 대기 줄고, /config에서 끌 수 있음](../entries/2026-12.md#claude-code-자동-압축auto-compact이-백그라운드에서-미리-시작-대기-줄고-config에서-끌-수-있음) (2026-12-15): 로컬 Claude Code 세션에서 자동 압축이 백그라운드로 먼저 시작되도록 바뀌어, 컨텍스트가 다 차기 전에 Claude가 요약을 써 두므로 필요한 순간 기다리는 시간이 크게 줄었다.
+- [Claude Code v2.1.346 이후 한도가 빨리 줄어든다는 보고: 터미널 출력이 컨텍스트를 더 크게 채운다는 측정과 임시 롤백](../entries/2026-12.md#claude-code-v21346-이후-한도가-빨리-줄어든다는-보고-터미널-출력이-컨텍스트를-더-크게-채운다는-측정과-임시-롤백) (2026-12-14): 한 사용자가 Claude Code v2.1.346에서 명령 실행 결과가 컨텍스트에 이전보다 약 4배(최대 7.4배) 크게 들어가 대화가 빨리 차고, 세션당 가능한 턴이 225번에서 78번 수준으로 줄었다는 비교 측정을 전했다.
+- [anydoc: PDF·엑셀 표를 로컬에서 Markdown으로 바꿔 Claude Code·Codex에 먹이는 스킬, 스캔 페이지 섞인 PDF는 pdf-inspector로](../entries/2026-12.md#anydoc-pdf엑셀-표를-로컬에서-markdown으로-바꿔-claude-codecodex에-먹이는-스킬-스캔-페이지-섞인-pdf는-pdf-inspector로) (2026-12-14): 표가 많은 PDF나 엑셀을 에이전트에 그대로 주면 열이 뒤섞이기 쉽고 민감한 파일을 클라우드 파서에 올리기도 꺼려진다는 문제에, Firecrawl의 MIT 라이선스 Rust CLI anydoc으로 PDF·Word·Excel·PowerPoint·EPUB·CSV 등 21개 확장자를 로컬에서 Markdown으로 바꾸는 방법이다.
 - [AI Hulud: 저장소에 심은 .claude·.gemini 훅과 Cursor 규칙으로 에이전트가 악성코드를 실행하게 하는 공격](../entries/2026-12.md#ai-hulud-저장소에-심은-claudegemini-훅과-cursor-규칙으로-에이전트가-악성코드를-실행하게-하는-공격) (2026-12-14): Shai-Hulud 웜 계열의 새 캠페인이 탈취한 GitHub 토큰으로 피해자 본인 저장소 약 385곳에 에이전트 설정 파일을 심고 있다고 AIR 보안 연구팀이 보고했다.
 - [PhoneBox: 남는 안드로이드폰을 Claude Code·Codex 세션 모니터와 승인 버튼으로 쓰기](../entries/2026-12.md#phonebox-남는-안드로이드폰을-claude-codecodex-세션-모니터와-승인-버튼으로-쓰기) (2026-12-14): 안 쓰는 안드로이드폰을 PC 모니터링 대시보드이자 Stream Deck 같은 터치 컨트롤러로 바꾸는 MIT 오픈소스 앱으로, 브라우저 편집기에서 위젯 163개·템플릿 33개를 조합해 화면을 꾸민다(GeekNews 소개).
 - [데이터로 작성하는 테스트: AI가 바꾼 코드를 믿으려면 기대 결과를 표로 떼어 사람이 지키기](../entries/2026-12.md#데이터로-작성하는-테스트-ai가-바꾼-코드를-믿으려면-기대-결과를-표로-떼어-사람이-지키기) (2026-12-14): Martin Fowler 사이트의 글로, AI 코딩 에이전트를 많이 쓰는 Thoughtworks 개발자 26명 모두 기존 테스트를 별로 믿지 않았다며, 에이전트가 기능을 넣으면서 코드와 테스트를 함께 바꾸고 목·스텁에 기대 구현에 묶인 테스트를 만들기 쉽다는 점을 이유로 든다(GeekNews 소개).

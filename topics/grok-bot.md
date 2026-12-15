@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 65개, 최신순 / 65 entries, newest first.
+항목 66개, 최신순 / 66 entries, newest first.
 
+- [Grok Bot 1.11.2: 채팅에서 yes로 카드 승인, 작업 중 저장소 연결 요청, Outlook·Greenhouse 메일 첨부 열기](../entries/2026-12.md#grok-bot-1112-채팅에서-yes로-카드-승인-작업-중-저장소-연결-요청-outlookgreenhouse-메일-첨부-열기) (2026-12-15): Grok Bot 1.11.2가 배포되기 시작했다.
 - [Grok Bot 업데이트: 화면의 무엇이든 가리켜 묻는 Point, 페이지 속 인터랙티브 지도, 팀 간 봇 공유](../entries/2026-12.md#grok-bot-업데이트-화면의-무엇이든-가리켜-묻는-point-페이지-속-인터랙티브-지도-팀-간-봇-공유) (2026-12-12): Grok Bot에 화면에서 Slack 스레드, 스프레드시트의 표, 캘린더의 하루 등을 선택해 앱을 바꾸지 않고 바로 질문하는 Point 기능이 들어왔다(공식 계정도 같은 날 발표).
 - [Grok Bot으로 59분 만에 디렉터리 사이트를 만들어 배포한 기록: 클라우드 에이전트용 빌드 프롬프트는 따로 써야 한다](../entries/2026-12.md#grok-bot으로-59분-만에-디렉터리-사이트를-만들어-배포한-기록-클라우드-에이전트용-빌드-프롬프트는-따로-써야-한다) (2026-12-12): 디렉터리 사이트 아이디어와 에이전트용 빌드 프롬프트를 파는 작성자가 Grok Bot 지원을 추가하면서 문구점 디렉터리 사이트를 시험 삼아 만든 기록이다(자사 서비스 홍보 포함).
 - [한 대의 VPS에 Claude Code·Antigravity·Codex를 모아 두고 휴대폰·Grok Bot으로 원격 운용하는 구성](../entries/2026-12.md#한-대의-vps에-claude-codeantigravitycodex를-모아-두고-휴대폰grok-bot으로-원격-운용하는-구성) (2026-12-12): 노트북마다 흩어진 로컬 환경 대신 잠근 VPS 한 대에서 T3 Code로 Claude Code·Antigravity·Codex를 나란히 돌리고, 실제 git과 worktree 위에서 어떤 모델이든 같은 파일을 다루게 하는 구성이다.

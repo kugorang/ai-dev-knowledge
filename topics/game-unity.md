@@ -6,8 +6,9 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 64개, 최신순 / 64 entries, newest first.
+항목 65개, 최신순 / 65 entries, newest first.
 
+- [Codex + GPT-6.3 Astra로 애니메이션 클립 없이 C# 절차적 모션 만들기: Unity 실험 프로젝트와 비용 공개](../entries/2026-12.md#codex--gpt-63-astra로-애니메이션-클립-없이-c-절차적-모션-만들기-unity-실험-프로젝트와-비용-공개) (2026-12-14): Astra 작례 속 캐릭터 모션이 어떻게 만들어지는지 확인하려고, 휴머노이드 로봇 모델과 화면 조작 안내만 있는 Unity 프로젝트를 Codex에 맡겨 달리기·점프·펀치가 되는 캐릭터를 만든 실험이다.
 - [브라우저 축구 장면 'Training' 제작 스택: GPT-6.3 Astra 총괄 + Three.js·GLSL + MetaHuman + 모션캡처 IK](../entries/2026-12.md#브라우저-축구-장면-training-제작-스택-gpt-63-astra-총괄--threejsglsl--metahuman--모션캡처-ik) (2026-12-14): 작성자가 기성 3D 모델 없이 브라우저에서 도는 사실적인 축구 훈련 장면을 만들며 도구별 역할을 공개했다.
 - [음성으로 Codex를 부려 고향 마을 144km² 오픈월드를 3주 만에 만든 기록(Blender + Three.js)](../entries/2026-12.md#음성으로-codex를-부려-고향-마을-144km²-오픈월드를-3주-만에-만든-기록blender--threejs) (2026-12-13): 게임도 3D 모델도 만들어 본 적 없는 개발자가 Codex와 GPT Astra로 폴란드 소도시와 주변을 걷고 자전거·차·글라이더로 다닐 수 있는 브라우저 게임을 만들었고, OpenStreetMap과 국경 양쪽의 라이다·공공 자료를 Python으로 엮어 Blender로 모델을 뽑고 Three.js가 이동에 맞춰 불러오게 했다.
 - [Codex + GPT-6.3 Astra persistent 모드로 Unity 던전 크롤러를 한 세션에 만든 기록과 프롬프트·비용 공개](../entries/2026-12.md#codex--gpt-63-astra-persistent-모드로-unity-던전-크롤러를-한-세션에-만든-기록과-프롬프트비용-공개) (2026-12-13): 작성자가 이전과 같은 프롬프트로 GPT-6.3 Astra를 시험해 3인칭 던전 크롤러 Cryptbound를 만들고 프롬프트 2개, 컨셉 이미지, 개발·아트 문서를 GitHub에 올렸다.

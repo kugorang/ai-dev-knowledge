@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 69개, 최신순 / 69 entries, newest first.
+항목 70개, 최신순 / 70 entries, newest first.
 
+- [실제 장소 한 곳을 GPT-6.3 Astra + Three.js 코드로 짓는 8단계: 도쿄 기차 플랫폼 예시](../entries/2026-12.md#실제-장소-한-곳을-gpt-63-astra--threejs-코드로-짓는-8단계-도쿄-기차-플랫폼-예시) (2026-12-15): 실제 플랫폼 한 곳의 참고 사진을 모은 뒤 GPT-6.3 Astra에 "이 플랫폼을 Three.js로, 전부 코드로 만들어 달라"고 시키고, 지붕·기둥·가선 같은 구조물을 반복 부품으로 먼저 세운 다음 자판기·벤치·안내판 같은 소품과 열차를 차례로 코드로 추가하는 순서다.
 - [브라우저 축구 장면 'Training' 제작 스택: GPT-6.3 Astra 총괄 + Three.js·GLSL + MetaHuman + 모션캡처 IK](../entries/2026-12.md#브라우저-축구-장면-training-제작-스택-gpt-63-astra-총괄--threejsglsl--metahuman--모션캡처-ik) (2026-12-14): 작성자가 기성 3D 모델 없이 브라우저에서 도는 사실적인 축구 훈련 장면을 만들며 도구별 역할을 공개했다.
 - [GPT-6.3 Astra에 Three.js 포토리얼 씬을 맡기는 프롬프트 구조: 무대·조명·카메라·검증 워크플로를 블록으로 나누기](../entries/2026-12.md#gpt-63-astra에-threejs-포토리얼-씬을-맡기는-프롬프트-구조-무대조명카메라검증-워크플로를-블록으로-나누기) (2026-12-13): 작성자가 GPT-6.3 Astra(max)로 33분 만에 받아 낸 비 갠 저녁 일본 주택가 골목 1인칭 워킹 씬과 그 프롬프트를 공개했다(비행기와 까마귀만 나중에 추가).
 - [음성으로 Codex를 부려 고향 마을 144km² 오픈월드를 3주 만에 만든 기록(Blender + Three.js)](../entries/2026-12.md#음성으로-codex를-부려-고향-마을-144km²-오픈월드를-3주-만에-만든-기록blender--threejs) (2026-12-13): 게임도 3D 모델도 만들어 본 적 없는 개발자가 Codex와 GPT Astra로 폴란드 소도시와 주변을 걷고 자전거·차·글라이더로 다닐 수 있는 브라우저 게임을 만들었고, OpenStreetMap과 국경 양쪽의 라이다·공공 자료를 Python으로 엮어 Blender로 모델을 뽑고 Three.js가 이동에 맞춰 불러오게 했다.

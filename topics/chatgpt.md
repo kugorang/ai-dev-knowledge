@@ -6,8 +6,10 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 34개, 최신순 / 34 entries, newest first.
+항목 36개, 최신순 / 36 entries, newest first.
 
+- [Skydive 출시: ChatGPT·Codex에서 컴퓨터를 실시간으로 조작하게 하고 음성·텍스트로 중간에 방향 바꾸기](../entries/2026-12.md#skydive-출시-chatgptcodex에서-컴퓨터를-실시간으로-조작하게-하고-음성텍스트로-중간에-방향-바꾸기) (2026-12-15): OpenAI가 말하거나 타이핑한 대로 화면을 보고 클릭·입력하며 앱을 다루는 Skydive를 내놓았고, 기존 ChatGPT 컴퓨터 사용보다 반응이 17배(Fastest 등급 26배) 빠르다고 밝혔다.
+- [Astra 한도 아끼기: GPT-6.2 Sol로 내리지 말고 Astra의 추론 강도를 낮추기, 큰 턴과 하위 에이전트 많은 장기 테스트 피하기](../entries/2026-12.md#astra-한도-아끼기-gpt-62-sol로-내리지-말고-astra의-추론-강도를-낮추기-큰-턴과-하위-에이전트-많은-장기-테스트-피하기) (2026-12-15): 비용을 아끼려고 GPT-6.2 Sol을 쓰고 있다면 GPT-6.3 Astra의 reasoning effort를 낮추는 편이 대체로 결과가 더 좋고 Plus 한도도 덜 쓴다는 조언이다.
 - [ChatGPT Dot 사용자 지정 지침으로 Dot를 기술 총괄로 쓰기: 하위 에이전트 분업과 실행 증거 요구](../entries/2026-12.md#chatgpt-dot-사용자-지정-지침으로-dot를-기술-총괄로-쓰기-하위-에이전트-분업과-실행-증거-요구) (2026-12-14): 중국 개발자 커뮤니티에서 돌던 Dot용 지침으로, ChatGPT 설정 → 개인 맞춤 → Dot 사용자 지정 지침에 붙여 넣어 쓴다.
 - [브라우저 축구 장면 'Training' 제작 스택: GPT-6.3 Astra 총괄 + Three.js·GLSL + MetaHuman + 모션캡처 IK](../entries/2026-12.md#브라우저-축구-장면-training-제작-스택-gpt-63-astra-총괄--threejsglsl--metahuman--모션캡처-ik) (2026-12-14): 작성자가 기성 3D 모델 없이 브라우저에서 도는 사실적인 축구 훈련 장면을 만들며 도구별 역할을 공개했다.
 - [GPT-6.3 Astra에 Three.js 포토리얼 씬을 맡기는 프롬프트 구조: 무대·조명·카메라·검증 워크플로를 블록으로 나누기](../entries/2026-12.md#gpt-63-astra에-threejs-포토리얼-씬을-맡기는-프롬프트-구조-무대조명카메라검증-워크플로를-블록으로-나누기) (2026-12-13): 작성자가 GPT-6.3 Astra(max)로 33분 만에 받아 낸 비 갠 저녁 일본 주택가 골목 1인칭 워킹 씬과 그 프롬프트를 공개했다(비행기와 까마귀만 나중에 추가).

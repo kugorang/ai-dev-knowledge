@@ -6,8 +6,12 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 368개, 최신순 / 368 entries, newest first.
+항목 372개, 최신순 / 372 entries, newest first.
 
+- [에이전트가 읽은 .env 키가 유출된 뒤 정리한 로컬 보안 체크리스트: 디스크에 비밀 두지 않기와 Claude Code deny 규칙](../entries/2026-12.md#에이전트가-읽은-env-키가-유출된-뒤-정리한-로컬-보안-체크리스트-디스크에-비밀-두지-않기와-claude-code-deny-규칙) (2026-12-15): 작성자는 코딩 에이전트를 YOLO 모드로 돌리다 에이전트 세션이 .env 파일의 OpenAI 키를 읽은 것을 유일한 노출 경로로 추정했고, 한 달 뒤 그 키가 도용됐다.
+- [Astra 한도 아끼기: GPT-6.2 Sol로 내리지 말고 Astra의 추론 강도를 낮추기, 큰 턴과 하위 에이전트 많은 장기 테스트 피하기](../entries/2026-12.md#astra-한도-아끼기-gpt-62-sol로-내리지-말고-astra의-추론-강도를-낮추기-큰-턴과-하위-에이전트-많은-장기-테스트-피하기) (2026-12-15): 비용을 아끼려고 GPT-6.2 Sol을 쓰고 있다면 GPT-6.3 Astra의 reasoning effort를 낮추는 편이 대체로 결과가 더 좋고 Plus 한도도 덜 쓴다는 조언이다.
+- [Antigravity CLI 백그라운드 작업 로그가 매초 통째로 다시 쓰여 디스크 쓰기 폭증: 25MB 로그에 287GB](../entries/2026-12.md#antigravity-cli-백그라운드-작업-로그가-매초-통째로-다시-쓰여-디스크-쓰기-폭증-25mb-로그에-287gb) (2026-12-14): Antigravity CLI(agy)에서 `run_command`가 백그라운드로 넘어간 뒤 출력이 계속 나오면, 작업 로그 파일(~/.gemini/antigravity-cli/brain/…/tasks/task-N.log)을 이어 쓰지 않고 약 1초마다 처음부터 다시 써서 25MB 로그에 약 3.5시간 동안 287GB가 기록됐다는 GitHub 이슈다.
+- [anydoc: PDF·엑셀 표를 로컬에서 Markdown으로 바꿔 Claude Code·Codex에 먹이는 스킬, 스캔 페이지 섞인 PDF는 pdf-inspector로](../entries/2026-12.md#anydoc-pdf엑셀-표를-로컬에서-markdown으로-바꿔-claude-codecodex에-먹이는-스킬-스캔-페이지-섞인-pdf는-pdf-inspector로) (2026-12-14): 표가 많은 PDF나 엑셀을 에이전트에 그대로 주면 열이 뒤섞이기 쉽고 민감한 파일을 클라우드 파서에 올리기도 꺼려진다는 문제에, Firecrawl의 MIT 라이선스 Rust CLI anydoc으로 PDF·Word·Excel·PowerPoint·EPUB·CSV 등 21개 확장자를 로컬에서 Markdown으로 바꾸는 방법이다.
 - [AI Hulud: 저장소에 심은 .claude·.gemini 훅과 Cursor 규칙으로 에이전트가 악성코드를 실행하게 하는 공격](../entries/2026-12.md#ai-hulud-저장소에-심은-claudegemini-훅과-cursor-규칙으로-에이전트가-악성코드를-실행하게-하는-공격) (2026-12-14): Shai-Hulud 웜 계열의 새 캠페인이 탈취한 GitHub 토큰으로 피해자 본인 저장소 약 385곳에 에이전트 설정 파일을 심고 있다고 AIR 보안 연구팀이 보고했다.
 - [Codex 하위 에이전트 동시 실행 한도 올리기와 사용량 경고](../entries/2026-12.md#codex-하위-에이전트-동시-실행-한도-올리기와-사용량-경고) (2026-12-14): OpenAI Codex 리드가 Codex에게 시스템 설정을 바꿔 하위 에이전트를 128개까지 허용하고 persistent 모드를 쓰게 하라고 시키면 된다고 답했고, 이어서 전역 AGENTS.md(없으면 새로 만들기)에 '도움이 될 때마다 하위 에이전트를 최대 128개까지 스스로 병렬로 띄우라'는 지침을 덧붙이게 하는 프롬프트도 공유했다(인용한 사람에 따르면 기본 동시 실행은 4개).
 - [PhoneBox: 남는 안드로이드폰을 Claude Code·Codex 세션 모니터와 승인 버튼으로 쓰기](../entries/2026-12.md#phonebox-남는-안드로이드폰을-claude-codecodex-세션-모니터와-승인-버튼으로-쓰기) (2026-12-14): 안 쓰는 안드로이드폰을 PC 모니터링 대시보드이자 Stream Deck 같은 터치 컨트롤러로 바꾸는 MIT 오픈소스 앱으로, 브라우저 편집기에서 위젯 163개·템플릿 33개를 조합해 화면을 꾸민다(GeekNews 소개).
