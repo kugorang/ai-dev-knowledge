@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 38개, 최신순 / 38 entries, newest first.
+항목 39개, 최신순 / 39 entries, newest first.
 
+- [ChatGPT·Codex 플러그인 개발자용 업데이트: 플러그인 분석, WebMCP 지원, MCP 변경 자동 반영](../entries/2026-12.md#chatgptcodex-플러그인-개발자용-업데이트-플러그인-분석-webmcp-지원-mcp-변경-자동-반영) (2026-12-16): ChatGPT와 Codex용 플러그인이 두 달 새 약 5,000개에서 25,000개 넘게 늘어난 가운데, OpenAI Platform의 Plugins 메뉴에 설치 수·주간 활성 사용자·첫 주 리텐션, 온보딩 이탈 지점, 도구·스킬별 사용량과 오류율·지연 시간을 보여 주는 분석이 생겼다.
 - [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.
 - [ChatGPT와 Codex가 사용량 한도 하나를 같이 쓰도록 변경, Instant 텍스트 대화는 한도 제외](../entries/2026-12.md#chatgpt와-codex가-사용량-한도-하나를-같이-쓰도록-변경-instant-텍스트-대화는-한도-제외) (2026-12-15): ChatGPT의 Chat과 Work가 하나로 합쳐지면서 ChatGPT와 Codex가 하나의 사용량 한도를 공유하게 됐다.
 - [Skydive 출시: ChatGPT·Codex에서 컴퓨터를 실시간으로 조작하게 하고 음성·텍스트로 중간에 방향 바꾸기](../entries/2026-12.md#skydive-출시-chatgptcodex에서-컴퓨터를-실시간으로-조작하게-하고-음성텍스트로-중간에-방향-바꾸기) (2026-12-15): OpenAI가 말하거나 타이핑한 대로 화면을 보고 클릭·입력하며 앱을 다루는 Skydive를 내놓았고, 기존 ChatGPT 컴퓨터 사용보다 반응이 17배(Fastest 등급 26배) 빠르다고 밝혔다.

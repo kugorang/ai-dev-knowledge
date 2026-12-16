@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 167개, 최신순 / 167 entries, newest first.
+항목 169개, 최신순 / 169 entries, newest first.
 
+- [ChatGPT·Codex 플러그인 개발자용 업데이트: 플러그인 분석, WebMCP 지원, MCP 변경 자동 반영](../entries/2026-12.md#chatgptcodex-플러그인-개발자용-업데이트-플러그인-분석-webmcp-지원-mcp-변경-자동-반영) (2026-12-16): ChatGPT와 Codex용 플러그인이 두 달 새 약 5,000개에서 25,000개 넘게 늘어난 가운데, OpenAI Platform의 Plugins 메뉴에 설치 수·주간 활성 사용자·첫 주 리텐션, 온보딩 이탈 지점, 도구·스킬별 사용량과 오류율·지연 시간을 보여 주는 분석이 생겼다.
+- [Talos Engine: AI 에이전트가 게임을 만들고 직접 테스트하도록 설계한 Rust 게임 엔진(대기자 명단)](../entries/2026-12.md#talos-engine-ai-에이전트가-게임을-만들고-직접-테스트하도록-설계한-rust-게임-엔진대기자-명단) (2026-12-16): 사람이 아니라 코딩 에이전트가 게임을 만드는 방식에 맞춰 처음부터 설계한 Rust 게임 엔진으로, 제작자의 비교 시험에서는 같은 과제를 2~3배 빠르게, 토큰은 1/2~1/3만 쓰고 끝냈다고 한다.
 - [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.
 - [ChatGPT와 Codex가 사용량 한도 하나를 같이 쓰도록 변경, Instant 텍스트 대화는 한도 제외](../entries/2026-12.md#chatgpt와-codex가-사용량-한도-하나를-같이-쓰도록-변경-instant-텍스트-대화는-한도-제외) (2026-12-15): ChatGPT의 Chat과 Work가 하나로 합쳐지면서 ChatGPT와 Codex가 하나의 사용량 한도를 공유하게 됐다.
 - [grill-me 스킬: 작업 전에 AI가 한 번에 하나씩 되물어 요구를 확정하게 하기(Claude Code·Codex·Muse)](../entries/2026-12.md#grill-me-스킬-작업-전에-ai가-한-번에-하나씩-되물어-요구를-확정하게-하기claude-codecodexmuse) (2026-12-15): 자율 실행이 강한 에이전트는 요구를 잘못 이해한 채 수십 번 도구를 호출해 사용량을 날리기 쉬운데, mattpocock/skills의 grill-me 스킬은 실행 전에 AI가 사용자를 거꾸로 인터뷰하게 만든다.

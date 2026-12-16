@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 68개, 최신순 / 68 entries, newest first.
+항목 69개, 최신순 / 69 entries, newest first.
 
+- [poteto의 4.5시간 에이전트 빌드 방송에서 정리된 20가지 요령: 이름과 역할, 핸드오프, 플레이테스트까지](../entries/2026-12.md#poteto의-45시간-에이전트-빌드-방송에서-정리된-20가지-요령-이름과-역할-핸드오프-플레이테스트까지) (2026-12-16): 여러 봇을 부리며 게임과 도구를 만든 poteto의 라이브 방송을 보고 정리된 실전 요령 목록이다.
 - [Grok Bot이 호스팅·DB·로그인을 갖춘 앱을 만들어 배포까지(1.11.3)](../entries/2026-12.md#grok-bot이-호스팅db로그인을-갖춘-앱을-만들어-배포까지1113) (2026-12-15): Grok Bot이 채팅에서 앱을 만들고 바로 배포할 수 있게 됐고, 호스팅·데이터베이스·사용자 로그인이 기본으로 들어간다.
 - [에이전트가 사람 없이 품질을 지키도록 저장소 개발 프로세스를 다시 짜게 하는 감사 프롬프트(Grok Build 가이드 기반)](../entries/2026-12.md#에이전트가-사람-없이-품질을-지키도록-저장소-개발-프로세스를-다시-짜게-하는-감사-프롬프트grok-build-가이드-기반) (2026-12-15): Grok Build가 낸 'SDLC를 에이전트 중심으로 다시 설계하기' 가이드를 바탕으로, 저장소를 직접 감사하고 개선안을 내게 하는 긴 프롬프트가 공개됐다.
 - [Grok Bot 1.11.2: 채팅에서 yes로 카드 승인, 작업 중 저장소 연결 요청, Outlook·Greenhouse 메일 첨부 열기](../entries/2026-12.md#grok-bot-1112-채팅에서-yes로-카드-승인-작업-중-저장소-연결-요청-outlookgreenhouse-메일-첨부-열기) (2026-12-15): Grok Bot 1.11.2가 배포되기 시작했다.

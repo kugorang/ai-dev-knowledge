@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 262개, 최신순 / 262 entries, newest first.
+항목 264개, 최신순 / 264 entries, newest first.
 
+- [Talos Engine: AI 에이전트가 게임을 만들고 직접 테스트하도록 설계한 Rust 게임 엔진(대기자 명단)](../entries/2026-12.md#talos-engine-ai-에이전트가-게임을-만들고-직접-테스트하도록-설계한-rust-게임-엔진대기자-명단) (2026-12-16): 사람이 아니라 코딩 에이전트가 게임을 만드는 방식에 맞춰 처음부터 설계한 Rust 게임 엔진으로, 제작자의 비교 시험에서는 같은 과제를 2~3배 빠르게, 토큰은 1/2~1/3만 쓰고 끝냈다고 한다.
+- [Claude Code로 평가 세트(eval)를 만들고 힐클라이밍하기: /claude-api build-eval과 hillclimb](../entries/2026-12.md#claude-code로-평가-세트eval를-만들고-힐클라이밍하기-claude-api-build-eval과-hillclimb) (2026-12-16): eval은 실제 작업 샘플 몇십 개와 각각의 성공 기준(예: 버그가 알려진 PR 20개를 리뷰어가 찾았는가)이고, 힐클라이밍은 하나씩 바꿔 점수를 재고 좋아지면 남기고 나빠지면 되돌리는 반복이다.
 - [grill-me 스킬: 작업 전에 AI가 한 번에 하나씩 되물어 요구를 확정하게 하기(Claude Code·Codex·Muse)](../entries/2026-12.md#grill-me-스킬-작업-전에-ai가-한-번에-하나씩-되물어-요구를-확정하게-하기claude-codecodexmuse) (2026-12-15): 자율 실행이 강한 에이전트는 요구를 잘못 이해한 채 수십 번 도구를 호출해 사용량을 날리기 쉬운데, mattpocock/skills의 grill-me 스킬은 실행 전에 AI가 사용자를 거꾸로 인터뷰하게 만든다.
 - [Anthropic이 Claude Code '카오스 루프'로 출시 전 2주간 스테이징을 부수고 고친 방법](../entries/2026-12.md#anthropic이-claude-code-카오스-루프로-출시-전-2주간-스테이징을-부수고-고친-방법) (2026-12-15): Claude Docs 팀은 출시 2주 전부터 프로덕션을 본뜬 스테이징에서 Claude Code 세션 하나를 코디네이터로 계속 돌려, 시나리오 선택→부하·장애 주입→Datadog MCP로 텔레메트리 읽기→수정안 제시→스테이징 배포를 반복하게 했다(바쁠 때 서브에이전트 약 11개, 최대 30개).
 - [Claude Code /eval-builder: 지난 PR로 코드 리뷰 평가 세트를 만들어 /code-review가 잡은 버그와 놓친 버그 확인](../entries/2026-12.md#claude-code-eval-builder-지난-pr로-코드-리뷰-평가-세트를-만들어-code-review가-잡은-버그와-놓친-버그-확인) (2026-12-15): 저장소에서 /eval-builder를 실행하면 Claude가 버그를 들여왔다가 나중에 고친 과거 PR을 찾아 테스트 세트를 만들고, 그 PR들에 /code-review를 돌려 어떤 버그를 잡고 놓쳤는지 보여 준다.
