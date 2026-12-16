@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 264개, 최신순 / 264 entries, newest first.
+항목 266개, 최신순 / 266 entries, newest first.
 
+- [Claude Code 음성 대화(베타): 말로 설명하면 세션에 작업으로 전달](../entries/2026-12.md#claude-code-음성-대화베타-말로-설명하면-세션에-작업으로-전달) (2026-12-16): Claude Code 데스크톱·웹에서 음파 버튼을 누르고 만들거나 고칠 내용을 말로 설명하면, Claude가 소리로 답하면서 그 내용을 진행 중인 세션에 넘겨준다.
+- [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.
 - [Talos Engine: AI 에이전트가 게임을 만들고 직접 테스트하도록 설계한 Rust 게임 엔진(대기자 명단)](../entries/2026-12.md#talos-engine-ai-에이전트가-게임을-만들고-직접-테스트하도록-설계한-rust-게임-엔진대기자-명단) (2026-12-16): 사람이 아니라 코딩 에이전트가 게임을 만드는 방식에 맞춰 처음부터 설계한 Rust 게임 엔진으로, 제작자의 비교 시험에서는 같은 과제를 2~3배 빠르게, 토큰은 1/2~1/3만 쓰고 끝냈다고 한다.
 - [Claude Code로 평가 세트(eval)를 만들고 힐클라이밍하기: /claude-api build-eval과 hillclimb](../entries/2026-12.md#claude-code로-평가-세트eval를-만들고-힐클라이밍하기-claude-api-build-eval과-hillclimb) (2026-12-16): eval은 실제 작업 샘플 몇십 개와 각각의 성공 기준(예: 버그가 알려진 PR 20개를 리뷰어가 찾았는가)이고, 힐클라이밍은 하나씩 바꿔 점수를 재고 좋아지면 남기고 나빠지면 되돌리는 반복이다.
 - [grill-me 스킬: 작업 전에 AI가 한 번에 하나씩 되물어 요구를 확정하게 하기(Claude Code·Codex·Muse)](../entries/2026-12.md#grill-me-스킬-작업-전에-ai가-한-번에-하나씩-되물어-요구를-확정하게-하기claude-codecodexmuse) (2026-12-15): 자율 실행이 강한 에이전트는 요구를 잘못 이해한 채 수십 번 도구를 호출해 사용량을 날리기 쉬운데, mattpocock/skills의 grill-me 스킬은 실행 전에 AI가 사용자를 거꾸로 인터뷰하게 만든다.
