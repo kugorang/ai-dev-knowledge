@@ -6,8 +6,17 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 384개, 최신순 / 384 entries, newest first.
+항목 393개, 최신순 / 393 entries, newest first.
 
+- [Codex 데스크톱 앱, 'Approve for me'가 기본 승인 설정으로](../entries/2026-12.md#codex-데스크톱-앱-approve-for-me가-기본-승인-설정으로) (2026-12-17): Codex 데스크톱 앱의 기본 승인 설정이 'Approve for me'로 바뀌었다.
+- [Gemini Live 1·Live Duplex 1: AI Studio와 API에 나온 실시간 음성·영상 모델](../entries/2026-12.md#gemini-live-1live-duplex-1-ai-studio와-api에-나온-실시간-음성영상-모델) (2026-12-17): Google이 새 Live Interactions API에 두 모델을 내놨다.
+- [Grok Build 클라우드 에이전트, Windows VM 지원](../entries/2026-12.md#grok-build-클라우드-에이전트-windows-vm-지원) (2026-12-17): Grok Build 클라우드 에이전트가 Windows VM에서 돌 수 있게 되어 .NET Framework 앱이나 데스크톱 앱의 컴파일, 테스트, 검증까지 맡길 수 있다.
+- [Rust를 잘 몰라도 Claude로 Messages API를 Python에서 Rust로 옮긴 방법](../entries/2026-12.md#rust를-잘-몰라도-claude로-messages-api를-python에서-rust로-옮긴-방법) (2026-12-17): Anthropic 엔지니어들이 Rust 경험이 거의 없는 상태에서 Messages API를 Python에서 Rust로 이전한 과정을 대담 영상으로 소개했다.
+- [Anthropic Rust SDK 퍼블릭 베타](../entries/2026-12.md#anthropic-rust-sdk-퍼블릭-베타) (2026-12-17): Rust에서 Messages API 전체와 Claude Managed Agents를 쓸 수 있는 공식 SDK가 퍼블릭 베타로 나왔고, `cargo add anthropic`으로 설치한다.
+- [Claude 출력 스타일(OutputStyle)에 응답 언어 규칙을 넣어 번역투 줄이기](../entries/2026-12.md#claude-출력-스타일outputstyle에-응답-언어-규칙을-넣어-번역투-줄이기) (2026-12-17): 한 일본 개발자가 Claude의 출력 스타일에 '사용자에게 보여 주는 글은 항상 일본어로 쓰고, 도구 출력·로그·에러·서브에이전트나 Codex 보고·자동 알림이 영어여도 예외 없음'이라는 응답 언어 규칙을 넣었더니 어색한 일본어가 줄었다고 공유했다.
+- [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
+- [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.
+- [Freefall·Opensky: OpenAI Skydive를 대신하는 오픈소스 컴퓨터 사용 에이전트](../entries/2026-12.md#freefallopensky-openai-skydive를-대신하는-오픈소스-컴퓨터-사용-에이전트) (2026-12-16): OpenAI Skydive처럼 말로 지시하면 맥 화면을 보고 클릭·입력·스크롤을 대신하는 오픈소스 에이전트 Freefall이 공개 이틀 만에 GitHub 스타 1만 개를 넘겼다.
 - [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.
 - [AI로 코딩하면서 실력이 줄지 않게 하는 방법 (Ask HN 정리)](../entries/2026-12.md#ai로-코딩하면서-실력이-줄지-않게-하는-방법-ask-hn-정리) (2026-12-16): 에이전트 작업 로그만 훑다 보니 배운 게 남지 않는다는 고민에 모인 조언을 GeekNews가 정리했다.
 - [에이전트로 '스피드페인팅'하기: 흔한 디자인을 일부러 피한 시제품 여러 개를 먼저 뽑기](../entries/2026-12.md#에이전트로-스피드페인팅하기-흔한-디자인을-일부러-피한-시제품-여러-개를-먼저-뽑기) (2026-12-16): 화가가 캔버스에 막 붓질을 던져 놓고 거기서 나온 형태를 다듬듯, 에이전트에게 아키텍처·캐릭터 디자인·UI 레이아웃 시제품을 여러 개 막 만들게 한 뒤 쓸 만한 것을 골라 다듬는 방식이다.

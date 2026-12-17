@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 72개, 최신순 / 72 entries, newest first.
+항목 73개, 최신순 / 73 entries, newest first.
 
+- [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
 - [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.
 - [Claude Code로 3D 스노보드 게임을 만들며 정리한 10가지 방법: 통째로 맡기기, 스스로 플레이하게 만들기, /goal](../entries/2026-12.md#claude-code로-3d-스노보드-게임을-만들며-정리한-10가지-방법-통째로-맡기기-스스로-플레이하게-만들기-goal) (2026-12-15): 브라우저용 3D 스노보드 게임 'Shred The Halls'를 Claude Code로 만든 과정을 예로, 기능을 잘게 쪼개지 말고 플레이 느낌을 한 문단으로 설명해 전체를 맡기고 결과 확인용 녹화나 트레일러까지 요구하라고 권한다.
 - [실제 장소 한 곳을 GPT-6.3 Astra + Three.js 코드로 짓는 8단계: 도쿄 기차 플랫폼 예시](../entries/2026-12.md#실제-장소-한-곳을-gpt-63-astra--threejs-코드로-짓는-8단계-도쿄-기차-플랫폼-예시) (2026-12-15): 실제 플랫폼 한 곳의 참고 사진을 모은 뒤 GPT-6.3 Astra에 "이 플랫폼을 Three.js로, 전부 코드로 만들어 달라"고 시키고, 지붕·기둥·가선 같은 구조물을 반복 부품으로 먼저 세운 다음 자판기·벤치·안내판 같은 소품과 열차를 차례로 코드로 추가하는 순서다.

@@ -6,8 +6,12 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 266개, 최신순 / 266 entries, newest first.
+항목 270개, 최신순 / 270 entries, newest first.
 
+- [Rust를 잘 몰라도 Claude로 Messages API를 Python에서 Rust로 옮긴 방법](../entries/2026-12.md#rust를-잘-몰라도-claude로-messages-api를-python에서-rust로-옮긴-방법) (2026-12-17): Anthropic 엔지니어들이 Rust 경험이 거의 없는 상태에서 Messages API를 Python에서 Rust로 이전한 과정을 대담 영상으로 소개했다.
+- [Claude 출력 스타일(OutputStyle)에 응답 언어 규칙을 넣어 번역투 줄이기](../entries/2026-12.md#claude-출력-스타일outputstyle에-응답-언어-규칙을-넣어-번역투-줄이기) (2026-12-17): 한 일본 개발자가 Claude의 출력 스타일에 '사용자에게 보여 주는 글은 항상 일본어로 쓰고, 도구 출력·로그·에러·서브에이전트나 Codex 보고·자동 알림이 영어여도 예외 없음'이라는 응답 언어 규칙을 넣었더니 어색한 일본어가 줄었다고 공유했다.
+- [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
+- [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.
 - [Claude Code 음성 대화(베타): 말로 설명하면 세션에 작업으로 전달](../entries/2026-12.md#claude-code-음성-대화베타-말로-설명하면-세션에-작업으로-전달) (2026-12-16): Claude Code 데스크톱·웹에서 음파 버튼을 누르고 만들거나 고칠 내용을 말로 설명하면, Claude가 소리로 답하면서 그 내용을 진행 중인 세션에 넘겨준다.
 - [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.
 - [Talos Engine: AI 에이전트가 게임을 만들고 직접 테스트하도록 설계한 Rust 게임 엔진(대기자 명단)](../entries/2026-12.md#talos-engine-ai-에이전트가-게임을-만들고-직접-테스트하도록-설계한-rust-게임-엔진대기자-명단) (2026-12-16): 사람이 아니라 코딩 에이전트가 게임을 만드는 방식에 맞춰 처음부터 설계한 Rust 게임 엔진으로, 제작자의 비교 시험에서는 같은 과제를 2~3배 빠르게, 토큰은 1/2~1/3만 쓰고 끝냈다고 한다.

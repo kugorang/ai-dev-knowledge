@@ -6,8 +6,11 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 70개, 최신순 / 70 entries, newest first.
+항목 73개, 최신순 / 73 entries, newest first.
 
+- [Gemini Live 1·Live Duplex 1: AI Studio와 API에 나온 실시간 음성·영상 모델](../entries/2026-12.md#gemini-live-1live-duplex-1-ai-studio와-api에-나온-실시간-음성영상-모델) (2026-12-17): Google이 새 Live Interactions API에 두 모델을 내놨다.
+- [Anthropic Rust SDK 퍼블릭 베타](../entries/2026-12.md#anthropic-rust-sdk-퍼블릭-베타) (2026-12-17): Rust에서 Messages API 전체와 Claude Managed Agents를 쓸 수 있는 공식 SDK가 퍼블릭 베타로 나왔고, `cargo add anthropic`으로 설치한다.
+- [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
 - [Lyria 4 음악 모델, Gemini API와 AI Studio에서 사용 가능: 5분 곡 생성·장르 바꾸기·구간 수정](../entries/2026-12.md#lyria-4-음악-모델-gemini-api와-ai-studio에서-사용-가능-5분-곡-생성장르-바꾸기구간-수정) (2026-12-16): Google의 새 음악 모델 Lyria 4(모델 ID `lyria-4`)가 Gemini API와 AI Studio에 나왔다.
 - [Talos Engine: AI 에이전트가 게임을 만들고 직접 테스트하도록 설계한 Rust 게임 엔진(대기자 명단)](../entries/2026-12.md#talos-engine-ai-에이전트가-게임을-만들고-직접-테스트하도록-설계한-rust-게임-엔진대기자-명단) (2026-12-16): 사람이 아니라 코딩 에이전트가 게임을 만드는 방식에 맞춰 처음부터 설계한 Rust 게임 엔진으로, 제작자의 비교 시험에서는 같은 과제를 2~3배 빠르게, 토큰은 1/2~1/3만 쓰고 끝냈다고 한다.
 - [poteto의 4.5시간 에이전트 빌드 방송에서 정리된 20가지 요령: 이름과 역할, 핸드오프, 플레이테스트까지](../entries/2026-12.md#poteto의-45시간-에이전트-빌드-방송에서-정리된-20가지-요령-이름과-역할-핸드오프-플레이테스트까지) (2026-12-16): 여러 봇을 부리며 게임과 도구를 만든 poteto의 라이브 방송을 보고 정리된 실전 요령 목록이다.
