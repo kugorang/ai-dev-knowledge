@@ -6,8 +6,13 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 173개, 최신순 / 173 entries, newest first.
+항목 178개, 최신순 / 178 entries, newest first.
 
+- [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
+- [GPT-6.3 Astra persistent 모드 장기 실행 중 진행 상황은 /btw(/side)로 묻기](../entries/2026-12.md#gpt-63-astra-persistent-모드-장기-실행-중-진행-상황은-btwside로-묻기) (2026-12-17): persistent 모드는 한 턴 안에서 계획 수정·테스트·수정을 계속 돌리기 때문에, 메인 세션에 끼어들어 진행 상황을 물으면 그 문답이 본 작업 기록에 섞여 뒤쪽 판단에 잡음이 된다.
+- [GPT-6.3 Astra가 만든 Unity 3D 씬 뜯어보기: C# 프로시저럴 생성의 장점과 한계](../entries/2026-12.md#gpt-63-astra가-만든-unity-3d-씬-뜯어보기-c-프로시저럴-생성의-장점과-한계) (2026-12-17): Unity 개발자 keijiro가 콘셉트 보드를 주고 Codex(GPT-6.3 Astra)로 Unity 거리 씬을 만든 뒤 구조를 분석했다.
+- [원화 한 장에서 VRM 아바타까지: Tripo + きゃらくる + GPT-6.3 Astra 캐릭터 제작 파이프라인](../entries/2026-12.md#원화-한-장에서-vrm-아바타까지-tripo--きゃらくる--gpt-63-astra-캐릭터-제작-파이프라인) (2026-12-17): 인디 게임 개발자가 자기 게임 캐릭터를 만든 거의 자동화된 제작 파이프라인을 공개했다.
+- [Handcraft: GPT-6.3 Astra가 만든 손 애니메이션 64종, 에이전트로 내 캐릭터 리그에 옮기기](../entries/2026-12.md#handcraft-gpt-63-astra가-만든-손-애니메이션-64종-에이전트로-내-캐릭터-리그에-옮기기) (2026-12-17): 작성자가 GPT-6.3 Astra로 양손 손동작 애니메이션 64종(60fps)을 만들어 오픈소스 라이브러리 Handcraft로 공개했다.
 - [Codex 데스크톱 앱, 'Approve for me'가 기본 승인 설정으로](../entries/2026-12.md#codex-데스크톱-앱-approve-for-me가-기본-승인-설정으로) (2026-12-17): Codex 데스크톱 앱의 기본 승인 설정이 'Approve for me'로 바뀌었다.
 - [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
 - [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.

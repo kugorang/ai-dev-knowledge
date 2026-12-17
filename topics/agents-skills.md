@@ -6,8 +6,13 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 393개, 최신순 / 393 entries, newest first.
+항목 398개, 최신순 / 398 entries, newest first.
 
+- [Muse Ember 1.1: 대량 에이전트 하위 작업용 Meta의 가장 작은 멀티모달 모델](../entries/2026-12.md#muse-ember-11-대량-에이전트-하위-작업용-meta의-가장-작은-멀티모달-모델) (2026-12-17): Meta가 Muse 계열에서 가장 작고 비용 효율이 높은 멀티모달 모델 Muse Ember 1.1을 공개했다.
+- [Meta Muse Video 2·Muse Image 2 출시: Meta Model API와 Muse Code에서 에이전트로 영상·이미지 만들기](../entries/2026-12.md#meta-muse-video-2muse-image-2-출시-meta-model-api와-muse-code에서-에이전트로-영상이미지-만들기) (2026-12-17): Meta가 Muse Video 2와 Muse Image 2를 Meta Model API, Muse, Muse Code에 순차 배포한다.
+- [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
+- [Antigravity 실전 설정: 캐시를 깨는 습관 피하기, Allow·Ask·Deny 권한 규칙, Gemini 웹과 분업](../entries/2026-12.md#antigravity-실전-설정-캐시를-깨는-습관-피하기-allowaskdeny-권한-규칙-gemini-웹과-분업) (2026-12-17): 같은 창에서 사고 깊이를 바꾸거나 플러그인을 켜고 끄거나 몇 시간 묵힌 대화를 이어 가면 캐시가 깨져 이전 대화를 전액으로 다시 읽으니, 난이도는 시작할 때 정하고 길어지면 /compact, 새 작업은 새 창에서 하라고 권한다.
+- [Handcraft: GPT-6.3 Astra가 만든 손 애니메이션 64종, 에이전트로 내 캐릭터 리그에 옮기기](../entries/2026-12.md#handcraft-gpt-63-astra가-만든-손-애니메이션-64종-에이전트로-내-캐릭터-리그에-옮기기) (2026-12-17): 작성자가 GPT-6.3 Astra로 양손 손동작 애니메이션 64종(60fps)을 만들어 오픈소스 라이브러리 Handcraft로 공개했다.
 - [Codex 데스크톱 앱, 'Approve for me'가 기본 승인 설정으로](../entries/2026-12.md#codex-데스크톱-앱-approve-for-me가-기본-승인-설정으로) (2026-12-17): Codex 데스크톱 앱의 기본 승인 설정이 'Approve for me'로 바뀌었다.
 - [Gemini Live 1·Live Duplex 1: AI Studio와 API에 나온 실시간 음성·영상 모델](../entries/2026-12.md#gemini-live-1live-duplex-1-ai-studio와-api에-나온-실시간-음성영상-모델) (2026-12-17): Google이 새 Live Interactions API에 두 모델을 내놨다.
 - [Grok Build 클라우드 에이전트, Windows VM 지원](../entries/2026-12.md#grok-build-클라우드-에이전트-windows-vm-지원) (2026-12-17): Grok Build 클라우드 에이전트가 Windows VM에서 돌 수 있게 되어 .NET Framework 앱이나 데스크톱 앱의 컴파일, 테스트, 검증까지 맡길 수 있다.

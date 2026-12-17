@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 40개, 최신순 / 40 entries, newest first.
+항목 41개, 최신순 / 41 entries, newest first.
 
+- [MCP SuperAssistant: Gemini·AI Studio·ChatGPT 웹 채팅에서도 로컬 MCP 도구 쓰기](../entries/2026-12.md#mcp-superassistant-geminiai-studiochatgpt-웹-채팅에서도-로컬-mcp-도구-쓰기) (2026-12-17): 웹 버전 AI는 대화만 되고 로컬 도구를 부르지 못하는 문제를 MIT 오픈소스 브라우저 확장 MCP SuperAssistant로 푸는 방법이다.
 - [Freefall·Opensky: OpenAI Skydive를 대신하는 오픈소스 컴퓨터 사용 에이전트](../entries/2026-12.md#freefallopensky-openai-skydive를-대신하는-오픈소스-컴퓨터-사용-에이전트) (2026-12-16): OpenAI Skydive처럼 말로 지시하면 맥 화면을 보고 클릭·입력·스크롤을 대신하는 오픈소스 에이전트 Freefall이 공개 이틀 만에 GitHub 스타 1만 개를 넘겼다.
 - [ChatGPT·Codex 플러그인 개발자용 업데이트: 플러그인 분석, WebMCP 지원, MCP 변경 자동 반영](../entries/2026-12.md#chatgptcodex-플러그인-개발자용-업데이트-플러그인-분석-webmcp-지원-mcp-변경-자동-반영) (2026-12-16): ChatGPT와 Codex용 플러그인이 두 달 새 약 5,000개에서 25,000개 넘게 늘어난 가운데, OpenAI Platform의 Plugins 메뉴에 설치 수·주간 활성 사용자·첫 주 리텐션, 온보딩 이탈 지점, 도구·스킬별 사용량과 오류율·지연 시간을 보여 주는 분석이 생겼다.
 - [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.

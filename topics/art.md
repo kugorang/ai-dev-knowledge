@@ -6,8 +6,11 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 73개, 최신순 / 73 entries, newest first.
+항목 76개, 최신순 / 76 entries, newest first.
 
+- [Meta Muse Video 2·Muse Image 2 출시: Meta Model API와 Muse Code에서 에이전트로 영상·이미지 만들기](../entries/2026-12.md#meta-muse-video-2muse-image-2-출시-meta-model-api와-muse-code에서-에이전트로-영상이미지-만들기) (2026-12-17): Meta가 Muse Video 2와 Muse Image 2를 Meta Model API, Muse, Muse Code에 순차 배포한다.
+- [원화 한 장에서 VRM 아바타까지: Tripo + きゃらくる + GPT-6.3 Astra 캐릭터 제작 파이프라인](../entries/2026-12.md#원화-한-장에서-vrm-아바타까지-tripo--きゃらくる--gpt-63-astra-캐릭터-제작-파이프라인) (2026-12-17): 인디 게임 개발자가 자기 게임 캐릭터를 만든 거의 자동화된 제작 파이프라인을 공개했다.
+- [Handcraft: GPT-6.3 Astra가 만든 손 애니메이션 64종, 에이전트로 내 캐릭터 리그에 옮기기](../entries/2026-12.md#handcraft-gpt-63-astra가-만든-손-애니메이션-64종-에이전트로-내-캐릭터-리그에-옮기기) (2026-12-17): 작성자가 GPT-6.3 Astra로 양손 손동작 애니메이션 64종(60fps)을 만들어 오픈소스 라이브러리 Handcraft로 공개했다.
 - [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
 - [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.
 - [Claude Code로 3D 스노보드 게임을 만들며 정리한 10가지 방법: 통째로 맡기기, 스스로 플레이하게 만들기, /goal](../entries/2026-12.md#claude-code로-3d-스노보드-게임을-만들며-정리한-10가지-방법-통째로-맡기기-스스로-플레이하게-만들기-goal) (2026-12-15): 브라우저용 3D 스노보드 게임 'Shred The Halls'를 Claude Code로 만든 과정을 예로, 기능을 잘게 쪼개지 말고 플레이 느낌을 한 문단으로 설명해 전체를 맡기고 결과 확인용 녹화나 트레일러까지 요구하라고 권한다.
