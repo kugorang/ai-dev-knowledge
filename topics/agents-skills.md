@@ -6,8 +6,13 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 398개, 최신순 / 398 entries, newest first.
+항목 405개, 최신순 / 405 entries, newest first.
 
+- [Meta Muse Realtime Voice API 공개: 음성 대화와 에이전트 백그라운드 작업 분리](../entries/2026-12.md#meta-muse-realtime-voice-api-공개-음성-대화와-에이전트-백그라운드-작업-분리) (2026-12-17): Meta가 Muse의 음성 기능을 구동하는 speech-to-speech 시스템 Muse Realtime Voice를 Meta Model API로 개발자에게 공개했다.
+- [Claude Code 데스크톱, 작업 중에도 메시지 즉시 응답 지원](../entries/2026-12.md#claude-code-데스크톱-작업-중에도-메시지-즉시-응답-지원) (2026-12-17): Claude Code 데스크톱 앱이 에이전트가 긴 작업을 실행하는 도중에도 사용자의 질문이나 추가 요청에 즉시 답하는 기능을 배포했다.
+- [Zed Delta 팀의 PR 없는 에이전트 협업 워크플로: 대화 스레드 @멘션 리뷰와 자동 병합](../entries/2026-12.md#zed-delta-팀의-pr-없는-에이전트-협업-워크플로-대화-스레드-멘션-리뷰와-자동-병합) (2026-12-17): Zed의 Delta 팀이 오픈소스 저장소를 제외한 내부 개발에서 수개월간 풀 리퀘스트(PR)를 없애고, 에이전트와 코드를 작성하던 대화 스레드에서 동료를 @멘션해 바로 코드 리뷰를 진행하는 방식을 공유했다.
+- [Anthropic의 AI 네이티브 SDLC 도입 가이드: Claude Code 팀의 PR·되돌림 실전 사례](../entries/2026-12.md#anthropic의-ai-네이티브-sdlc-도입-가이드-claude-code-팀의-pr되돌림-실전-사례) (2026-12-17): Anthropic이 Claude Code 코드베이스에서 6월~9월 사이 병합 PR 수를 두 배 이상 늘리면서 되돌림(revert) 비율은 40% 이상 낮춘 경험을 바탕으로 AI 네이티브 소프트웨어 개발 수명주기(SDLC) 도입 순서를 정리했다.
+- [Obsidian 공식 AI 커넥터 공개: ChatGPT·Claude 플러그인과 오픈소스 스킬 7종](../entries/2026-12.md#obsidian-공식-ai-커넥터-공개-chatgptclaude-플러그인과-오픈소스-스킬-7종) (2026-12-17): Obsidian이 앱 내부에 AI를 끼워 넣는 대신 ChatGPT·Claude 공식 플러그인과 에이전트용 오픈소스 스킬 7종을 공개해, AI가 위키 링크·임베드·콜아웃·속성·Bases·Canvas 등 볼트 형식을 그대로 유지하며 문서를 읽고 정리할 수 있게 했다.
 - [Muse Ember 1.1: 대량 에이전트 하위 작업용 Meta의 가장 작은 멀티모달 모델](../entries/2026-12.md#muse-ember-11-대량-에이전트-하위-작업용-meta의-가장-작은-멀티모달-모델) (2026-12-17): Meta가 Muse 계열에서 가장 작고 비용 효율이 높은 멀티모달 모델 Muse Ember 1.1을 공개했다.
 - [Meta Muse Video 2·Muse Image 2 출시: Meta Model API와 Muse Code에서 에이전트로 영상·이미지 만들기](../entries/2026-12.md#meta-muse-video-2muse-image-2-출시-meta-model-api와-muse-code에서-에이전트로-영상이미지-만들기) (2026-12-17): Meta가 Muse Video 2와 Muse Image 2를 Meta Model API, Muse, Muse Code에 순차 배포한다.
 - [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
@@ -20,6 +25,8 @@ Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 - [Anthropic Rust SDK 퍼블릭 베타](../entries/2026-12.md#anthropic-rust-sdk-퍼블릭-베타) (2026-12-17): Rust에서 Messages API 전체와 Claude Managed Agents를 쓸 수 있는 공식 SDK가 퍼블릭 베타로 나왔고, `cargo add anthropic`으로 설치한다.
 - [Claude 출력 스타일(OutputStyle)에 응답 언어 규칙을 넣어 번역투 줄이기](../entries/2026-12.md#claude-출력-스타일outputstyle에-응답-언어-규칙을-넣어-번역투-줄이기) (2026-12-17): 한 일본 개발자가 Claude의 출력 스타일에 '사용자에게 보여 주는 글은 항상 일본어로 쓰고, 도구 출력·로그·에러·서브에이전트나 Codex 보고·자동 알림이 영어여도 예외 없음'이라는 응답 언어 규칙을 넣었더니 어색한 일본어가 줄었다고 공유했다.
 - [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
+- [Claude Platform OpenTelemetry 트레이싱 정식 출시(Messages API·Managed Agents·Claude Code)](../entries/2026-12.md#claude-platform-opentelemetry-트레이싱-정식-출시messages-apimanaged-agentsclaude-code) (2026-12-16): Claude Platform(AWS·Google Cloud 관리형 포함)에서 OpenTelemetry 트레이싱이 정식(GA) 지원되어 Messages API, Claude Managed Agents, Claude Code의 실행 트레이스를 기존 모니터링 도구로 바로 보낼 수 있다.
+- [OpenAI Codex 공식 GPT-6.3 Astra 마이그레이션 스킬(`openai-docs`) 활용법](../entries/2026-12.md#openai-codex-공식-gpt-63-astra-마이그레이션-스킬openai-docs-활용법) (2026-12-16): OpenAI가 `openai/codex` 저장소의 `codex-rs/skills/src/assets/samples/openai-docs` 경로에 GPT-6.3 Astra 공식 마이그레이션 스킬(SKILL.md와 레퍼런스 문서 9개)을 추가했다.
 - [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.
 - [Freefall·Opensky: OpenAI Skydive를 대신하는 오픈소스 컴퓨터 사용 에이전트](../entries/2026-12.md#freefallopensky-openai-skydive를-대신하는-오픈소스-컴퓨터-사용-에이전트) (2026-12-16): OpenAI Skydive처럼 말로 지시하면 맥 화면을 보고 클릭·입력·스크롤을 대신하는 오픈소스 에이전트 Freefall이 공개 이틀 만에 GitHub 스타 1만 개를 넘겼다.
 - [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.

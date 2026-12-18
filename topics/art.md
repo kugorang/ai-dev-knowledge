@@ -6,8 +6,10 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 76개, 최신순 / 76 entries, newest first.
+항목 78개, 최신순 / 78 entries, newest first.
 
+- [Firebase AI Logic SDK, Nano Banana 3 이미지 생성 지원](../entries/2026-12.md#firebase-ai-logic-sdk-nano-banana-3-이미지-생성-지원) (2026-12-17): Firebase AI Logic SDK가 Google의 이미지 생성 모델 Nano Banana 3를 공식 지원하기 시작했다.
+- [Grok Bot 1.12.1 업데이트: PR 라이브 카드·코드 줄바꿈·3D 뷰어 단면 코멘트 핀](../entries/2026-12.md#grok-bot-1121-업데이트-pr-라이브-카드코드-줄바꿈3d-뷰어-단면-코멘트-핀) (2026-12-17): Grok Bot 1.12.1이 배포되며 채팅에 붙여 넣은 풀 리퀘스트(PR) 링크가 실시간 상태 카드로 표시되고, 코드 블록에 줄바꿈(wrap lines) 토글이 추가되었다.
 - [Meta Muse Video 2·Muse Image 2 출시: Meta Model API와 Muse Code에서 에이전트로 영상·이미지 만들기](../entries/2026-12.md#meta-muse-video-2muse-image-2-출시-meta-model-api와-muse-code에서-에이전트로-영상이미지-만들기) (2026-12-17): Meta가 Muse Video 2와 Muse Image 2를 Meta Model API, Muse, Muse Code에 순차 배포한다.
 - [원화 한 장에서 VRM 아바타까지: Tripo + きゃらくる + GPT-6.3 Astra 캐릭터 제작 파이프라인](../entries/2026-12.md#원화-한-장에서-vrm-아바타까지-tripo--きゃらくる--gpt-63-astra-캐릭터-제작-파이프라인) (2026-12-17): 인디 게임 개발자가 자기 게임 캐릭터를 만든 거의 자동화된 제작 파이프라인을 공개했다.
 - [Handcraft: GPT-6.3 Astra가 만든 손 애니메이션 64종, 에이전트로 내 캐릭터 리그에 옮기기](../entries/2026-12.md#handcraft-gpt-63-astra가-만든-손-애니메이션-64종-에이전트로-내-캐릭터-리그에-옮기기) (2026-12-17): 작성자가 GPT-6.3 Astra로 양손 손동작 애니메이션 64종(60fps)을 만들어 오픈소스 라이브러리 Handcraft로 공개했다.

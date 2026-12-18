@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 73개, 최신순 / 73 entries, newest first.
+항목 74개, 최신순 / 74 entries, newest first.
 
+- [Grok Bot 1.12.1 업데이트: PR 라이브 카드·코드 줄바꿈·3D 뷰어 단면 코멘트 핀](../entries/2026-12.md#grok-bot-1121-업데이트-pr-라이브-카드코드-줄바꿈3d-뷰어-단면-코멘트-핀) (2026-12-17): Grok Bot 1.12.1이 배포되며 채팅에 붙여 넣은 풀 리퀘스트(PR) 링크가 실시간 상태 카드로 표시되고, 코드 블록에 줄바꿈(wrap lines) 토글이 추가되었다.
 - [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
 - [Grok Build 클라우드 에이전트, Windows VM 지원](../entries/2026-12.md#grok-build-클라우드-에이전트-windows-vm-지원) (2026-12-17): Grok Build 클라우드 에이전트가 Windows VM에서 돌 수 있게 되어 .NET Framework 앱이나 데스크톱 앱의 컴파일, 테스트, 검증까지 맡길 수 있다.
 - [Grok Bot 사용량을 아끼는 5가지 설정: 루틴 주기, 방 안의 봇 수, 읽기 방식, 데이터 포맷, 봇별 사용량](../entries/2026-12.md#grok-bot-사용량을-아끼는-5가지-설정-루틴-주기-방-안의-봇-수-읽기-방식-데이터-포맷-봇별-사용량) (2026-12-16): 매시간 도는 루틴은 하루 만에 한 주치 사용량을 쓸 수 있으니 주기를 넓히고, 봇끼리 주고받는 답장도 모두 과금되므로 한 방에는 답하는 봇 하나만 두고 나머지는 인계를 기다리게 한다.

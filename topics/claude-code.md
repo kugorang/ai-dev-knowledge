@@ -6,11 +6,18 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 270개, 최신순 / 270 entries, newest first.
+항목 277개, 최신순 / 277 entries, newest first.
 
+- [네트워크 노출 Vite 개발 서버 취약점(CVE-2026-140097)으로 Claude Code·Codex·Gemini CLI 토큰 탈취 주의](../entries/2026-12.md#네트워크-노출-vite-개발-서버-취약점cve-2026-140097으로-claude-codecodexgemini-cli-토큰-탈취-주의) (2026-12-17): 외부 네트워크에 노출된 Vite 개발 서버의 취약점(CVE-2026-140097)을 악용해 숨겨진 `/_sw_rpc` 경로로 백도어를 심고 개발자 로컬의 Claude Code(macOS Keychain 포함), Codex, Antigravity, Gemini CLI 로그인 토큰을 탈취하는 실제 공격이 보고되었다.
+- [Claude Code 데스크톱, 작업 중에도 메시지 즉시 응답 지원](../entries/2026-12.md#claude-code-데스크톱-작업-중에도-메시지-즉시-응답-지원) (2026-12-17): Claude Code 데스크톱 앱이 에이전트가 긴 작업을 실행하는 도중에도 사용자의 질문이나 추가 요청에 즉시 답하는 기능을 배포했다.
+- [Claude Code 팀이 Artifacts를 가설 검증·설계 결정·KPI·리뷰 큐에 쓰는 법](../entries/2026-12.md#claude-code-팀이-artifacts를-가설-검증설계-결정kpi리뷰-큐에-쓰는-법) (2026-12-17): Claude Code 개발팀이 Artifacts를 단순 데모가 아니라 가설 검증, 설계 의사결정, 실시간 KPI 추적, 자동 갱신되는 리뷰 큐 운영에 활용하는 구체적 사례를 공개했다.
+- [Anthropic의 AI 네이티브 SDLC 도입 가이드: Claude Code 팀의 PR·되돌림 실전 사례](../entries/2026-12.md#anthropic의-ai-네이티브-sdlc-도입-가이드-claude-code-팀의-pr되돌림-실전-사례) (2026-12-17): Anthropic이 Claude Code 코드베이스에서 6월~9월 사이 병합 PR 수를 두 배 이상 늘리면서 되돌림(revert) 비율은 40% 이상 낮춘 경험을 바탕으로 AI 네이티브 소프트웨어 개발 수명주기(SDLC) 도입 순서를 정리했다.
+- [Obsidian 공식 AI 커넥터 공개: ChatGPT·Claude 플러그인과 오픈소스 스킬 7종](../entries/2026-12.md#obsidian-공식-ai-커넥터-공개-chatgptclaude-플러그인과-오픈소스-스킬-7종) (2026-12-17): Obsidian이 앱 내부에 AI를 끼워 넣는 대신 ChatGPT·Claude 공식 플러그인과 에이전트용 오픈소스 스킬 7종을 공개해, AI가 위키 링크·임베드·콜아웃·속성·Bases·Canvas 등 볼트 형식을 그대로 유지하며 문서를 읽고 정리할 수 있게 했다.
 - [Rust를 잘 몰라도 Claude로 Messages API를 Python에서 Rust로 옮긴 방법](../entries/2026-12.md#rust를-잘-몰라도-claude로-messages-api를-python에서-rust로-옮긴-방법) (2026-12-17): Anthropic 엔지니어들이 Rust 경험이 거의 없는 상태에서 Messages API를 Python에서 Rust로 이전한 과정을 대담 영상으로 소개했다.
 - [Claude 출력 스타일(OutputStyle)에 응답 언어 규칙을 넣어 번역투 줄이기](../entries/2026-12.md#claude-출력-스타일outputstyle에-응답-언어-규칙을-넣어-번역투-줄이기) (2026-12-17): 한 일본 개발자가 Claude의 출력 스타일에 '사용자에게 보여 주는 글은 항상 일본어로 쓰고, 도구 출력·로그·에러·서브에이전트나 Codex 보고·자동 알림이 영어여도 예외 없음'이라는 응답 언어 규칙을 넣었더니 어색한 일본어가 줄었다고 공유했다.
 - [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
+- [Claude 플러그인, 채팅 내 Claude 가입 옵션 연동 지원](../entries/2026-12.md#claude-플러그인-채팅-내-claude-가입-옵션-연동-지원) (2026-12-16): Claude용 플러그인을 만드는 개발자가 채팅 내 추천·제안 흐름에서 바로 Claude 계정으로 가입할 수 있는 옵션을 추가할 수 있게 되었다.
+- [Claude Platform OpenTelemetry 트레이싱 정식 출시(Messages API·Managed Agents·Claude Code)](../entries/2026-12.md#claude-platform-opentelemetry-트레이싱-정식-출시messages-apimanaged-agentsclaude-code) (2026-12-16): Claude Platform(AWS·Google Cloud 관리형 포함)에서 OpenTelemetry 트레이싱이 정식(GA) 지원되어 Messages API, Claude Managed Agents, Claude Code의 실행 트레이스를 기존 모니터링 도구로 바로 보낼 수 있다.
 - [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.
 - [Claude Code 음성 대화(베타): 말로 설명하면 세션에 작업으로 전달](../entries/2026-12.md#claude-code-음성-대화베타-말로-설명하면-세션에-작업으로-전달) (2026-12-16): Claude Code 데스크톱·웹에서 음파 버튼을 누르고 만들거나 고칠 내용을 말로 설명하면, Claude가 소리로 답하면서 그 내용을 진행 중인 세션에 넘겨준다.
 - [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.

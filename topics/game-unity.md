@@ -6,8 +6,9 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 77개, 최신순 / 77 entries, newest first.
+항목 78개, 최신순 / 78 entries, newest first.
 
+- [Firebase AI Logic SDK, Nano Banana 3 이미지 생성 지원](../entries/2026-12.md#firebase-ai-logic-sdk-nano-banana-3-이미지-생성-지원) (2026-12-17): Firebase AI Logic SDK가 Google의 이미지 생성 모델 Nano Banana 3를 공식 지원하기 시작했다.
 - [Meta Muse Video 2·Muse Image 2 출시: Meta Model API와 Muse Code에서 에이전트로 영상·이미지 만들기](../entries/2026-12.md#meta-muse-video-2muse-image-2-출시-meta-model-api와-muse-code에서-에이전트로-영상이미지-만들기) (2026-12-17): Meta가 Muse Video 2와 Muse Image 2를 Meta Model API, Muse, Muse Code에 순차 배포한다.
 - [GPT-6.3 Astra가 만든 Unity 3D 씬 뜯어보기: C# 프로시저럴 생성의 장점과 한계](../entries/2026-12.md#gpt-63-astra가-만든-unity-3d-씬-뜯어보기-c-프로시저럴-생성의-장점과-한계) (2026-12-17): Unity 개발자 keijiro가 콘셉트 보드를 주고 Codex(GPT-6.3 Astra)로 Unity 거리 씬을 만든 뒤 구조를 분석했다.
 - [원화 한 장에서 VRM 아바타까지: Tripo + きゃらくる + GPT-6.3 Astra 캐릭터 제작 파이프라인](../entries/2026-12.md#원화-한-장에서-vrm-아바타까지-tripo--きゃらくる--gpt-63-astra-캐릭터-제작-파이프라인) (2026-12-17): 인디 게임 개발자가 자기 게임 캐릭터를 만든 거의 자동화된 제작 파이프라인을 공개했다.

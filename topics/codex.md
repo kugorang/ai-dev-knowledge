@@ -6,8 +6,9 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 178개, 최신순 / 178 entries, newest first.
+항목 181개, 최신순 / 181 entries, newest first.
 
+- [네트워크 노출 Vite 개발 서버 취약점(CVE-2026-140097)으로 Claude Code·Codex·Gemini CLI 토큰 탈취 주의](../entries/2026-12.md#네트워크-노출-vite-개발-서버-취약점cve-2026-140097으로-claude-codecodexgemini-cli-토큰-탈취-주의) (2026-12-17): 외부 네트워크에 노출된 Vite 개발 서버의 취약점(CVE-2026-140097)을 악용해 숨겨진 `/_sw_rpc` 경로로 백도어를 심고 개발자 로컬의 Claude Code(macOS Keychain 포함), Codex, Antigravity, Gemini CLI 로그인 토큰을 탈취하는 실제 공격이 보고되었다.
 - [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
 - [GPT-6.3 Astra persistent 모드 장기 실행 중 진행 상황은 /btw(/side)로 묻기](../entries/2026-12.md#gpt-63-astra-persistent-모드-장기-실행-중-진행-상황은-btwside로-묻기) (2026-12-17): persistent 모드는 한 턴 안에서 계획 수정·테스트·수정을 계속 돌리기 때문에, 메인 세션에 끼어들어 진행 상황을 물으면 그 문답이 본 작업 기록에 섞여 뒤쪽 판단에 잡음이 된다.
 - [GPT-6.3 Astra가 만든 Unity 3D 씬 뜯어보기: C# 프로시저럴 생성의 장점과 한계](../entries/2026-12.md#gpt-63-astra가-만든-unity-3d-씬-뜯어보기-c-프로시저럴-생성의-장점과-한계) (2026-12-17): Unity 개발자 keijiro가 콘셉트 보드를 주고 Codex(GPT-6.3 Astra)로 Unity 거리 씬을 만든 뒤 구조를 분석했다.
@@ -15,6 +16,8 @@ Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 - [Handcraft: GPT-6.3 Astra가 만든 손 애니메이션 64종, 에이전트로 내 캐릭터 리그에 옮기기](../entries/2026-12.md#handcraft-gpt-63-astra가-만든-손-애니메이션-64종-에이전트로-내-캐릭터-리그에-옮기기) (2026-12-17): 작성자가 GPT-6.3 Astra로 양손 손동작 애니메이션 64종(60fps)을 만들어 오픈소스 라이브러리 Handcraft로 공개했다.
 - [Codex 데스크톱 앱, 'Approve for me'가 기본 승인 설정으로](../entries/2026-12.md#codex-데스크톱-앱-approve-for-me가-기본-승인-설정으로) (2026-12-17): Codex 데스크톱 앱의 기본 승인 설정이 'Approve for me'로 바뀌었다.
 - [Cinetic v3: Codex·Claude Code로 코드 기반 모션 디자인 영상을 만드는 스킬](../entries/2026-12.md#cinetic-v3-codexclaude-code로-코드-기반-모션-디자인-영상을-만드는-스킬) (2026-12-17): 에이전트에게 프롬프트나 브리프를 주면 코드로 짠 모션 디자인 영상을 만들어 주는 스킬로, `npx skills add Leonxlnx/cinetic --skill cinetic-studio`로 설치한다.
+- [ChatGPT·Codex 토큰 한도 통합 후 체감 소진 급증 보고(`openai/codex` #68137 등)](../entries/2026-12.md#chatgptcodex-토큰-한도-통합-후-체감-소진-급증-보고openaicodex-68137-등) (2026-12-16): OpenAI가 ChatGPT와 Codex의 주간 토큰 한도를 하나의 풀로 통합한 뒤, `openai/codex` GitHub 이슈(#68137, #68031 등)에서 Plus·Pro 구독자들의 체감 코딩 한도가 기존 대비 절반 이하로 줄었다는 로컬 로그 비교 보고가 잇따르고 있다.
+- [OpenAI Codex 공식 GPT-6.3 Astra 마이그레이션 스킬(`openai-docs`) 활용법](../entries/2026-12.md#openai-codex-공식-gpt-63-astra-마이그레이션-스킬openai-docs-활용법) (2026-12-16): OpenAI가 `openai/codex` 저장소의 `codex-rs/skills/src/assets/samples/openai-docs` 경로에 GPT-6.3 Astra 공식 마이그레이션 스킬(SKILL.md와 레퍼런스 문서 9개)을 추가했다.
 - [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.
 - [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.
 - [ChatGPT·Codex 플러그인 개발자용 업데이트: 플러그인 분석, WebMCP 지원, MCP 변경 자동 반영](../entries/2026-12.md#chatgptcodex-플러그인-개발자용-업데이트-플러그인-분석-webmcp-지원-mcp-변경-자동-반영) (2026-12-16): ChatGPT와 Codex용 플러그인이 두 달 새 약 5,000개에서 25,000개 넘게 늘어난 가운데, OpenAI Platform의 Plugins 메뉴에 설치 수·주간 활성 사용자·첫 주 리텐션, 온보딩 이탈 지점, 도구·스킬별 사용량과 오류율·지연 시간을 보여 주는 분석이 생겼다.
