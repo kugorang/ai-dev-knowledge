@@ -6,8 +6,10 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 90개, 최신순 / 90 entries, newest first.
+항목 92개, 최신순 / 92 entries, newest first.
 
+- [코딩 에이전트용 테스트 설계 5원칙(Testing for coding agents)](../entries/2026-12.md#코딩-에이전트용-테스트-설계-5원칙testing-for-coding-agents) (2026-12-18): 에이전트가 스스로 오류를 고치게 하려면 검증 루프를 붙여야 하며, 이를 위해 테스트는 수동 로그인이나 서비스 기동 없이 한 단계로 실행되고 통과·실패가 명확해야 한다.
+- [Unhobble Your Harness 스킬 팩(`/harness-audit`·`/prompt-audit`) 업데이트](../entries/2026-12.md#unhobble-your-harness-스킬-팩harness-auditprompt-audit-업데이트) (2026-12-17): Anthropic의 새 Claude Code 모범 사례를 반영해 모든 에이전트 하네스에서 지시 파일과 권한 설정을 점검하는 `/harness-audit`·`/prompt-audit` 스킬 팩이 업데이트됐다.
 - [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.
 - [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.
 - [Talos Engine: AI 에이전트가 게임을 만들고 직접 테스트하도록 설계한 Rust 게임 엔진(대기자 명단)](../entries/2026-12.md#talos-engine-ai-에이전트가-게임을-만들고-직접-테스트하도록-설계한-rust-게임-엔진대기자-명단) (2026-12-16): 사람이 아니라 코딩 에이전트가 게임을 만드는 방식에 맞춰 처음부터 설계한 Rust 게임 엔진으로, 제작자의 비교 시험에서는 같은 과제를 2~3배 빠르게, 토큰은 1/2~1/3만 쓰고 끝냈다고 한다.

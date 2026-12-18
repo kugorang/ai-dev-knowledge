@@ -8,14 +8,18 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 74개, 최신순 / 74 entries, newest first.
+항목 78개, 최신순 / 78 entries, newest first.
 
+- [Grok Bot 신규 커넥터 150개+ 추가 및 Google Workspace·Microsoft 365 원클릭 연동](../entries/2026-12.md#grok-bot-신규-커넥터-150개-추가-및-google-workspacemicrosoft-365-원클릭-연동) (2026-12-17): 이번 달 Grok Bot에 150개 이상의 새 커넥터가 추가되었고, Google Workspace와 Microsoft 365 계정 전체를 클릭 한 번으로 연결할 수 있게 됐다.
+- [Grok Build Android 앱 출시: 모바일에서 Cloud Agents 실행·작업 이어가기](../entries/2026-12.md#grok-build-android-앱-출시-모바일에서-cloud-agents-실행작업-이어가기) (2026-12-17): Android용 Grok Build 앱이 출시되어 외출 중에도 상시 실행 Cloud Agents를 새로 띄우거나 진행 중인 코딩 작업을 스마트폰에서 바로 이어갈 수 있다.
+- [Grok Bot을 오케스트레이터로 두고 로컬 Claude Code·Codex CLI를 호출하는 워크플로](../entries/2026-12.md#grok-bot을-오케스트레이터로-두고-로컬-claude-codecodex-cli를-호출하는-워크플로) (2026-12-17): Grok Bot에서 모델을 직접 바꿀 수 없더라도, Grok Bot을 지휘자(오케스트레이터)로 두고 로컬 머신에 설치된 Claude Code CLI와 Codex CLI를 호출하게 연결하면 여러 모델을 하나의 창구에서 쓸 수 있다.
 - [Grok Bot 1.12.1 업데이트: PR 라이브 카드·코드 줄바꿈·3D 뷰어 단면 코멘트 핀](../entries/2026-12.md#grok-bot-1121-업데이트-pr-라이브-카드코드-줄바꿈3d-뷰어-단면-코멘트-핀) (2026-12-17): Grok Bot 1.12.1이 배포되며 채팅에 붙여 넣은 풀 리퀘스트(PR) 링크가 실시간 상태 카드로 표시되고, 코드 블록에 줄바꿈(wrap lines) 토글이 추가되었다.
 - [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
 - [Grok Build 클라우드 에이전트, Windows VM 지원](../entries/2026-12.md#grok-build-클라우드-에이전트-windows-vm-지원) (2026-12-17): Grok Build 클라우드 에이전트가 Windows VM에서 돌 수 있게 되어 .NET Framework 앱이나 데스크톱 앱의 컴파일, 테스트, 검증까지 맡길 수 있다.
 - [Grok Bot 사용량을 아끼는 5가지 설정: 루틴 주기, 방 안의 봇 수, 읽기 방식, 데이터 포맷, 봇별 사용량](../entries/2026-12.md#grok-bot-사용량을-아끼는-5가지-설정-루틴-주기-방-안의-봇-수-읽기-방식-데이터-포맷-봇별-사용량) (2026-12-16): 매시간 도는 루틴은 하루 만에 한 주치 사용량을 쓸 수 있으니 주기를 넓히고, 봇끼리 주고받는 답장도 모두 과금되므로 한 방에는 답하는 봇 하나만 두고 나머지는 인계를 기다리게 한다.
 - [Grok Bot 코드 모드: 루틴을 반복 실행 가능한 스크립트로 바꿔 2배 빠르게](../entries/2026-12.md#grok-bot-코드-모드-루틴을-반복-실행-가능한-스크립트로-바꿔-2배-빠르게) (2026-12-16): Grok Bot이 코드 모드로 도구를 코드에서 직접 호출하고 결과를 가공하며, 쓸 만한 스크립트를 저장해 루틴을 반복 실행 가능한 스크립트로 바꾼다.
 - [poteto의 4.5시간 에이전트 빌드 방송에서 정리된 20가지 요령: 이름과 역할, 핸드오프, 플레이테스트까지](../entries/2026-12.md#poteto의-45시간-에이전트-빌드-방송에서-정리된-20가지-요령-이름과-역할-핸드오프-플레이테스트까지) (2026-12-16): 여러 봇을 부리며 게임과 도구를 만든 poteto의 라이브 방송을 보고 정리된 실전 요령 목록이다.
+- [Google Workspace AI Tools Addendum(2027-02-01 시행): 외부 AI 에이전트의 Gmail·Drive 데이터 30일 보관 제한](../entries/2026-12.md#google-workspace-ai-tools-addendum2027-02-01-시행-외부-ai-에이전트의-gmaildrive-데이터-30일-보관-제한) (2026-12-15): 2027년 2월 1일부터 Gmail·Drive·Calendar에 접근하는 외부 AI 에이전트(Claude, ChatGPT, Grok, 자체 구축 에이전트 등)는 직접 API 대신 Google 공식 MCP 서버나 CLI를 거쳐야 한다.
 - [Grok Bot이 호스팅·DB·로그인을 갖춘 앱을 만들어 배포까지(1.11.3)](../entries/2026-12.md#grok-bot이-호스팅db로그인을-갖춘-앱을-만들어-배포까지1113) (2026-12-15): Grok Bot이 채팅에서 앱을 만들고 바로 배포할 수 있게 됐고, 호스팅·데이터베이스·사용자 로그인이 기본으로 들어간다.
 - [에이전트가 사람 없이 품질을 지키도록 저장소 개발 프로세스를 다시 짜게 하는 감사 프롬프트(Grok Build 가이드 기반)](../entries/2026-12.md#에이전트가-사람-없이-품질을-지키도록-저장소-개발-프로세스를-다시-짜게-하는-감사-프롬프트grok-build-가이드-기반) (2026-12-15): Grok Build가 낸 'SDLC를 에이전트 중심으로 다시 설계하기' 가이드를 바탕으로, 저장소를 직접 감사하고 개선안을 내게 하는 긴 프롬프트가 공개됐다.
 - [Grok Bot 1.11.2: 채팅에서 yes로 카드 승인, 작업 중 저장소 연결 요청, Outlook·Greenhouse 메일 첨부 열기](../entries/2026-12.md#grok-bot-1112-채팅에서-yes로-카드-승인-작업-중-저장소-연결-요청-outlookgreenhouse-메일-첨부-열기) (2026-12-15): Grok Bot 1.11.2가 배포되기 시작했다.

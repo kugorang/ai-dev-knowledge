@@ -6,13 +6,15 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 114개, 최신순 / 114 entries, newest first.
+항목 116개, 최신순 / 116 entries, newest first.
 
+- [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.
 - [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
 - [MCP SuperAssistant: Gemini·AI Studio·ChatGPT 웹 채팅에서도 로컬 MCP 도구 쓰기](../entries/2026-12.md#mcp-superassistant-geminiai-studiochatgpt-웹-채팅에서도-로컬-mcp-도구-쓰기) (2026-12-17): 웹 버전 AI는 대화만 되고 로컬 도구를 부르지 못하는 문제를 MIT 오픈소스 브라우저 확장 MCP SuperAssistant로 푸는 방법이다.
 - [Grok Bot 사용량을 아끼는 5가지 설정: 루틴 주기, 방 안의 봇 수, 읽기 방식, 데이터 포맷, 봇별 사용량](../entries/2026-12.md#grok-bot-사용량을-아끼는-5가지-설정-루틴-주기-방-안의-봇-수-읽기-방식-데이터-포맷-봇별-사용량) (2026-12-16): 매시간 도는 루틴은 하루 만에 한 주치 사용량을 쓸 수 있으니 주기를 넓히고, 봇끼리 주고받는 답장도 모두 과금되므로 한 방에는 답하는 봇 하나만 두고 나머지는 인계를 기다리게 한다.
 - [Clipy: 화면 녹화하며 말로 설명한 버그를 Claude Code·Codex·Cursor가 읽게 해 주는 오픈소스 도구](../entries/2026-12.md#clipy-화면-녹화하며-말로-설명한-버그를-claude-codecodexcursor가-읽게-해-주는-오픈소스-도구) (2026-12-16): 화면을 녹화하면서 문제를 말로 설명하면 음성 전사, 클릭·강조 지점 기반 주요 장면과 스크린샷을 로컬에서 뽑아 에이전트가 읽을 수 있는 형태로 만들어 준다.
 - [ChatGPT·Codex 플러그인 개발자용 업데이트: 플러그인 분석, WebMCP 지원, MCP 변경 자동 반영](../entries/2026-12.md#chatgptcodex-플러그인-개발자용-업데이트-플러그인-분석-webmcp-지원-mcp-변경-자동-반영) (2026-12-16): ChatGPT와 Codex용 플러그인이 두 달 새 약 5,000개에서 25,000개 넘게 늘어난 가운데, OpenAI Platform의 Plugins 메뉴에 설치 수·주간 활성 사용자·첫 주 리텐션, 온보딩 이탈 지점, 도구·스킬별 사용량과 오류율·지연 시간을 보여 주는 분석이 생겼다.
+- [Google Workspace AI Tools Addendum(2027-02-01 시행): 외부 AI 에이전트의 Gmail·Drive 데이터 30일 보관 제한](../entries/2026-12.md#google-workspace-ai-tools-addendum2027-02-01-시행-외부-ai-에이전트의-gmaildrive-데이터-30일-보관-제한) (2026-12-15): 2027년 2월 1일부터 Gmail·Drive·Calendar에 접근하는 외부 AI 에이전트(Claude, ChatGPT, Grok, 자체 구축 에이전트 등)는 직접 API 대신 Google 공식 MCP 서버나 CLI를 거쳐야 한다.
 - [Anthropic이 Claude Code '카오스 루프'로 출시 전 2주간 스테이징을 부수고 고친 방법](../entries/2026-12.md#anthropic이-claude-code-카오스-루프로-출시-전-2주간-스테이징을-부수고-고친-방법) (2026-12-15): Claude Docs 팀은 출시 2주 전부터 프로덕션을 본뜬 스테이징에서 Claude Code 세션 하나를 코디네이터로 계속 돌려, 시나리오 선택→부하·장애 주입→Datadog MCP로 텔레메트리 읽기→수정안 제시→스테이징 배포를 반복하게 했다(바쁠 때 서브에이전트 약 11개, 최대 30개).
 - [DroidPod: 남는 안드로이드폰을 원격 MCP 서버로 만들어 Claude Code·Codex가 실기기 앱을 조작하게 하기](../entries/2026-12.md#droidpod-남는-안드로이드폰을-원격-mcp-서버로-만들어-claude-codecodex가-실기기-앱을-조작하게-하기) (2026-12-14): 오픈소스 앱 DroidPod의 APK를 여분 안드로이드폰(9 이상, arm64)에 설치하면 폰 자체가 원격 MCP 서버가 되어, 에이전트가 케이블이나 루팅 없이 앱을 열고 화면을 읽고 탭·입력·스크롤·스크린샷을 할 수 있다.
 - [ChatGPT Dots와 Meta Muse에 직접 만든 MCP 서버를 붙여 로컬 서비스 알림 받기](../entries/2026-12.md#chatgpt-dots와-meta-muse에-직접-만든-mcp-서버를-붙여-로컬-서비스-알림-받기) (2026-12-13): 로컬에서 도는 서비스를 Cloudflare Named Tunnel로 고정 HTTPS 주소(예: /mcp)에 노출하고, OAuth를 붙인 MCP 서버를 ChatGPT의 사용자 지정 MCP 커넥터와 Muse 커스텀 커넥터에 같은 주소로 연결하는 한국어 가이드다.

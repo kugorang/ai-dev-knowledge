@@ -6,13 +6,16 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 43개, 최신순 / 43 entries, newest first.
+항목 46개, 최신순 / 46 entries, newest first.
 
+- [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.
+- [ChatGPT·Codex용 Exa 에이전트 웹 검색 플러그인 공개](../entries/2026-12.md#chatgptcodex용-exa-에이전트-웹-검색-플러그인-공개) (2026-12-17): Exa AI Labs 플러그인이 출시되어 ChatGPT와 Codex에서 에이전트형 웹 검색 기능을 바로 연동해 쓸 수 있게 됐다.
 - [Obsidian 공식 AI 커넥터 공개: ChatGPT·Claude 플러그인과 오픈소스 스킬 7종](../entries/2026-12.md#obsidian-공식-ai-커넥터-공개-chatgptclaude-플러그인과-오픈소스-스킬-7종) (2026-12-17): Obsidian이 앱 내부에 AI를 끼워 넣는 대신 ChatGPT·Claude 공식 플러그인과 에이전트용 오픈소스 스킬 7종을 공개해, AI가 위키 링크·임베드·콜아웃·속성·Bases·Canvas 등 볼트 형식을 그대로 유지하며 문서를 읽고 정리할 수 있게 했다.
 - [MCP SuperAssistant: Gemini·AI Studio·ChatGPT 웹 채팅에서도 로컬 MCP 도구 쓰기](../entries/2026-12.md#mcp-superassistant-geminiai-studiochatgpt-웹-채팅에서도-로컬-mcp-도구-쓰기) (2026-12-17): 웹 버전 AI는 대화만 되고 로컬 도구를 부르지 못하는 문제를 MIT 오픈소스 브라우저 확장 MCP SuperAssistant로 푸는 방법이다.
 - [ChatGPT·Codex 토큰 한도 통합 후 체감 소진 급증 보고(`openai/codex` #68137 등)](../entries/2026-12.md#chatgptcodex-토큰-한도-통합-후-체감-소진-급증-보고openaicodex-68137-등) (2026-12-16): OpenAI가 ChatGPT와 Codex의 주간 토큰 한도를 하나의 풀로 통합한 뒤, `openai/codex` GitHub 이슈(#68137, #68031 등)에서 Plus·Pro 구독자들의 체감 코딩 한도가 기존 대비 절반 이하로 줄었다는 로컬 로그 비교 보고가 잇따르고 있다.
 - [Freefall·Opensky: OpenAI Skydive를 대신하는 오픈소스 컴퓨터 사용 에이전트](../entries/2026-12.md#freefallopensky-openai-skydive를-대신하는-오픈소스-컴퓨터-사용-에이전트) (2026-12-16): OpenAI Skydive처럼 말로 지시하면 맥 화면을 보고 클릭·입력·스크롤을 대신하는 오픈소스 에이전트 Freefall이 공개 이틀 만에 GitHub 스타 1만 개를 넘겼다.
 - [ChatGPT·Codex 플러그인 개발자용 업데이트: 플러그인 분석, WebMCP 지원, MCP 변경 자동 반영](../entries/2026-12.md#chatgptcodex-플러그인-개발자용-업데이트-플러그인-분석-webmcp-지원-mcp-변경-자동-반영) (2026-12-16): ChatGPT와 Codex용 플러그인이 두 달 새 약 5,000개에서 25,000개 넘게 늘어난 가운데, OpenAI Platform의 Plugins 메뉴에 설치 수·주간 활성 사용자·첫 주 리텐션, 온보딩 이탈 지점, 도구·스킬별 사용량과 오류율·지연 시간을 보여 주는 분석이 생겼다.
+- [Google Workspace AI Tools Addendum(2027-02-01 시행): 외부 AI 에이전트의 Gmail·Drive 데이터 30일 보관 제한](../entries/2026-12.md#google-workspace-ai-tools-addendum2027-02-01-시행-외부-ai-에이전트의-gmaildrive-데이터-30일-보관-제한) (2026-12-15): 2027년 2월 1일부터 Gmail·Drive·Calendar에 접근하는 외부 AI 에이전트(Claude, ChatGPT, Grok, 자체 구축 에이전트 등)는 직접 API 대신 Google 공식 MCP 서버나 CLI를 거쳐야 한다.
 - [Simon Willison: GPT-6.3 Astra는 영상을 '코드'로 만든다, Codex로 게임 개선과 Blender 3D까지 해 본 기록](../entries/2026-12.md#simon-willison-gpt-63-astra는-영상을-코드로-만든다-codex로-게임-개선과-blender-3d까지-해-본-기록) (2026-12-15): ChatGPT Work의 GPT-6.3 Astra Ultra에게 영상을 시키자 이미지 생성 도구로 여러 컷짜리 참조 이미지를 만든 뒤, C++로 전용 애니메이션 엔진(눈물 유체 시뮬레이션, 동전·지폐, 다리 변형)을 짜고 Flite 음성 합성·FluidSynth 음악·Node 자막 스크립트까지 붙여 30초 영상을 만들었고, 빌드 스크립트 전체를 zip으로 받아 볼 수 있었다.
 - [ChatGPT와 Codex가 사용량 한도 하나를 같이 쓰도록 변경, Instant 텍스트 대화는 한도 제외](../entries/2026-12.md#chatgpt와-codex가-사용량-한도-하나를-같이-쓰도록-변경-instant-텍스트-대화는-한도-제외) (2026-12-15): ChatGPT의 Chat과 Work가 하나로 합쳐지면서 ChatGPT와 Codex가 하나의 사용량 한도를 공유하게 됐다.
 - [Skydive 출시: ChatGPT·Codex에서 컴퓨터를 실시간으로 조작하게 하고 음성·텍스트로 중간에 방향 바꾸기](../entries/2026-12.md#skydive-출시-chatgptcodex에서-컴퓨터를-실시간으로-조작하게-하고-음성텍스트로-중간에-방향-바꾸기) (2026-12-15): OpenAI가 말하거나 타이핑한 대로 화면을 보고 클릭·입력하며 앱을 다루는 Skydive를 내놓았고, 기존 ChatGPT 컴퓨터 사용보다 반응이 17배(Fastest 등급 26배) 빠르다고 밝혔다.

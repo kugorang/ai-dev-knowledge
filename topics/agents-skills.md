@@ -6,8 +6,15 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 405개, 최신순 / 405 entries, newest first.
+항목 413개, 최신순 / 413 entries, newest first.
 
+- [코딩 에이전트용 테스트 설계 5원칙(Testing for coding agents)](../entries/2026-12.md#코딩-에이전트용-테스트-설계-5원칙testing-for-coding-agents) (2026-12-18): 에이전트가 스스로 오류를 고치게 하려면 검증 루프를 붙여야 하며, 이를 위해 테스트는 수동 로그인이나 서비스 기동 없이 한 단계로 실행되고 통과·실패가 명확해야 한다.
+- [Grok Bot 신규 커넥터 150개+ 추가 및 Google Workspace·Microsoft 365 원클릭 연동](../entries/2026-12.md#grok-bot-신규-커넥터-150개-추가-및-google-workspacemicrosoft-365-원클릭-연동) (2026-12-17): 이번 달 Grok Bot에 150개 이상의 새 커넥터가 추가되었고, Google Workspace와 Microsoft 365 계정 전체를 클릭 한 번으로 연결할 수 있게 됐다.
+- [Grok Build Android 앱 출시: 모바일에서 Cloud Agents 실행·작업 이어가기](../entries/2026-12.md#grok-build-android-앱-출시-모바일에서-cloud-agents-실행작업-이어가기) (2026-12-17): Android용 Grok Build 앱이 출시되어 외출 중에도 상시 실행 Cloud Agents를 새로 띄우거나 진행 중인 코딩 작업을 스마트폰에서 바로 이어갈 수 있다.
+- [ChatGPT·Codex용 Exa 에이전트 웹 검색 플러그인 공개](../entries/2026-12.md#chatgptcodex용-exa-에이전트-웹-검색-플러그인-공개) (2026-12-17): Exa AI Labs 플러그인이 출시되어 ChatGPT와 Codex에서 에이전트형 웹 검색 기능을 바로 연동해 쓸 수 있게 됐다.
+- [Unhobble Your Harness 스킬 팩(`/harness-audit`·`/prompt-audit`) 업데이트](../entries/2026-12.md#unhobble-your-harness-스킬-팩harness-auditprompt-audit-업데이트) (2026-12-17): Anthropic의 새 Claude Code 모범 사례를 반영해 모든 에이전트 하네스에서 지시 파일과 권한 설정을 점검하는 `/harness-audit`·`/prompt-audit` 스킬 팩이 업데이트됐다.
+- [Gemini API Managed Agents, Google AI Studio에서 관리·관측 지원](../entries/2026-12.md#gemini-api-managed-agents-google-ai-studio에서-관리관측-지원) (2026-12-17): API 호출 한 번으로 호스팅 Linux 샌드박스를 띄워 코드 작성·실행, 파일 관리, 웹 검색, 트리거·스케줄 실행까지 맡기는 Gemini API Managed Agents를 이제 Google AI Studio에서 직접 관리하고 관측할 수 있다.
+- [Anthropic 공식 'Claude Code 모범 사례 다시 생각하기' 가이드](../entries/2026-12.md#anthropic-공식-claude-code-모범-사례-다시-생각하기-가이드) (2026-12-17): 모델이 장시간 자율 작업에 강해지면서 Claude Code 모범 사례의 중심이 프롬프트 작성에서 저장소·실행 환경 설계로 옮겨갔다.
 - [Meta Muse Realtime Voice API 공개: 음성 대화와 에이전트 백그라운드 작업 분리](../entries/2026-12.md#meta-muse-realtime-voice-api-공개-음성-대화와-에이전트-백그라운드-작업-분리) (2026-12-17): Meta가 Muse의 음성 기능을 구동하는 speech-to-speech 시스템 Muse Realtime Voice를 Meta Model API로 개발자에게 공개했다.
 - [Claude Code 데스크톱, 작업 중에도 메시지 즉시 응답 지원](../entries/2026-12.md#claude-code-데스크톱-작업-중에도-메시지-즉시-응답-지원) (2026-12-17): Claude Code 데스크톱 앱이 에이전트가 긴 작업을 실행하는 도중에도 사용자의 질문이나 추가 요청에 즉시 답하는 기능을 배포했다.
 - [Zed Delta 팀의 PR 없는 에이전트 협업 워크플로: 대화 스레드 @멘션 리뷰와 자동 병합](../entries/2026-12.md#zed-delta-팀의-pr-없는-에이전트-협업-워크플로-대화-스레드-멘션-리뷰와-자동-병합) (2026-12-17): Zed의 Delta 팀이 오픈소스 저장소를 제외한 내부 개발에서 수개월간 풀 리퀘스트(PR)를 없애고, 에이전트와 코드를 작성하던 대화 스레드에서 동료를 @멘션해 바로 코드 리뷰를 진행하는 방식을 공유했다.
@@ -36,6 +43,7 @@ Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 - [Talos Engine: AI 에이전트가 게임을 만들고 직접 테스트하도록 설계한 Rust 게임 엔진(대기자 명단)](../entries/2026-12.md#talos-engine-ai-에이전트가-게임을-만들고-직접-테스트하도록-설계한-rust-게임-엔진대기자-명단) (2026-12-16): 사람이 아니라 코딩 에이전트가 게임을 만드는 방식에 맞춰 처음부터 설계한 Rust 게임 엔진으로, 제작자의 비교 시험에서는 같은 과제를 2~3배 빠르게, 토큰은 1/2~1/3만 쓰고 끝냈다고 한다.
 - [Claude Code로 평가 세트(eval)를 만들고 힐클라이밍하기: /claude-api build-eval과 hillclimb](../entries/2026-12.md#claude-code로-평가-세트eval를-만들고-힐클라이밍하기-claude-api-build-eval과-hillclimb) (2026-12-16): eval은 실제 작업 샘플 몇십 개와 각각의 성공 기준(예: 버그가 알려진 PR 20개를 리뷰어가 찾았는가)이고, 힐클라이밍은 하나씩 바꿔 점수를 재고 좋아지면 남기고 나빠지면 되돌리는 반복이다.
 - [poteto의 4.5시간 에이전트 빌드 방송에서 정리된 20가지 요령: 이름과 역할, 핸드오프, 플레이테스트까지](../entries/2026-12.md#poteto의-45시간-에이전트-빌드-방송에서-정리된-20가지-요령-이름과-역할-핸드오프-플레이테스트까지) (2026-12-16): 여러 봇을 부리며 게임과 도구를 만든 poteto의 라이브 방송을 보고 정리된 실전 요령 목록이다.
+- [Google Workspace AI Tools Addendum(2027-02-01 시행): 외부 AI 에이전트의 Gmail·Drive 데이터 30일 보관 제한](../entries/2026-12.md#google-workspace-ai-tools-addendum2027-02-01-시행-외부-ai-에이전트의-gmaildrive-데이터-30일-보관-제한) (2026-12-15): 2027년 2월 1일부터 Gmail·Drive·Calendar에 접근하는 외부 AI 에이전트(Claude, ChatGPT, Grok, 자체 구축 에이전트 등)는 직접 API 대신 Google 공식 MCP 서버나 CLI를 거쳐야 한다.
 - [Loop Engineering 원칙: 에이전트 자동화 루프에 백프레셔·킬 스위치·'코드 삭제 능력'을 넣기](../entries/2026-12.md#loop-engineering-원칙-에이전트-자동화-루프에-백프레셔킬-스위치코드-삭제-능력을-넣기) (2026-12-15): AI가 스스로 작업하고 결과를 평가해 고치는 '루프'를 설계할 때는 측정 가능한 목표와, 어느 정도의 회귀를 감수하되 측정·되돌리기가 가능한 구조가 먼저라고 정리한 글이다.
 - [grill-me 스킬: 작업 전에 AI가 한 번에 하나씩 되물어 요구를 확정하게 하기(Claude Code·Codex·Muse)](../entries/2026-12.md#grill-me-스킬-작업-전에-ai가-한-번에-하나씩-되물어-요구를-확정하게-하기claude-codecodexmuse) (2026-12-15): 자율 실행이 강한 에이전트는 요구를 잘못 이해한 채 수십 번 도구를 호출해 사용량을 날리기 쉬운데, mattpocock/skills의 grill-me 스킬은 실행 전에 AI가 사용자를 거꾸로 인터뷰하게 만든다.
 - [Anthropic이 Claude Code '카오스 루프'로 출시 전 2주간 스테이징을 부수고 고친 방법](../entries/2026-12.md#anthropic이-claude-code-카오스-루프로-출시-전-2주간-스테이징을-부수고-고친-방법) (2026-12-15): Claude Docs 팀은 출시 2주 전부터 프로덕션을 본뜬 스테이징에서 Claude Code 세션 하나를 코디네이터로 계속 돌려, 시나리오 선택→부하·장애 주입→Datadog MCP로 텔레메트리 읽기→수정안 제시→스테이징 배포를 반복하게 했다(바쁠 때 서브에이전트 약 11개, 최대 30개).

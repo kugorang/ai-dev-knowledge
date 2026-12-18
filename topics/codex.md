@@ -6,8 +6,13 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 181개, 최신순 / 181 entries, newest first.
+항목 186개, 최신순 / 186 entries, newest first.
 
+- [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.
+- [코딩 에이전트용 테스트 설계 5원칙(Testing for coding agents)](../entries/2026-12.md#코딩-에이전트용-테스트-설계-5원칙testing-for-coding-agents) (2026-12-18): 에이전트가 스스로 오류를 고치게 하려면 검증 루프를 붙여야 하며, 이를 위해 테스트는 수동 로그인이나 서비스 기동 없이 한 단계로 실행되고 통과·실패가 명확해야 한다.
+- [ChatGPT·Codex용 Exa 에이전트 웹 검색 플러그인 공개](../entries/2026-12.md#chatgptcodex용-exa-에이전트-웹-검색-플러그인-공개) (2026-12-17): Exa AI Labs 플러그인이 출시되어 ChatGPT와 Codex에서 에이전트형 웹 검색 기능을 바로 연동해 쓸 수 있게 됐다.
+- [Grok Bot을 오케스트레이터로 두고 로컬 Claude Code·Codex CLI를 호출하는 워크플로](../entries/2026-12.md#grok-bot을-오케스트레이터로-두고-로컬-claude-codecodex-cli를-호출하는-워크플로) (2026-12-17): Grok Bot에서 모델을 직접 바꿀 수 없더라도, Grok Bot을 지휘자(오케스트레이터)로 두고 로컬 머신에 설치된 Claude Code CLI와 Codex CLI를 호출하게 연결하면 여러 모델을 하나의 창구에서 쓸 수 있다.
+- [Unhobble Your Harness 스킬 팩(`/harness-audit`·`/prompt-audit`) 업데이트](../entries/2026-12.md#unhobble-your-harness-스킬-팩harness-auditprompt-audit-업데이트) (2026-12-17): Anthropic의 새 Claude Code 모범 사례를 반영해 모든 에이전트 하네스에서 지시 파일과 권한 설정을 점검하는 `/harness-audit`·`/prompt-audit` 스킬 팩이 업데이트됐다.
 - [네트워크 노출 Vite 개발 서버 취약점(CVE-2026-140097)으로 Claude Code·Codex·Gemini CLI 토큰 탈취 주의](../entries/2026-12.md#네트워크-노출-vite-개발-서버-취약점cve-2026-140097으로-claude-codecodexgemini-cli-토큰-탈취-주의) (2026-12-17): 외부 네트워크에 노출된 Vite 개발 서버의 취약점(CVE-2026-140097)을 악용해 숨겨진 `/_sw_rpc` 경로로 백도어를 심고 개발자 로컬의 Claude Code(macOS Keychain 포함), Codex, Antigravity, Gemini CLI 로그인 토큰을 탈취하는 실제 공격이 보고되었다.
 - [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
 - [GPT-6.3 Astra persistent 모드 장기 실행 중 진행 상황은 /btw(/side)로 묻기](../entries/2026-12.md#gpt-63-astra-persistent-모드-장기-실행-중-진행-상황은-btwside로-묻기) (2026-12-17): persistent 모드는 한 턴 안에서 계획 수정·테스트·수정을 계속 돌리기 때문에, 메인 세션에 끼어들어 진행 상황을 물으면 그 문답이 본 작업 기록에 섞여 뒤쪽 판단에 잡음이 된다.
