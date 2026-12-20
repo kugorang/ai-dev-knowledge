@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 186개, 최신순 / 186 entries, newest first.
+항목 188개, 최신순 / 188 entries, newest first.
 
+- [Cinetic v3: Muse·Claude Code·Codex에서 쓰는 코드 기반 모션 영상 제작 오픈소스 스킬](../entries/2026-12.md#cinetic-v3-museclaude-codecodex에서-쓰는-코드-기반-모션-영상-제작-오픈소스-스킬) (2026-12-20): 스크립트·애니메이션·전환·배경음 박자를 코드로 구성해 1080p 60fps 제품 소개 영상을 뽑아 주는 무료 오픈소스 스킬이다.
+- [에이전트에게 '망상적' 목표를 주는 프롬프트 패턴(T3 Code 사례)](../entries/2026-12.md#에이전트에게-망상적-목표를-주는-프롬프트-패턴t3-code-사례) (2026-12-20): "코드를 절반 삭제해", "속도를 100배 높여"처럼 무모한 목표를 줘야 에이전트가 평소 피하던 대규모 재작성에 나서며, 이때 벤치마크·DB 복제본·시뮬레이터 같은 자가 검증 환경을 함께 줘야 한다.
 - [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.
 - [코딩 에이전트용 테스트 설계 5원칙(Testing for coding agents)](../entries/2026-12.md#코딩-에이전트용-테스트-설계-5원칙testing-for-coding-agents) (2026-12-18): 에이전트가 스스로 오류를 고치게 하려면 검증 루프를 붙여야 하며, 이를 위해 테스트는 수동 로그인이나 서비스 기동 없이 한 단계로 실행되고 통과·실패가 명확해야 한다.
 - [ChatGPT·Codex용 Exa 에이전트 웹 검색 플러그인 공개](../entries/2026-12.md#chatgptcodex용-exa-에이전트-웹-검색-플러그인-공개) (2026-12-17): Exa AI Labs 플러그인이 출시되어 ChatGPT와 Codex에서 에이전트형 웹 검색 기능을 바로 연동해 쓸 수 있게 됐다.

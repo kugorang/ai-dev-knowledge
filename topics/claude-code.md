@@ -6,8 +6,12 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 285개, 최신순 / 285 entries, newest first.
+항목 289개, 최신순 / 289 entries, newest first.
 
+- [Cinetic v3: Muse·Claude Code·Codex에서 쓰는 코드 기반 모션 영상 제작 오픈소스 스킬](../entries/2026-12.md#cinetic-v3-museclaude-codecodex에서-쓰는-코드-기반-모션-영상-제작-오픈소스-스킬) (2026-12-20): 스크립트·애니메이션·전환·배경음 박자를 코드로 구성해 1080p 60fps 제품 소개 영상을 뽑아 주는 무료 오픈소스 스킬이다.
+- [에이전트에게 '망상적' 목표를 주는 프롬프트 패턴(T3 Code 사례)](../entries/2026-12.md#에이전트에게-망상적-목표를-주는-프롬프트-패턴t3-code-사례) (2026-12-20): "코드를 절반 삭제해", "속도를 100배 높여"처럼 무모한 목표를 줘야 에이전트가 평소 피하던 대규모 재작성에 나서며, 이때 벤치마크·DB 복제본·시뮬레이터 같은 자가 검증 환경을 함께 줘야 한다.
+- [Claude Code Stop 훅으로 테스트·타입·린트 실패를 끝내기 전에 자동 수정시키기](../entries/2026-12.md#claude-code-stop-훅으로-테스트타입린트-실패를-끝내기-전에-자동-수정시키기) (2026-12-20): .claude/settings.json에 Stop 훅을 추가해 Claude가 작업을 마치려 할 때마다 빠른 테스트·타입 체크·린트를 돌리고, 실패하면 stderr로 오류를 출력하며 종료 코드 2를 돌려주게 한다.
+- [Claude Code로 앱을 실행해 사용자 여정을 E2E 검증하는 verify 스킬](../entries/2026-12.md#claude-code로-앱을-실행해-사용자-여정을-e2e-검증하는-verify-스킬) (2026-12-19): Claude Code가 앱을 직접 띄우고 사용자처럼 화면을 눌러 가며 처음부터 끝까지의 여정을 확인하게 할 수 있다.
 - [코딩 에이전트용 테스트 설계 5원칙(Testing for coding agents)](../entries/2026-12.md#코딩-에이전트용-테스트-설계-5원칙testing-for-coding-agents) (2026-12-18): 에이전트가 스스로 오류를 고치게 하려면 검증 루프를 붙여야 하며, 이를 위해 테스트는 수동 로그인이나 서비스 기동 없이 한 단계로 실행되고 통과·실패가 명확해야 한다.
 - [Claude Opus 5.5, Huawei GPU·로컬 모델 질문 시 Frontier AI 세이프가드 오탐으로 Opus 5 전환 사례](../entries/2026-12.md#claude-opus-55-huawei-gpu로컬-모델-질문-시-frontier-ai-세이프가드-오탐으로-opus-5-전환-사례) (2026-12-17): Huawei Atlas300i/350 GPU로 로컬 LLM을 구동하는 드라이버·하드웨어 구성 질문이 Anthropic의 'Frontier AI' 세이프가드에 걸려 대화가 Opus 5.5에서 Opus 5로 자동 다운그레이드된 사례가 보고됐다.
 - [Claude 데스크톱 앱 'Quick Write' 베타: 단축키로 모든 앱에서 음성 입력·초안 작성](../entries/2026-12.md#claude-데스크톱-앱-quick-write-베타-단축키로-모든-앱에서-음성-입력초안-작성) (2026-12-17): Claude 데스크톱 앱에 추가된 Quick Write를 켜면 PC의 거의 모든 앱에서 단축키를 누른 채 말로 타이핑하거나 Claude에게 답장 초안을 바로 부탁할 수 있다.

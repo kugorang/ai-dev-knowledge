@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 78개, 최신순 / 78 entries, newest first.
+항목 79개, 최신순 / 79 entries, newest first.
 
+- [Cinetic v3: Muse·Claude Code·Codex에서 쓰는 코드 기반 모션 영상 제작 오픈소스 스킬](../entries/2026-12.md#cinetic-v3-museclaude-codecodex에서-쓰는-코드-기반-모션-영상-제작-오픈소스-스킬) (2026-12-20): 스크립트·애니메이션·전환·배경음 박자를 코드로 구성해 1080p 60fps 제품 소개 영상을 뽑아 주는 무료 오픈소스 스킬이다.
 - [Firebase AI Logic SDK, Nano Banana 3 이미지 생성 지원](../entries/2026-12.md#firebase-ai-logic-sdk-nano-banana-3-이미지-생성-지원) (2026-12-17): Firebase AI Logic SDK가 Google의 이미지 생성 모델 Nano Banana 3를 공식 지원하기 시작했다.
 - [Grok Bot 1.12.1 업데이트: PR 라이브 카드·코드 줄바꿈·3D 뷰어 단면 코멘트 핀](../entries/2026-12.md#grok-bot-1121-업데이트-pr-라이브-카드코드-줄바꿈3d-뷰어-단면-코멘트-핀) (2026-12-17): Grok Bot 1.12.1이 배포되며 채팅에 붙여 넣은 풀 리퀘스트(PR) 링크가 실시간 상태 카드로 표시되고, 코드 블록에 줄바꿈(wrap lines) 토글이 추가되었다.
 - [Meta Muse Video 2·Muse Image 2 출시: Meta Model API와 Muse Code에서 에이전트로 영상·이미지 만들기](../entries/2026-12.md#meta-muse-video-2muse-image-2-출시-meta-model-api와-muse-code에서-에이전트로-영상이미지-만들기) (2026-12-17): Meta가 Muse Video 2와 Muse Image 2를 Meta Model API, Muse, Muse Code에 순차 배포한다.

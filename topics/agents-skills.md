@@ -6,8 +6,14 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 413개, 최신순 / 413 entries, newest first.
+항목 419개, 최신순 / 419 entries, newest first.
 
+- [Cinetic v3: Muse·Claude Code·Codex에서 쓰는 코드 기반 모션 영상 제작 오픈소스 스킬](../entries/2026-12.md#cinetic-v3-museclaude-codecodex에서-쓰는-코드-기반-모션-영상-제작-오픈소스-스킬) (2026-12-20): 스크립트·애니메이션·전환·배경음 박자를 코드로 구성해 1080p 60fps 제품 소개 영상을 뽑아 주는 무료 오픈소스 스킬이다.
+- [에이전트에게 '망상적' 목표를 주는 프롬프트 패턴(T3 Code 사례)](../entries/2026-12.md#에이전트에게-망상적-목표를-주는-프롬프트-패턴t3-code-사례) (2026-12-20): "코드를 절반 삭제해", "속도를 100배 높여"처럼 무모한 목표를 줘야 에이전트가 평소 피하던 대규모 재작성에 나서며, 이때 벤치마크·DB 복제본·시뮬레이터 같은 자가 검증 환경을 함께 줘야 한다.
+- [Claude Code Stop 훅으로 테스트·타입·린트 실패를 끝내기 전에 자동 수정시키기](../entries/2026-12.md#claude-code-stop-훅으로-테스트타입린트-실패를-끝내기-전에-자동-수정시키기) (2026-12-20): .claude/settings.json에 Stop 훅을 추가해 Claude가 작업을 마치려 할 때마다 빠른 테스트·타입 체크·린트를 돌리고, 실패하면 stderr로 오류를 출력하며 종료 코드 2를 돌려주게 한다.
+- [Meta Muse Glimmer 1.5: 로컬에서 도는 30B 에이전트·코딩 모델(Apache 2.0)](../entries/2026-12.md#meta-muse-glimmer-15-로컬에서-도는-30b-에이전트코딩-모델apache-20) (2026-12-19): Meta가 코딩과 에이전트 작업용 30B 밀집 멀티모달 모델의 가중치를 Apache 2.0으로 공개했다.
+- [Claude Code로 앱을 실행해 사용자 여정을 E2E 검증하는 verify 스킬](../entries/2026-12.md#claude-code로-앱을-실행해-사용자-여정을-e2e-검증하는-verify-스킬) (2026-12-19): Claude Code가 앱을 직접 띄우고 사용자처럼 화면을 눌러 가며 처음부터 끝까지의 여정을 확인하게 할 수 있다.
+- [Gemini + Google ADK로 PR 리뷰 에이전트 팀 만들기(오픈소스 템플릿)](../entries/2026-12.md#gemini--google-adk로-pr-리뷰-에이전트-팀-만들기오픈소스-템플릿) (2026-12-18): 주당 30개 이상 PR이 올라오는 저장소에서, PM 에이전트가 리뷰를 시작하고 엔지니어 에이전트가 PR마다 브랜치를 받아 설치·빌드·pytest·앱 실행까지 돌리는 팀 구조를 공개했다.
 - [코딩 에이전트용 테스트 설계 5원칙(Testing for coding agents)](../entries/2026-12.md#코딩-에이전트용-테스트-설계-5원칙testing-for-coding-agents) (2026-12-18): 에이전트가 스스로 오류를 고치게 하려면 검증 루프를 붙여야 하며, 이를 위해 테스트는 수동 로그인이나 서비스 기동 없이 한 단계로 실행되고 통과·실패가 명확해야 한다.
 - [Grok Bot 신규 커넥터 150개+ 추가 및 Google Workspace·Microsoft 365 원클릭 연동](../entries/2026-12.md#grok-bot-신규-커넥터-150개-추가-및-google-workspacemicrosoft-365-원클릭-연동) (2026-12-17): 이번 달 Grok Bot에 150개 이상의 새 커넥터가 추가되었고, Google Workspace와 Microsoft 365 계정 전체를 클릭 한 번으로 연결할 수 있게 됐다.
 - [Grok Build Android 앱 출시: 모바일에서 Cloud Agents 실행·작업 이어가기](../entries/2026-12.md#grok-build-android-앱-출시-모바일에서-cloud-agents-실행작업-이어가기) (2026-12-17): Android용 Grok Build 앱이 출시되어 외출 중에도 상시 실행 Cloud Agents를 새로 띄우거나 진행 중인 코딩 작업을 스마트폰에서 바로 이어갈 수 있다.
