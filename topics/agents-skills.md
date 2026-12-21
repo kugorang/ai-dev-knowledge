@@ -6,8 +6,10 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 423개, 최신순 / 423 entries, newest first.
+항목 425개, 최신순 / 425 entries, newest first.
 
+- [코딩 에이전트에 얼마나 맡길지는 테스트가 결정한다(Addy Osmani)](../entries/2026-12.md#코딩-에이전트에-얼마나-맡길지는-테스트가-결정한다addy-osmani) (2026-12-21): 명령 한 줄로 스스로 검증할 수 있게 해 두면 에이전트가 오류 메시지를 읽고 직접 고치므로 더 큰 작업도 맡길 수 있다는 글이다.
+- [코딩 에이전트 여러 개를 쓰는 오케스트레이션 패턴 5가지와 실전 프롬프트](../entries/2026-12.md#코딩-에이전트-여러-개를-쓰는-오케스트레이션-패턴-5가지와-실전-프롬프트) (2026-12-21): 코딩 에이전트를 여러 개 띄울 때는 작업을 독립적으로 쪼갤 수 있는지, 결과를 자동으로 검증할 수 있는지에 따라 방식을 골라야 한다는 글이다.
 - [Antigravity 원격 에이전트가 무료·Plus·Pro 체험 사용자에게도 열렸다](../entries/2026-12.md#antigravity-원격-에이전트가-무료pluspro-체험-사용자에게도-열렸다) (2026-12-21): 유료 Pro와 Ultra 사용자에게만 열려 있던 Antigravity의 원격 에이전트가 무료, Plus, Pro 체험 사용자에게도 풀렸다.
 - [에이전트를 고쳐 줄 때마다 "shift left"를 시키라는 한 줄 팁](../entries/2026-12.md#에이전트를-고쳐-줄-때마다-shift-left를-시키라는-한-줄-팁) (2026-12-21): Grok Bot 팀 엔지니어 @poteto가 에이전트의 실수를 바로잡을 때마다 에이전트에게 "shift left"하라고 말하라는 팁을 올렸다.
 - [SpannerCG: 코딩 에이전트의 파일 탐색 토큰을 줄이는 오픈소스 코드 그래프 MCP 도구(Google)](../entries/2026-12.md#spannercg-코딩-에이전트의-파일-탐색-토큰을-줄이는-오픈소스-코드-그래프-mcp-도구google) (2026-12-20): Google Cloud가 저장소의 심볼 정의·호출 경로·의존성을 Spanner 위의 그래프로 색인해 두고 MCP로 에이전트에게 정확한 코드 탐색과 영향 범위 분석을 제공하는 오픈소스 인덱서 SpannerCG를 공개했다.
