@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 116개, 최신순 / 116 entries, newest first.
+항목 117개, 최신순 / 117 entries, newest first.
 
+- [SpannerCG: 코딩 에이전트의 파일 탐색 토큰을 줄이는 오픈소스 코드 그래프 MCP 도구(Google)](../entries/2026-12.md#spannercg-코딩-에이전트의-파일-탐색-토큰을-줄이는-오픈소스-코드-그래프-mcp-도구google) (2026-12-20): Google Cloud가 저장소의 심볼 정의·호출 경로·의존성을 Spanner 위의 그래프로 색인해 두고 MCP로 에이전트에게 정확한 코드 탐색과 영향 범위 분석을 제공하는 오픈소스 인덱서 SpannerCG를 공개했다.
 - [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.
 - [Agent Plugins 1.1: 스킬·MCP 설정과 함께 배포하는 이식 가능한 훅(hooks.json)](../entries/2026-12.md#agent-plugins-11-스킬mcp-설정과-함께-배포하는-이식-가능한-훅hooksjson) (2026-12-17): Vercel이 여러 에이전트 클라이언트가 함께 쓰는 플러그인 포맷 Agent Plugins 1.1을 내놓으며 훅을 추가했다.
 - [MCP SuperAssistant: Gemini·AI Studio·ChatGPT 웹 채팅에서도 로컬 MCP 도구 쓰기](../entries/2026-12.md#mcp-superassistant-geminiai-studiochatgpt-웹-채팅에서도-로컬-mcp-도구-쓰기) (2026-12-17): 웹 버전 AI는 대화만 되고 로컬 도구를 부르지 못하는 문제를 MIT 오픈소스 브라우저 확장 MCP SuperAssistant로 푸는 방법이다.

@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 78개, 최신순 / 78 entries, newest first.
+항목 79개, 최신순 / 79 entries, newest first.
 
+- [Grok Bot 1.14.0: 다른 앱 작업 중에도 고정되는 포인트 앤 챗, @ 메뉴에서 앱 바로 연결](../entries/2026-12.md#grok-bot-1140-다른-앱-작업-중에도-고정되는-포인트-앤-챗--메뉴에서-앱-바로-연결) (2026-12-21): Grok Bot 1.14.0이 배포 중이다.
 - [Grok Bot 신규 커넥터 150개+ 추가 및 Google Workspace·Microsoft 365 원클릭 연동](../entries/2026-12.md#grok-bot-신규-커넥터-150개-추가-및-google-workspacemicrosoft-365-원클릭-연동) (2026-12-17): 이번 달 Grok Bot에 150개 이상의 새 커넥터가 추가되었고, Google Workspace와 Microsoft 365 계정 전체를 클릭 한 번으로 연결할 수 있게 됐다.
 - [Grok Build Android 앱 출시: 모바일에서 Cloud Agents 실행·작업 이어가기](../entries/2026-12.md#grok-build-android-앱-출시-모바일에서-cloud-agents-실행작업-이어가기) (2026-12-17): Android용 Grok Build 앱이 출시되어 외출 중에도 상시 실행 Cloud Agents를 새로 띄우거나 진행 중인 코딩 작업을 스마트폰에서 바로 이어갈 수 있다.
 - [Grok Bot을 오케스트레이터로 두고 로컬 Claude Code·Codex CLI를 호출하는 워크플로](../entries/2026-12.md#grok-bot을-오케스트레이터로-두고-로컬-claude-codecodex-cli를-호출하는-워크플로) (2026-12-17): Grok Bot에서 모델을 직접 바꿀 수 없더라도, Grok Bot을 지휘자(오케스트레이터)로 두고 로컬 머신에 설치된 Claude Code CLI와 Codex CLI를 호출하게 연결하면 여러 모델을 하나의 창구에서 쓸 수 있다.
