@@ -6,8 +6,13 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 191개, 최신순 / 191 entries, newest first.
+항목 196개, 최신순 / 196 entries, newest first.
 
+- [OpenAI Voyager의 GPT-Ada, Codex로 2주 만에 3D 게임 2종: 2D 그림→리그 3D 모델→동작→VFX·사운드 순서](../entries/2026-12.md#openai-voyager의-gpt-ada-codex로-2주-만에-3d-게임-2종-2d-그림리그-3d-모델동작vfx사운드-순서) (2026-12-22): OpenAI가 선별한 기업·연구기관에만 여는 Voyager 프로그램의 GPT-Ada 모델로, 소수 팀이 2주 동안 Unreal Engine·Unity·Blender에서 바로 편집되는 3D 월드와 에셋을 만들어 게임 두 편을 냈다는 사례다.
+- [skills.sh 인기 순위가 악성 스킬로 도배, Windows 인포스틸러 유포(JFrog 'LeaderboardCoup')](../entries/2026-12.md#skillssh-인기-순위가-악성-스킬로-도배-windows-인포스틸러-유포jfrog-leaderboardcoup) (2026-12-22): JFrog가 12월 21일 공개한 조사로, 에이전트 스킬 디렉터리 skills.sh의 'Hot' 인기 순위가 Windows 정보 탈취 악성코드를 내려받는 가짜 스킬로 채워졌다.
+- [출시 전에 Claude Code·Codex로 보안 구멍 14가지를 점검시키는 프롬프트](../entries/2026-12.md#출시-전에-claude-codecodex로-보안-구멍-14가지를-점검시키는-프롬프트) (2026-12-22): 바이브 코딩으로 만든 앱을 공개하기 전에 코딩 에이전트에게 14가지 취약점을 점검시키는 프롬프트다.
+- [OpenGame Game UI 데이터베이스: 게임 UI 참고 화면을 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-ui-데이터베이스-게임-ui-참고-화면을-mcp로-코딩-에이전트에-연결) (2026-12-21): OpenGame이 게임 UI 참고 자료 데이터베이스를 열었다.
+- [“속도 10배 낼 수 있다던데 못 찾겠다” 프롬프트로 코딩 에이전트에 성능 병목 찾기](../entries/2026-12.md#속도-10배-낼-수-있다던데-못-찾겠다-프롬프트로-코딩-에이전트에-성능-병목-찾기) (2026-12-21): 앱에 '친한 엔지니어가 10배 빨라질 여지가 있다던데 못 찾겠다'고 말하며 도움을 청하는 프롬프트가 성능 개선에 잘 먹힌다는 사례다.
 - [에이전트를 고쳐 줄 때마다 "shift left"를 시키라는 한 줄 팁](../entries/2026-12.md#에이전트를-고쳐-줄-때마다-shift-left를-시키라는-한-줄-팁) (2026-12-21): Grok Bot 팀 엔지니어 @poteto가 에이전트의 실수를 바로잡을 때마다 에이전트에게 "shift left"하라고 말하라는 팁을 올렸다.
 - [SpannerCG: 코딩 에이전트의 파일 탐색 토큰을 줄이는 오픈소스 코드 그래프 MCP 도구(Google)](../entries/2026-12.md#spannercg-코딩-에이전트의-파일-탐색-토큰을-줄이는-오픈소스-코드-그래프-mcp-도구google) (2026-12-20): Google Cloud가 저장소의 심볼 정의·호출 경로·의존성을 Spanner 위의 그래프로 색인해 두고 MCP로 에이전트에게 정확한 코드 탐색과 영향 범위 분석을 제공하는 오픈소스 인덱서 SpannerCG를 공개했다.
 - [토큰은 검증에 쓰라: TLA+·Lean·UI 테스트로 버그 잡는 에이전트 워크플로(AI Engineer 발표)](../entries/2026-12.md#토큰은-검증에-쓰라-tlaleanui-테스트로-버그-잡는-에이전트-워크플로ai-engineer-발표) (2026-12-20): AI Engineer 행사 발표에서 @poteto가 에이전트가 짠 코드의 버그를 TLA+·Lean 같은 형식 검증과 UI 테스트로 잡는 방법을 소개했다.

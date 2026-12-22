@@ -6,8 +6,10 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 78개, 최신순 / 78 entries, newest first.
+항목 80개, 최신순 / 80 entries, newest first.
 
+- [OpenAI Voyager의 GPT-Ada, Codex로 2주 만에 3D 게임 2종: 2D 그림→리그 3D 모델→동작→VFX·사운드 순서](../entries/2026-12.md#openai-voyager의-gpt-ada-codex로-2주-만에-3d-게임-2종-2d-그림리그-3d-모델동작vfx사운드-순서) (2026-12-22): OpenAI가 선별한 기업·연구기관에만 여는 Voyager 프로그램의 GPT-Ada 모델로, 소수 팀이 2주 동안 Unreal Engine·Unity·Blender에서 바로 편집되는 3D 월드와 에셋을 만들어 게임 두 편을 냈다는 사례다.
+- [OpenGame Game UI 데이터베이스: 게임 UI 참고 화면을 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-ui-데이터베이스-게임-ui-참고-화면을-mcp로-코딩-에이전트에-연결) (2026-12-21): OpenGame이 게임 UI 참고 자료 데이터베이스를 열었다.
 - [Firebase AI Logic SDK, Nano Banana 3 이미지 생성 지원](../entries/2026-12.md#firebase-ai-logic-sdk-nano-banana-3-이미지-생성-지원) (2026-12-17): Firebase AI Logic SDK가 Google의 이미지 생성 모델 Nano Banana 3를 공식 지원하기 시작했다.
 - [Meta Muse Video 2·Muse Image 2 출시: Meta Model API와 Muse Code에서 에이전트로 영상·이미지 만들기](../entries/2026-12.md#meta-muse-video-2muse-image-2-출시-meta-model-api와-muse-code에서-에이전트로-영상이미지-만들기) (2026-12-17): Meta가 Muse Video 2와 Muse Image 2를 Meta Model API, Muse, Muse Code에 순차 배포한다.
 - [GPT-6.3 Astra가 만든 Unity 3D 씬 뜯어보기: C# 프로시저럴 생성의 장점과 한계](../entries/2026-12.md#gpt-63-astra가-만든-unity-3d-씬-뜯어보기-c-프로시저럴-생성의-장점과-한계) (2026-12-17): Unity 개발자 keijiro가 콘셉트 보드를 주고 Codex(GPT-6.3 Astra)로 Unity 거리 씬을 만든 뒤 구조를 분석했다.

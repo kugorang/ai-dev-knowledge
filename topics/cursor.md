@@ -6,8 +6,9 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 92개, 최신순 / 92 entries, newest first.
+항목 93개, 최신순 / 93 entries, newest first.
 
+- [skills.sh 인기 순위가 악성 스킬로 도배, Windows 인포스틸러 유포(JFrog 'LeaderboardCoup')](../entries/2026-12.md#skillssh-인기-순위가-악성-스킬로-도배-windows-인포스틸러-유포jfrog-leaderboardcoup) (2026-12-22): JFrog가 12월 21일 공개한 조사로, 에이전트 스킬 디렉터리 skills.sh의 'Hot' 인기 순위가 Windows 정보 탈취 악성코드를 내려받는 가짜 스킬로 채워졌다.
 - [코딩 에이전트용 테스트 설계 5원칙(Testing for coding agents)](../entries/2026-12.md#코딩-에이전트용-테스트-설계-5원칙testing-for-coding-agents) (2026-12-18): 에이전트가 스스로 오류를 고치게 하려면 검증 루프를 붙여야 하며, 이를 위해 테스트는 수동 로그인이나 서비스 기동 없이 한 단계로 실행되고 통과·실패가 명확해야 한다.
 - [Unhobble Your Harness 스킬 팩(`/harness-audit`·`/prompt-audit`) 업데이트](../entries/2026-12.md#unhobble-your-harness-스킬-팩harness-auditprompt-audit-업데이트) (2026-12-17): Anthropic의 새 Claude Code 모범 사례를 반영해 모든 에이전트 하네스에서 지시 파일과 권한 설정을 점검하는 `/harness-audit`·`/prompt-audit` 스킬 팩이 업데이트됐다.
 - [에이전트 코딩 시대의 검증 루프는 e2e 테스트](../entries/2026-12.md#에이전트-코딩-시대의-검증-루프는-e2e-테스트) (2026-12-16): Gergely Orosz는 몇 년간 e2e 테스트에 꾸준히 투자해 온 팀들이 지금 에이전트 코딩에서 크게 앞서 나가고 있다고 짚었다.
