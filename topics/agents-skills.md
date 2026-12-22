@@ -6,8 +6,9 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 430개, 최신순 / 430 entries, newest first.
+항목 431개, 최신순 / 431 entries, newest first.
 
+- [Opus 5.6로 큰 일 맡기는 법: 전체 문제와 자가 검증 수단을 주고, 후속 프롬프트와 서브에이전트 리뷰를 쓴다](../entries/2026-12.md#opus-56로-큰-일-맡기는-법-전체-문제와-자가-검증-수단을-주고-후속-프롬프트와-서브에이전트-리뷰를-쓴다) (2026-12-22): Anthropic이 Opus 5.5와 5.6에 같은 프롬프트를 넣어 비교한 가이드를 냈다.
 - [Google Antigravity 모바일 앱 출시: 폰에서 원격 에이전트 실행·감독, 데스크톱 원격 제어](../entries/2026-12.md#google-antigravity-모바일-앱-출시-폰에서-원격-에이전트-실행감독-데스크톱-원격-제어) (2026-12-22): Antigravity가 Android와 iOS 네이티브 앱으로 나왔다.
 - [skills.sh 인기 순위가 악성 스킬로 도배, Windows 인포스틸러 유포(JFrog 'LeaderboardCoup')](../entries/2026-12.md#skillssh-인기-순위가-악성-스킬로-도배-windows-인포스틸러-유포jfrog-leaderboardcoup) (2026-12-22): JFrog가 12월 21일 공개한 조사로, 에이전트 스킬 디렉터리 skills.sh의 'Hot' 인기 순위가 Windows 정보 탈취 악성코드를 내려받는 가짜 스킬로 채워졌다.
 - [출시 전에 Claude Code·Codex로 보안 구멍 14가지를 점검시키는 프롬프트](../entries/2026-12.md#출시-전에-claude-codecodex로-보안-구멍-14가지를-점검시키는-프롬프트) (2026-12-22): 바이브 코딩으로 만든 앱을 공개하기 전에 코딩 에이전트에게 14가지 취약점을 점검시키는 프롬프트다.

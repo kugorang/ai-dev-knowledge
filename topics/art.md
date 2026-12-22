@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 82개, 최신순 / 82 entries, newest first.
+항목 83개, 최신순 / 83 entries, newest first.
 
+- [Claude 3D Builds 베타 공개: Pro·Max·Ultra에서 Opus 5.6·Sonnet 5.6로 3D 제작](../entries/2026-12.md#claude-3d-builds-베타-공개-promaxultra에서-opus-56sonnet-56로-3d-제작) (2026-12-22): Anthropic이 Claude 3D Builds를 Pro, Max, Ultra 요금제에 베타로 열었다.
 - [Claude Opus 5.6·Sonnet 5.6 출시: 가격 동결, 연말 사용량 한도 최대 2배](../entries/2026-12.md#claude-opus-56sonnet-56-출시-가격-동결-연말-사용량-한도-최대-2배) (2026-12-22): Anthropic이 Opus 5.6과 Sonnet 5.6을 냈다.
 - [OpenAI Voyager의 GPT-Ada, Codex로 2주 만에 3D 게임 2종: 2D 그림→리그 3D 모델→동작→VFX·사운드 순서](../entries/2026-12.md#openai-voyager의-gpt-ada-codex로-2주-만에-3d-게임-2종-2d-그림리그-3d-모델동작vfx사운드-순서) (2026-12-22): OpenAI가 선별한 기업·연구기관에만 여는 Voyager 프로그램의 GPT-Ada 모델로, 소수 팀이 2주 동안 Unreal Engine·Unity·Blender에서 바로 편집되는 3D 월드와 에셋을 만들어 게임 두 편을 냈다는 사례다.
 - [OpenGame Game UI 데이터베이스: 게임 UI 참고 화면을 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-ui-데이터베이스-게임-ui-참고-화면을-mcp로-코딩-에이전트에-연결) (2026-12-21): OpenGame이 게임 UI 참고 자료 데이터베이스를 열었다.
