@@ -6,8 +6,14 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 304개, 최신순 / 304 entries, newest first.
+항목 310개, 최신순 / 310 entries, newest first.
 
+- [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.
+- [Opus 5.6 디자인을 반복 개선시키는 100라운드 커밋 루프 프롬프트](../entries/2026-12.md#opus-56-디자인을-반복-개선시키는-100라운드-커밋-루프-프롬프트) (2026-12-23): Opus 5.6은 기본적으로 한 번 수정하고 끝내는 경향이 있어, "비주얼을 더 낫게 만들되 최대 100라운드까지 매번 커밋하고, 더 나은 버전이 나올 때까지 최고 버전을 유지하며, 맴돌면 멈추고 원본이 이겨도 된다"는 루프 프롬프트를 주면 품질이 계속 올라간다.
+- [Claude Opus 5.6 상업용·API 기본 데이터 보관 정책 변경(소비자 요금제·Claude Code는 변동 없음)](../entries/2026-12.md#claude-opus-56-상업용api-기본-데이터-보관-정책-변경소비자-요금제claude-code는-변동-없음) (2026-12-22): Anthropic이 다중 세션 공격 탐지를 이유로 Opus 5.6의 비즈니스·API 기본 데이터 보관 정책을 안내했으며, Zero Data Retention(ZDR)은 Anthropic 또는 파트너 클라우드와 계약 관계가 있는 엔터프라이즈 고객에게 제공된다.
+- [Opus 5.6로 3D 에셋을 뽑을 때 브리프·레퍼런스·자가 렌더 검증을 붙이는 프롬프트 패턴(20종)](../entries/2026-12.md#opus-56로-3d-에셋을-뽑을-때-브리프레퍼런스자가-렌더-검증을-붙이는-프롬프트-패턴20종) (2026-12-22): Opus 5.6에 이미지 생성 모델처럼 단순 프롬프트를 넣으면 플라스틱 같은 3D 결과물이 나오기 쉬우므로, 작업 브리프·레퍼런스와 함께 렌더 결과를 스스로 다시 확인하는 검증 단계를 넣어야 한다.
+- [Claude Code 2.1.354 업데이트 시 Opus·Sonnet 5.6 effort가 medium으로 초기화되는 문제와 서브에이전트별 설정법](../entries/2026-12.md#claude-code-21354-업데이트-시-opussonnet-56-effort가-medium으로-초기화되는-문제와-서브에이전트별-설정법) (2026-12-22): Claude Code 2.1.354로 Opus 5.6·Sonnet 5.6에 올라가면 기존 effort 설정이 이어지지 않고 기본 `medium`으로 시작하며, 사용자 설정의 최상위 `effortLevel`은 5.6에서 무시되고 셸 환경 변수 `CLAUDE_CODE_EFFORT_LEVEL`이 모든 설정을 덮어쓴다.
+- [Opus 5.6·Sonnet 5.6 전환 직후 Claude Code에서 바로 점검할 10가지](../entries/2026-12.md#opus-56sonnet-56-전환-직후-claude-code에서-바로-점검할-10가지) (2026-12-22): Claude Code를 최신 버전으로 올린 뒤 Opus 5.6에서 `/doctor prompt-audit`을 실행해 기존 `CLAUDE.md`와 스킬의 낡은 규칙을 정리하고, KST 12월 25일 16:59까지 쓸 수 있는 한도 리셋 1회권과 1월 4일 09:00까지 적용되는 사용량 2배 프로모션(구독 한정)을 챙기라고 권한다.
 - [Opus 5.6·Sonnet 5.6 API: 생각 요약이 스트리밍 대신 블록이 끝날 때 한꺼번에 도착](../entries/2026-12.md#opus-56sonnet-56-api-생각-요약이-스트리밍-대신-블록이-끝날-때-한꺼번에-도착) (2026-12-22): Opus 5.6과 Sonnet 5.6로 API 앱을 만들 때 생각(thinking) 요약은 이제 스트리밍되지 않고 각 생각 블록이 끝난 시점에 한 번에 온다.
 - [Claude 3D Builds 베타 공개: Pro·Max·Ultra에서 Opus 5.6·Sonnet 5.6로 3D 제작](../entries/2026-12.md#claude-3d-builds-베타-공개-promaxultra에서-opus-56sonnet-56로-3d-제작) (2026-12-22): Anthropic이 Claude 3D Builds를 Pro, Max, Ultra 요금제에 베타로 열었다.
 - [Claude 아티팩트가 카메라를 쓸 수 있게 됨: 몸으로 하는 스노보드 게임 예시](../entries/2026-12.md#claude-아티팩트가-카메라를-쓸-수-있게-됨-몸으로-하는-스노보드-게임-예시) (2026-12-22): Claude 아티팩트가 이제 사용자의 카메라에 접근할 수 있어, 웹캠으로 몸 움직임을 읽어 조작하는 게임 같은 인터랙티브 결과물을 아티팩트 안에서 바로 만들 수 있다.

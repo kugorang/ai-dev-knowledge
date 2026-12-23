@@ -6,8 +6,9 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 83개, 최신순 / 83 entries, newest first.
+항목 84개, 최신순 / 84 entries, newest first.
 
+- [Opus 5.6로 3D 에셋을 뽑을 때 브리프·레퍼런스·자가 렌더 검증을 붙이는 프롬프트 패턴(20종)](../entries/2026-12.md#opus-56로-3d-에셋을-뽑을-때-브리프레퍼런스자가-렌더-검증을-붙이는-프롬프트-패턴20종) (2026-12-22): Opus 5.6에 이미지 생성 모델처럼 단순 프롬프트를 넣으면 플라스틱 같은 3D 결과물이 나오기 쉬우므로, 작업 브리프·레퍼런스와 함께 렌더 결과를 스스로 다시 확인하는 검증 단계를 넣어야 한다.
 - [Claude 3D Builds 베타 공개: Pro·Max·Ultra에서 Opus 5.6·Sonnet 5.6로 3D 제작](../entries/2026-12.md#claude-3d-builds-베타-공개-promaxultra에서-opus-56sonnet-56로-3d-제작) (2026-12-22): Anthropic이 Claude 3D Builds를 Pro, Max, Ultra 요금제에 베타로 열었다.
 - [Claude 아티팩트가 카메라를 쓸 수 있게 됨: 몸으로 하는 스노보드 게임 예시](../entries/2026-12.md#claude-아티팩트가-카메라를-쓸-수-있게-됨-몸으로-하는-스노보드-게임-예시) (2026-12-22): Claude 아티팩트가 이제 사용자의 카메라에 접근할 수 있어, 웹캠으로 몸 움직임을 읽어 조작하는 게임 같은 인터랙티브 결과물을 아티팩트 안에서 바로 만들 수 있다.
 - [Opus 5.6로 큰 일 맡기는 법: 전체 문제와 자가 검증 수단을 주고, 후속 프롬프트와 서브에이전트 리뷰를 쓴다](../entries/2026-12.md#opus-56로-큰-일-맡기는-법-전체-문제와-자가-검증-수단을-주고-후속-프롬프트와-서브에이전트-리뷰를-쓴다) (2026-12-22): Anthropic이 Opus 5.5와 5.6에 같은 프롬프트를 넣어 비교한 가이드를 냈다.

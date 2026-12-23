@@ -6,8 +6,10 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 46개, 최신순 / 46 entries, newest first.
+항목 48개, 최신순 / 48 entries, newest first.
 
+- [OpenAI, 취약점 탐지·패치·레드팀 특화 모델 GPT-6.2 Cyber 공개 및 Daybreak Blue 알파 확대](../entries/2026-12.md#openai-취약점-탐지패치레드팀-특화-모델-gpt-62-cyber-공개-및-daybreak-blue-알파-확대) (2026-12-22): OpenAI가 보안 취약점 탐지, 패치 작성, 배포 전 수정본 레드팀 검증에 특화한 `GPT-6.2 Cyber` 모델을 공개했다.
+- [OpenAI API GPT-6.3 Astra Fast 모드 출력 속도 48% 향상(183 tokens/s)](../entries/2026-12.md#openai-api-gpt-63-astra-fast-모드-출력-속도-48-향상183-tokenss) (2026-12-22): OpenAI API의 GPT-6.3 Astra Fast 모드 중앙값 출력 속도가 Vercel AI Gateway 실트래픽 기준으로 12월 16일 124 tokens/s에서 12월 18일 183 tokens/s로 48% 빨라졌다.
 - [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.
 - [ChatGPT·Codex용 Exa 에이전트 웹 검색 플러그인 공개](../entries/2026-12.md#chatgptcodex용-exa-에이전트-웹-검색-플러그인-공개) (2026-12-17): Exa AI Labs 플러그인이 출시되어 ChatGPT와 Codex에서 에이전트형 웹 검색 기능을 바로 연동해 쓸 수 있게 됐다.
 - [Obsidian 공식 AI 커넥터 공개: ChatGPT·Claude 플러그인과 오픈소스 스킬 7종](../entries/2026-12.md#obsidian-공식-ai-커넥터-공개-chatgptclaude-플러그인과-오픈소스-스킬-7종) (2026-12-17): Obsidian이 앱 내부에 AI를 끼워 넣는 대신 ChatGPT·Claude 공식 플러그인과 에이전트용 오픈소스 스킬 7종을 공개해, AI가 위키 링크·임베드·콜아웃·속성·Bases·Canvas 등 볼트 형식을 그대로 유지하며 문서를 읽고 정리할 수 있게 했다.

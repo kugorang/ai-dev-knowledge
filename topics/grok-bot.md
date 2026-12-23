@@ -8,8 +8,10 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 79개, 최신순 / 79 entries, newest first.
+항목 81개, 최신순 / 81 entries, newest first.
 
+- [Grok Bot iMessage 연동 출시: 1:1 대화 및 그룹 채팅 참여 지원](../entries/2026-12.md#grok-bot-imessage-연동-출시-11-대화-및-그룹-채팅-참여-지원) (2026-12-23): Grok Bot을 iMessage에서 바로 사용할 수 있게 되어, 봇에게 직접 문자를 보내거나 친구들과의 그룹 채팅에 초대해 함께 작업할 수 있다.
+- [Grok Bot Slack 팀원 모드 업데이트: 담당자 태그·부재 확인·후속 팔로업 지원](../entries/2026-12.md#grok-bot-slack-팀원-모드-업데이트-담당자-태그부재-확인후속-팔로업-지원) (2026-12-22): Slack에서 Grok Bot이 팀원처럼 동작하도록 업데이트되어, `@Bot`으로 작업을 넘기면 적절한 담당자를 태그하고 부재중 상태를 확인하며 응답이 없을 때 후속 팔로업까지 자동으로 챙긴다.
 - [Grok Bot 1.14.0: 다른 앱 작업 중에도 고정되는 포인트 앤 챗, @ 메뉴에서 앱 바로 연결](../entries/2026-12.md#grok-bot-1140-다른-앱-작업-중에도-고정되는-포인트-앤-챗--메뉴에서-앱-바로-연결) (2026-12-21): Grok Bot 1.14.0이 배포 중이다.
 - [Grok Bot 신규 커넥터 150개+ 추가 및 Google Workspace·Microsoft 365 원클릭 연동](../entries/2026-12.md#grok-bot-신규-커넥터-150개-추가-및-google-workspacemicrosoft-365-원클릭-연동) (2026-12-17): 이번 달 Grok Bot에 150개 이상의 새 커넥터가 추가되었고, Google Workspace와 Microsoft 365 계정 전체를 클릭 한 번으로 연결할 수 있게 됐다.
 - [Grok Build Android 앱 출시: 모바일에서 Cloud Agents 실행·작업 이어가기](../entries/2026-12.md#grok-build-android-앱-출시-모바일에서-cloud-agents-실행작업-이어가기) (2026-12-17): Android용 Grok Build 앱이 출시되어 외출 중에도 상시 실행 Cloud Agents를 새로 띄우거나 진행 중인 코딩 작업을 스마트폰에서 바로 이어갈 수 있다.

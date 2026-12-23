@@ -6,8 +6,11 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 118개, 최신순 / 118 entries, newest first.
+항목 121개, 최신순 / 121 entries, newest first.
 
+- [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.
+- [jcode: Rust로 만든 초경량 멀티 에이전트 코딩 하네스(19ms 시작, 10세션 62MB)](../entries/2026-12.md#jcode-rust로-만든-초경량-멀티-에이전트-코딩-하네스19ms-시작-10세션-62mb) (2026-12-22): Rust 기반 오픈소스 멀티 에이전트 코딩 하네스 `jcode`는 첫 입력 대기 시간 19.1ms, 10개 동시 세션 총 메모리 약 62MB로 가볍게 돌아가며 같은 저장소에서 여러 에이전트를 띄울 때 파일 충돌을 막아 준다.
+- [Google Antigravity 실전 슬래시 명령어·단축키 치트시트(/swarm, /boost, /browser 등)](../entries/2026-12.md#google-antigravity-실전-슬래시-명령어단축키-치트시트swarm-boost-browser-등) (2026-12-22): Antigravity에서 병렬 에이전트 작업을 돌리는 `/swarm`, 다단계 게이트 검증 파이프라인 `/teamwork`, 경합 조건·데드락을 적대적으로 추적하는 `/boost`, QA용 팬아웃 스크립트를 생성하는 `/run-workflow` 등 핵심 명령어를 정리했다.
 - [OpenGame Game UI 데이터베이스: 게임 UI 참고 화면을 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-ui-데이터베이스-게임-ui-참고-화면을-mcp로-코딩-에이전트에-연결) (2026-12-21): OpenGame이 게임 UI 참고 자료 데이터베이스를 열었다.
 - [SpannerCG: 코딩 에이전트의 파일 탐색 토큰을 줄이는 오픈소스 코드 그래프 MCP 도구(Google)](../entries/2026-12.md#spannercg-코딩-에이전트의-파일-탐색-토큰을-줄이는-오픈소스-코드-그래프-mcp-도구google) (2026-12-20): Google Cloud가 저장소의 심볼 정의·호출 경로·의존성을 Spanner 위의 그래프로 색인해 두고 MCP로 에이전트에게 정확한 코드 탐색과 영향 범위 분석을 제공하는 오픈소스 인덱서 SpannerCG를 공개했다.
 - [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.

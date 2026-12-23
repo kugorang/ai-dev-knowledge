@@ -6,8 +6,11 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 196개, 최신순 / 196 entries, newest first.
+항목 199개, 최신순 / 199 entries, newest first.
 
+- [OpenAI API GPT-6.3 Astra Fast 모드 출력 속도 48% 향상(183 tokens/s)](../entries/2026-12.md#openai-api-gpt-63-astra-fast-모드-출력-속도-48-향상183-tokenss) (2026-12-22): OpenAI API의 GPT-6.3 Astra Fast 모드 중앙값 출력 속도가 Vercel AI Gateway 실트래픽 기준으로 12월 16일 124 tokens/s에서 12월 18일 183 tokens/s로 48% 빨라졌다.
+- [Codex에서 GPT-6.3 Astra로 영속 모드 3D 씬 제작·UI 다듬기·오디오·영상 이해 활용하기](../entries/2026-12.md#codex에서-gpt-63-astra로-영속-모드-3d-씬-제작ui-다듬기오디오영상-이해-활용하기) (2026-12-22): OpenAI 개발자 계정이 Codex에서 GPT-6.3 Astra를 활용해 소프트웨어 품질·성능을 개선하고, 영속(persistent) 모드로 인터랙티브 3D 씬과 완성도 높은 UI를 만드는 데모 워크플로를 공개했다.
+- [jcode: Rust로 만든 초경량 멀티 에이전트 코딩 하네스(19ms 시작, 10세션 62MB)](../entries/2026-12.md#jcode-rust로-만든-초경량-멀티-에이전트-코딩-하네스19ms-시작-10세션-62mb) (2026-12-22): Rust 기반 오픈소스 멀티 에이전트 코딩 하네스 `jcode`는 첫 입력 대기 시간 19.1ms, 10개 동시 세션 총 메모리 약 62MB로 가볍게 돌아가며 같은 저장소에서 여러 에이전트를 띄울 때 파일 충돌을 막아 준다.
 - [OpenAI Voyager의 GPT-Ada, Codex로 2주 만에 3D 게임 2종: 2D 그림→리그 3D 모델→동작→VFX·사운드 순서](../entries/2026-12.md#openai-voyager의-gpt-ada-codex로-2주-만에-3d-게임-2종-2d-그림리그-3d-모델동작vfx사운드-순서) (2026-12-22): OpenAI가 선별한 기업·연구기관에만 여는 Voyager 프로그램의 GPT-Ada 모델로, 소수 팀이 2주 동안 Unreal Engine·Unity·Blender에서 바로 편집되는 3D 월드와 에셋을 만들어 게임 두 편을 냈다는 사례다.
 - [skills.sh 인기 순위가 악성 스킬로 도배, Windows 인포스틸러 유포(JFrog 'LeaderboardCoup')](../entries/2026-12.md#skillssh-인기-순위가-악성-스킬로-도배-windows-인포스틸러-유포jfrog-leaderboardcoup) (2026-12-22): JFrog가 12월 21일 공개한 조사로, 에이전트 스킬 디렉터리 skills.sh의 'Hot' 인기 순위가 Windows 정보 탈취 악성코드를 내려받는 가짜 스킬로 채워졌다.
 - [출시 전에 Claude Code·Codex로 보안 구멍 14가지를 점검시키는 프롬프트](../entries/2026-12.md#출시-전에-claude-codecodex로-보안-구멍-14가지를-점검시키는-프롬프트) (2026-12-22): 바이브 코딩으로 만든 앱을 공개하기 전에 코딩 에이전트에게 14가지 취약점을 점검시키는 프롬프트다.

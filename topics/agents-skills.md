@@ -6,8 +6,13 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 431개, 최신순 / 431 entries, newest first.
+항목 436개, 최신순 / 436 entries, newest first.
 
+- [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.
+- [Claude Code 2.1.354 업데이트 시 Opus·Sonnet 5.6 effort가 medium으로 초기화되는 문제와 서브에이전트별 설정법](../entries/2026-12.md#claude-code-21354-업데이트-시-opussonnet-56-effort가-medium으로-초기화되는-문제와-서브에이전트별-설정법) (2026-12-22): Claude Code 2.1.354로 Opus 5.6·Sonnet 5.6에 올라가면 기존 effort 설정이 이어지지 않고 기본 `medium`으로 시작하며, 사용자 설정의 최상위 `effortLevel`은 5.6에서 무시되고 셸 환경 변수 `CLAUDE_CODE_EFFORT_LEVEL`이 모든 설정을 덮어쓴다.
+- [jcode: Rust로 만든 초경량 멀티 에이전트 코딩 하네스(19ms 시작, 10세션 62MB)](../entries/2026-12.md#jcode-rust로-만든-초경량-멀티-에이전트-코딩-하네스19ms-시작-10세션-62mb) (2026-12-22): Rust 기반 오픈소스 멀티 에이전트 코딩 하네스 `jcode`는 첫 입력 대기 시간 19.1ms, 10개 동시 세션 총 메모리 약 62MB로 가볍게 돌아가며 같은 저장소에서 여러 에이전트를 띄울 때 파일 충돌을 막아 준다.
+- [Opus 5.6·Sonnet 5.6 전환 직후 Claude Code에서 바로 점검할 10가지](../entries/2026-12.md#opus-56sonnet-56-전환-직후-claude-code에서-바로-점검할-10가지) (2026-12-22): Claude Code를 최신 버전으로 올린 뒤 Opus 5.6에서 `/doctor prompt-audit`을 실행해 기존 `CLAUDE.md`와 스킬의 낡은 규칙을 정리하고, KST 12월 25일 16:59까지 쓸 수 있는 한도 리셋 1회권과 1월 4일 09:00까지 적용되는 사용량 2배 프로모션(구독 한정)을 챙기라고 권한다.
+- [Google Antigravity 실전 슬래시 명령어·단축키 치트시트(/swarm, /boost, /browser 등)](../entries/2026-12.md#google-antigravity-실전-슬래시-명령어단축키-치트시트swarm-boost-browser-등) (2026-12-22): Antigravity에서 병렬 에이전트 작업을 돌리는 `/swarm`, 다단계 게이트 검증 파이프라인 `/teamwork`, 경합 조건·데드락을 적대적으로 추적하는 `/boost`, QA용 팬아웃 스크립트를 생성하는 `/run-workflow` 등 핵심 명령어를 정리했다.
 - [Opus 5.6로 큰 일 맡기는 법: 전체 문제와 자가 검증 수단을 주고, 후속 프롬프트와 서브에이전트 리뷰를 쓴다](../entries/2026-12.md#opus-56로-큰-일-맡기는-법-전체-문제와-자가-검증-수단을-주고-후속-프롬프트와-서브에이전트-리뷰를-쓴다) (2026-12-22): Anthropic이 Opus 5.5와 5.6에 같은 프롬프트를 넣어 비교한 가이드를 냈다.
 - [Google Antigravity 모바일 앱 출시: 폰에서 원격 에이전트 실행·감독, 데스크톱 원격 제어](../entries/2026-12.md#google-antigravity-모바일-앱-출시-폰에서-원격-에이전트-실행감독-데스크톱-원격-제어) (2026-12-22): Antigravity가 Android와 iOS 네이티브 앱으로 나왔다.
 - [skills.sh 인기 순위가 악성 스킬로 도배, Windows 인포스틸러 유포(JFrog 'LeaderboardCoup')](../entries/2026-12.md#skillssh-인기-순위가-악성-스킬로-도배-windows-인포스틸러-유포jfrog-leaderboardcoup) (2026-12-22): JFrog가 12월 21일 공개한 조사로, 에이전트 스킬 디렉터리 skills.sh의 'Hot' 인기 순위가 Windows 정보 탈취 악성코드를 내려받는 가짜 스킬로 채워졌다.
