@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 81개, 최신순 / 81 entries, newest first.
+항목 82개, 최신순 / 82 entries, newest first.
 
+- [Grok Bot, 1월 4일까지 전체 사용자 주간 사용량 한도 2배 확대](../entries/2026-12.md#grok-bot-1월-4일까지-전체-사용자-주간-사용량-한도-2배-확대) (2026-12-23): Grok Bot이 연말 기간을 맞아 2027년 1월 4일까지 모든 사용자의 주간 사용량 한도를 2배로 확대했습니다.
 - [Grok Bot iMessage 연동 출시: 1:1 대화 및 그룹 채팅 참여 지원](../entries/2026-12.md#grok-bot-imessage-연동-출시-11-대화-및-그룹-채팅-참여-지원) (2026-12-23): Grok Bot을 iMessage에서 바로 사용할 수 있게 되어, 봇에게 직접 문자를 보내거나 친구들과의 그룹 채팅에 초대해 함께 작업할 수 있다.
 - [Grok Bot Slack 팀원 모드 업데이트: 담당자 태그·부재 확인·후속 팔로업 지원](../entries/2026-12.md#grok-bot-slack-팀원-모드-업데이트-담당자-태그부재-확인후속-팔로업-지원) (2026-12-22): Slack에서 Grok Bot이 팀원처럼 동작하도록 업데이트되어, `@Bot`으로 작업을 넘기면 적절한 담당자를 태그하고 부재중 상태를 확인하며 응답이 없을 때 후속 팔로업까지 자동으로 챙긴다.
 - [Grok Bot 1.14.0: 다른 앱 작업 중에도 고정되는 포인트 앤 챗, @ 메뉴에서 앱 바로 연결](../entries/2026-12.md#grok-bot-1140-다른-앱-작업-중에도-고정되는-포인트-앤-챗--메뉴에서-앱-바로-연결) (2026-12-21): Grok Bot 1.14.0이 배포 중이다.

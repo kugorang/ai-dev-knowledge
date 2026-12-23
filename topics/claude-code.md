@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 310개, 최신순 / 310 entries, newest first.
+항목 312개, 최신순 / 312 entries, newest first.
 
+- [unrefuse: Claude Code에서 모델 거절 발생 시 다른 모델로 자동 전환하는 오픈소스 플러그인](../entries/2026-12.md#unrefuse-claude-code에서-모델-거절-발생-시-다른-모델로-자동-전환하는-오픈소스-플러그인) (2026-12-23): Claude Code·pi·OpenCode에서 모델이 안전 분류기 등으로 요청을 거절했을 때 다른 모델로 자동 재시도해 주는 오픈소스 플러그인입니다.
+- [Opus 5.6로 3D·모션 애니메이션을 만들 때 참고시킬 오픈소스 라이브러리 12선(3단계 구성)](../entries/2026-12.md#opus-56로-3d모션-애니메이션을-만들-때-참고시킬-오픈소스-라이브러리-12선3단계-구성) (2026-12-23): Claude Opus 5.6로 시네마틱 3D·모션 그래픽을 만들 때 구성(Remotion·Motion Canvas·Manim·Theatre.js)·애니메이션(GSAP·Motion·anime.js·lottie-web)·렌더링(Three.js·React Three Fiber·PixiJS·Rive) 3단계의 오픈소스 저장소 12개를 프롬프트 컨텍스트로 함께 넘기는 방법입니다.
 - [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.
 - [Opus 5.6 디자인을 반복 개선시키는 100라운드 커밋 루프 프롬프트](../entries/2026-12.md#opus-56-디자인을-반복-개선시키는-100라운드-커밋-루프-프롬프트) (2026-12-23): Opus 5.6은 기본적으로 한 번 수정하고 끝내는 경향이 있어, "비주얼을 더 낫게 만들되 최대 100라운드까지 매번 커밋하고, 더 나은 버전이 나올 때까지 최고 버전을 유지하며, 맴돌면 멈추고 원본이 이겨도 된다"는 루프 프롬프트를 주면 품질이 계속 올라간다.
 - [Claude Opus 5.6 상업용·API 기본 데이터 보관 정책 변경(소비자 요금제·Claude Code는 변동 없음)](../entries/2026-12.md#claude-opus-56-상업용api-기본-데이터-보관-정책-변경소비자-요금제claude-code는-변동-없음) (2026-12-22): Anthropic이 다중 세션 공격 탐지를 이유로 Opus 5.6의 비즈니스·API 기본 데이터 보관 정책을 안내했으며, Zero Data Retention(ZDR)은 Anthropic 또는 파트너 클라우드와 계약 관계가 있는 엔터프라이즈 고객에게 제공된다.

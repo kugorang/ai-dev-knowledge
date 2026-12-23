@@ -6,8 +6,10 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 436개, 최신순 / 436 entries, newest first.
+항목 438개, 최신순 / 438 entries, newest first.
 
+- [Grok Bot, 1월 4일까지 전체 사용자 주간 사용량 한도 2배 확대](../entries/2026-12.md#grok-bot-1월-4일까지-전체-사용자-주간-사용량-한도-2배-확대) (2026-12-23): Grok Bot이 연말 기간을 맞아 2027년 1월 4일까지 모든 사용자의 주간 사용량 한도를 2배로 확대했습니다.
+- [Excaliflow: Gemini Live 음성 명령으로 다이어그램 작성·설명·영상 변환까지 하는 오픈소스 앱](../entries/2026-12.md#excaliflow-gemini-live-음성-명령으로-다이어그램-작성설명영상-변환까지-하는-오픈소스-앱) (2026-12-23): Google Antigravity와 Gemini 4 Neon으로 제작된 오픈소스 앱 Excaliflow가 Gemini Live 기반 완전 음성 제어를 지원합니다.
 - [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.
 - [Claude Code 2.1.354 업데이트 시 Opus·Sonnet 5.6 effort가 medium으로 초기화되는 문제와 서브에이전트별 설정법](../entries/2026-12.md#claude-code-21354-업데이트-시-opussonnet-56-effort가-medium으로-초기화되는-문제와-서브에이전트별-설정법) (2026-12-22): Claude Code 2.1.354로 Opus 5.6·Sonnet 5.6에 올라가면 기존 effort 설정이 이어지지 않고 기본 `medium`으로 시작하며, 사용자 설정의 최상위 `effortLevel`은 5.6에서 무시되고 셸 환경 변수 `CLAUDE_CODE_EFFORT_LEVEL`이 모든 설정을 덮어쓴다.
 - [jcode: Rust로 만든 초경량 멀티 에이전트 코딩 하네스(19ms 시작, 10세션 62MB)](../entries/2026-12.md#jcode-rust로-만든-초경량-멀티-에이전트-코딩-하네스19ms-시작-10세션-62mb) (2026-12-22): Rust 기반 오픈소스 멀티 에이전트 코딩 하네스 `jcode`는 첫 입력 대기 시간 19.1ms, 10개 동시 세션 총 메모리 약 62MB로 가볍게 돌아가며 같은 저장소에서 여러 에이전트를 띄울 때 파일 충돌을 막아 준다.
