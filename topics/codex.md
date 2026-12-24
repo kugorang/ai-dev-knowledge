@@ -6,8 +6,9 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 199개, 최신순 / 199 entries, newest first.
+항목 200개, 최신순 / 200 entries, newest first.
 
+- [OpenAI Agents API 베타, CI 진단·코드 리뷰·보안 리뷰용 사전 구축 에이전트 3종 추가](../entries/2026-12.md#openai-agents-api-베타-ci-진단코드-리뷰보안-리뷰용-사전-구축-에이전트-3종-추가) (2026-12-24): OpenAI가 사내 엔지니어들이 PR 리뷰와 불안정한 테스트(flaky test) 추적에 쓰던 내부 에이전트 경험을 바탕으로, Agents API 베타에 커스터마이징 가능한 사전 구축 에이전트 3종을 공개했습니다.
 - [OpenAI API GPT-6.3 Astra Fast 모드 출력 속도 48% 향상(183 tokens/s)](../entries/2026-12.md#openai-api-gpt-63-astra-fast-모드-출력-속도-48-향상183-tokenss) (2026-12-22): OpenAI API의 GPT-6.3 Astra Fast 모드 중앙값 출력 속도가 Vercel AI Gateway 실트래픽 기준으로 12월 16일 124 tokens/s에서 12월 18일 183 tokens/s로 48% 빨라졌다.
 - [Codex에서 GPT-6.3 Astra로 영속 모드 3D 씬 제작·UI 다듬기·오디오·영상 이해 활용하기](../entries/2026-12.md#codex에서-gpt-63-astra로-영속-모드-3d-씬-제작ui-다듬기오디오영상-이해-활용하기) (2026-12-22): OpenAI 개발자 계정이 Codex에서 GPT-6.3 Astra를 활용해 소프트웨어 품질·성능을 개선하고, 영속(persistent) 모드로 인터랙티브 3D 씬과 완성도 높은 UI를 만드는 데모 워크플로를 공개했다.
 - [jcode: Rust로 만든 초경량 멀티 에이전트 코딩 하네스(19ms 시작, 10세션 62MB)](../entries/2026-12.md#jcode-rust로-만든-초경량-멀티-에이전트-코딩-하네스19ms-시작-10세션-62mb) (2026-12-22): Rust 기반 오픈소스 멀티 에이전트 코딩 하네스 `jcode`는 첫 입력 대기 시간 19.1ms, 10개 동시 세션 총 메모리 약 62MB로 가볍게 돌아가며 같은 저장소에서 여러 에이전트를 띄울 때 파일 충돌을 막아 준다.

@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 312개, 최신순 / 312 entries, newest first.
+항목 314개, 최신순 / 314 entries, newest first.
 
+- [Claude Code Projects 간 메시지 주고받기 기능 출시](../entries/2026-12.md#claude-code-projects-간-메시지-주고받기-기능-출시) (2026-12-24): Claude Code의 각 Project가 독립된 컨텍스트를 유지한 채 서로 메시지를 주고받을 수 있는 기능이 Pro·Max·Ultra 요금제에 출시되었습니다.
+- [Boris Cherny의 2026년 말 Claude Code 실전 워크플로 12가지](../entries/2026-12.md#boris-cherny의-2026년-말-claude-code-실전-워크플로-12가지) (2026-12-24): Claude Code 창시자 Boris Cherny가 최신 모델과 기능에 맞춰 달라진 자신의 실전 사용법 12가지를 공개했습니다.
 - [unrefuse: Claude Code에서 모델 거절 발생 시 다른 모델로 자동 전환하는 오픈소스 플러그인](../entries/2026-12.md#unrefuse-claude-code에서-모델-거절-발생-시-다른-모델로-자동-전환하는-오픈소스-플러그인) (2026-12-23): Claude Code·pi·OpenCode에서 모델이 안전 분류기 등으로 요청을 거절했을 때 다른 모델로 자동 재시도해 주는 오픈소스 플러그인입니다.
 - [Opus 5.6로 3D·모션 애니메이션을 만들 때 참고시킬 오픈소스 라이브러리 12선(3단계 구성)](../entries/2026-12.md#opus-56로-3d모션-애니메이션을-만들-때-참고시킬-오픈소스-라이브러리-12선3단계-구성) (2026-12-23): Claude Opus 5.6로 시네마틱 3D·모션 그래픽을 만들 때 구성(Remotion·Motion Canvas·Manim·Theatre.js)·애니메이션(GSAP·Motion·anime.js·lottie-web)·렌더링(Three.js·React Three Fiber·PixiJS·Rive) 3단계의 오픈소스 저장소 12개를 프롬프트 컨텍스트로 함께 넘기는 방법입니다.
 - [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.

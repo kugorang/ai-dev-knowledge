@@ -6,8 +6,10 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 85개, 최신순 / 85 entries, newest first.
+항목 87개, 최신순 / 87 entries, newest first.
 
+- [OpenAI Voyager 첫 모델 GPT-Ada, 편집 가능한 3D 월드 기반 게임 프로토타이핑 공개](../entries/2026-12.md#openai-voyager-첫-모델-gpt-ada-편집-가능한-3d-월드-기반-게임-프로토타이핑-공개) (2026-12-23): OpenAI가 선행 접근 프로그램 Voyager의 첫 모델로 캐릭터 움직임부터 실내 조명까지 아티스트가 정밀 제어할 수 있는 편집 가능 3D 월드 생성 모델 GPT-Ada를 공개했습니다.
+- [Claude Opus 5.6 + Higgsfield MCP + Houdini·Blender 4K 3D 씬 제작 파이프라인](../entries/2026-12.md#claude-opus-56--higgsfield-mcp--houdiniblender-4k-3d-씬-제작-파이프라인) (2026-12-23): Claude Opus 5.6에 Higgsfield MCP를 연결해 20cm 도자기 전사 두 명이 다탁 위에서 싸우는 3D 영상을 코드 기반으로 제작한 작업 기록입니다.
 - [Opus 5.6로 3D·모션 애니메이션을 만들 때 참고시킬 오픈소스 라이브러리 12선(3단계 구성)](../entries/2026-12.md#opus-56로-3d모션-애니메이션을-만들-때-참고시킬-오픈소스-라이브러리-12선3단계-구성) (2026-12-23): Claude Opus 5.6로 시네마틱 3D·모션 그래픽을 만들 때 구성(Remotion·Motion Canvas·Manim·Theatre.js)·애니메이션(GSAP·Motion·anime.js·lottie-web)·렌더링(Three.js·React Three Fiber·PixiJS·Rive) 3단계의 오픈소스 저장소 12개를 프롬프트 컨텍스트로 함께 넘기는 방법입니다.
 - [Opus 5.6로 3D 에셋을 뽑을 때 브리프·레퍼런스·자가 렌더 검증을 붙이는 프롬프트 패턴(20종)](../entries/2026-12.md#opus-56로-3d-에셋을-뽑을-때-브리프레퍼런스자가-렌더-검증을-붙이는-프롬프트-패턴20종) (2026-12-22): Opus 5.6에 이미지 생성 모델처럼 단순 프롬프트를 넣으면 플라스틱 같은 3D 결과물이 나오기 쉬우므로, 작업 브리프·레퍼런스와 함께 렌더 결과를 스스로 다시 확인하는 검증 단계를 넣어야 한다.
 - [Claude 3D Builds 베타 공개: Pro·Max·Ultra에서 Opus 5.6·Sonnet 5.6로 3D 제작](../entries/2026-12.md#claude-3d-builds-베타-공개-promaxultra에서-opus-56sonnet-56로-3d-제작) (2026-12-22): Anthropic이 Claude 3D Builds를 Pro, Max, Ultra 요금제에 베타로 열었다.

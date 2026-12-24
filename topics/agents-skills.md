@@ -6,8 +6,13 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 438개, 최신순 / 438 entries, newest first.
+항목 443개, 최신순 / 443 entries, newest first.
 
+- [Grok Build Cloud Agents, 작업 도중 다른 저장소 추가 및 새 머신 서브에이전트 실행 지원](../entries/2026-12.md#grok-build-cloud-agents-작업-도중-다른-저장소-추가-및-새-머신-서브에이전트-실행-지원) (2026-12-24): Grok Build(구 Cursor)의 Cloud Agents가 한 저장소에서 작업을 시작한 뒤에도 필요에 따라 다른 저장소를 작업 도중 끌어들일 수 있게 되었습니다.
+- [OpenAI Agents API 베타, CI 진단·코드 리뷰·보안 리뷰용 사전 구축 에이전트 3종 추가](../entries/2026-12.md#openai-agents-api-베타-ci-진단코드-리뷰보안-리뷰용-사전-구축-에이전트-3종-추가) (2026-12-24): OpenAI가 사내 엔지니어들이 PR 리뷰와 불안정한 테스트(flaky test) 추적에 쓰던 내부 에이전트 경험을 바탕으로, Agents API 베타에 커스터마이징 가능한 사전 구축 에이전트 3종을 공개했습니다.
+- [ChatGPT 사용자 대상 Devin Max 수준 30일 무료 제공 (1월 3일까지)](../entries/2026-12.md#chatgpt-사용자-대상-devin-max-수준-30일-무료-제공-1월-3일까지) (2026-12-24): Cognition이 연말 프로모션으로 ChatGPT 계정을 연동한 사용자에게 GPT 모델 기반 Devin을 최대 Devin Max 요금제 수준 사용량으로 무료 제공합니다.
+- [Boris Cherny의 2026년 말 Claude Code 실전 워크플로 12가지](../entries/2026-12.md#boris-cherny의-2026년-말-claude-code-실전-워크플로-12가지) (2026-12-24): Claude Code 창시자 Boris Cherny가 최신 모델과 기능에 맞춰 달라진 자신의 실전 사용법 12가지를 공개했습니다.
+- [엔지니어 2명이 7개 Grok Build Projects로 한 달 만에 안드로이드 앱 구축 (PR 6,806건)](../entries/2026-12.md#엔지니어-2명이-7개-grok-build-projects로-한-달-만에-안드로이드-앱-구축-pr-6806건) (2026-12-23): Grok Build 팀 엔지니어 2명이 7개의 Grok Build Projects를 기능별 엔지니어링 팀처럼 나눠 운영해 한 달 만에 안드로이드 컴패니언 앱을 만들고 PR 6,806건(하루 약 220건)을 머지한 개발기입니다.
 - [Grok Bot, 1월 4일까지 전체 사용자 주간 사용량 한도 2배 확대](../entries/2026-12.md#grok-bot-1월-4일까지-전체-사용자-주간-사용량-한도-2배-확대) (2026-12-23): Grok Bot이 연말 기간을 맞아 2027년 1월 4일까지 모든 사용자의 주간 사용량 한도를 2배로 확대했습니다.
 - [Excaliflow: Gemini Live 음성 명령으로 다이어그램 작성·설명·영상 변환까지 하는 오픈소스 앱](../entries/2026-12.md#excaliflow-gemini-live-음성-명령으로-다이어그램-작성설명영상-변환까지-하는-오픈소스-앱) (2026-12-23): Google Antigravity와 Gemini 4 Neon으로 제작된 오픈소스 앱 Excaliflow가 Gemini Live 기반 완전 음성 제어를 지원합니다.
 - [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.

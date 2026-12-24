@@ -6,8 +6,10 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 48개, 최신순 / 48 entries, newest first.
+항목 50개, 최신순 / 50 entries, newest first.
 
+- [ChatGPT 사용자 대상 Devin Max 수준 30일 무료 제공 (1월 3일까지)](../entries/2026-12.md#chatgpt-사용자-대상-devin-max-수준-30일-무료-제공-1월-3일까지) (2026-12-24): Cognition이 연말 프로모션으로 ChatGPT 계정을 연동한 사용자에게 GPT 모델 기반 Devin을 최대 Devin Max 요금제 수준 사용량으로 무료 제공합니다.
+- [OpenAI Voyager 첫 모델 GPT-Ada, 편집 가능한 3D 월드 기반 게임 프로토타이핑 공개](../entries/2026-12.md#openai-voyager-첫-모델-gpt-ada-편집-가능한-3d-월드-기반-게임-프로토타이핑-공개) (2026-12-23): OpenAI가 선행 접근 프로그램 Voyager의 첫 모델로 캐릭터 움직임부터 실내 조명까지 아티스트가 정밀 제어할 수 있는 편집 가능 3D 월드 생성 모델 GPT-Ada를 공개했습니다.
 - [OpenAI, 취약점 탐지·패치·레드팀 특화 모델 GPT-6.2 Cyber 공개 및 Daybreak Blue 알파 확대](../entries/2026-12.md#openai-취약점-탐지패치레드팀-특화-모델-gpt-62-cyber-공개-및-daybreak-blue-알파-확대) (2026-12-22): OpenAI가 보안 취약점 탐지, 패치 작성, 배포 전 수정본 레드팀 검증에 특화한 `GPT-6.2 Cyber` 모델을 공개했다.
 - [OpenAI API GPT-6.3 Astra Fast 모드 출력 속도 48% 향상(183 tokens/s)](../entries/2026-12.md#openai-api-gpt-63-astra-fast-모드-출력-속도-48-향상183-tokenss) (2026-12-22): OpenAI API의 GPT-6.3 Astra Fast 모드 중앙값 출력 속도가 Vercel AI Gateway 실트래픽 기준으로 12월 16일 124 tokens/s에서 12월 18일 183 tokens/s로 48% 빨라졌다.
 - [divemakeup: OpenAI Skydive의 ~30MB Go 오픈소스 대안(기본 읽기 전용·BYOK·MCP 지원)](../entries/2026-12.md#divemakeup-openai-skydive의-30mb-go-오픈소스-대안기본-읽기-전용byokmcp-지원) (2026-12-18): macOS 14+·Windows·Linux에서 동작하는 약 30MB 경량 Go 바이너리로, OpenAI Skydive를 대신해 실시간 음성과 클릭 투과 화면 주석을 제공한다.

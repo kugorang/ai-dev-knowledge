@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 121개, 최신순 / 121 entries, newest first.
+항목 123개, 최신순 / 123 entries, newest first.
 
+- [Boris Cherny의 2026년 말 Claude Code 실전 워크플로 12가지](../entries/2026-12.md#boris-cherny의-2026년-말-claude-code-실전-워크플로-12가지) (2026-12-24): Claude Code 창시자 Boris Cherny가 최신 모델과 기능에 맞춰 달라진 자신의 실전 사용법 12가지를 공개했습니다.
+- [Claude Opus 5.6 + Higgsfield MCP + Houdini·Blender 4K 3D 씬 제작 파이프라인](../entries/2026-12.md#claude-opus-56--higgsfield-mcp--houdiniblender-4k-3d-씬-제작-파이프라인) (2026-12-23): Claude Opus 5.6에 Higgsfield MCP를 연결해 20cm 도자기 전사 두 명이 다탁 위에서 싸우는 3D 영상을 코드 기반으로 제작한 작업 기록입니다.
 - [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.
 - [jcode: Rust로 만든 초경량 멀티 에이전트 코딩 하네스(19ms 시작, 10세션 62MB)](../entries/2026-12.md#jcode-rust로-만든-초경량-멀티-에이전트-코딩-하네스19ms-시작-10세션-62mb) (2026-12-22): Rust 기반 오픈소스 멀티 에이전트 코딩 하네스 `jcode`는 첫 입력 대기 시간 19.1ms, 10개 동시 세션 총 메모리 약 62MB로 가볍게 돌아가며 같은 저장소에서 여러 에이전트를 띄울 때 파일 충돌을 막아 준다.
 - [Google Antigravity 실전 슬래시 명령어·단축키 치트시트(/swarm, /boost, /browser 등)](../entries/2026-12.md#google-antigravity-실전-슬래시-명령어단축키-치트시트swarm-boost-browser-등) (2026-12-22): Antigravity에서 병렬 에이전트 작업을 돌리는 `/swarm`, 다단계 게이트 검증 파이프라인 `/teamwork`, 경합 조건·데드락을 적대적으로 추적하는 `/boost`, QA용 팬아웃 스크립트를 생성하는 `/run-workflow` 등 핵심 명령어를 정리했다.
