@@ -6,9 +6,13 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 200개, 최신순 / 200 entries, newest first.
+항목 204개, 최신순 / 204 entries, newest first.
 
+- [ChatGPT·Codex 사운드 생성 업그레이드: 게임·영상용 스테레오 효과음·앰비언스·음악 레이어링](../entries/2026-12.md#chatgptcodex-사운드-생성-업그레이드-게임영상용-스테레오-효과음앰비언스음악-레이어링) (2026-12-24): OpenAI가 ChatGPT와 Codex의 사운드 생성 기능을 업그레이드해 게임·영상·가상 월드용 효과음(SFX), 환경음(앰비언스), 기악 음악, 음성을 고음질 스테레오로 생성하고 레이어링할 수 있게 했습니다.
+- [JetBrains Focus와 IDE CLI 발표: Claude Code·Codex에 IDE 코드 분석 엔진 연결 시 효율 20~30% 향상](../entries/2026-12.md#jetbrains-focus와-ide-cli-발표-claude-codecodex에-ide-코드-분석-엔진-연결-시-효율-2030-향상) (2026-12-24): JetBrains가 여러 언어·저장소와 AI 에이전트를 한 작업 공간에서 관리하는 차세대 통합 환경 Focus(2027년 예정)와, AI 에이전트가 GUI 없이 JetBrains 코드 분석 엔진을 직접 호출할 수 있는 IDE CLI 개발 계획을 발표했습니다.
 - [OpenAI Agents API 베타, CI 진단·코드 리뷰·보안 리뷰용 사전 구축 에이전트 3종 추가](../entries/2026-12.md#openai-agents-api-베타-ci-진단코드-리뷰보안-리뷰용-사전-구축-에이전트-3종-추가) (2026-12-24): OpenAI가 사내 엔지니어들이 PR 리뷰와 불안정한 테스트(flaky test) 추적에 쓰던 내부 에이전트 경험을 바탕으로, Agents API 베타에 커스터마이징 가능한 사전 구축 에이전트 3종을 공개했습니다.
+- [AI 에이전트 샌드박스 선택 기준: Firecracker vs. gVisor 실전 비교 (E2B)](../entries/2026-12.md#ai-에이전트-샌드박스-선택-기준-firecracker-vs-gvisor-실전-비교-e2b) (2026-12-23): E2B가 AI 코딩 에이전트 격리 환경으로 Firecracker 마이크로VM과 gVisor를 실전 기준으로 비교한 엔지니어링 가이드입니다.
+- [3DWorldBuilding.skill: Blender Python으로 모듈형 3D 환경을 만드는 오픈소스 에이전트 스킬](../entries/2026-12.md#3dworldbuildingskill-blender-python으로-모듈형-3d-환경을-만드는-오픈소스-에이전트-스킬) (2026-12-23): AI 코딩 에이전트가 Blender Python으로 재사용 가능한 모듈형 3D 환경(컬렉션, 링크드 에셋, 공유 리소스)을 단계적으로 제작하게 해 주는 MIT 라이선스 오픈소스 스킬입니다.
 - [OpenAI API GPT-6.3 Astra Fast 모드 출력 속도 48% 향상(183 tokens/s)](../entries/2026-12.md#openai-api-gpt-63-astra-fast-모드-출력-속도-48-향상183-tokenss) (2026-12-22): OpenAI API의 GPT-6.3 Astra Fast 모드 중앙값 출력 속도가 Vercel AI Gateway 실트래픽 기준으로 12월 16일 124 tokens/s에서 12월 18일 183 tokens/s로 48% 빨라졌다.
 - [Codex에서 GPT-6.3 Astra로 영속 모드 3D 씬 제작·UI 다듬기·오디오·영상 이해 활용하기](../entries/2026-12.md#codex에서-gpt-63-astra로-영속-모드-3d-씬-제작ui-다듬기오디오영상-이해-활용하기) (2026-12-22): OpenAI 개발자 계정이 Codex에서 GPT-6.3 Astra를 활용해 소프트웨어 품질·성능을 개선하고, 영속(persistent) 모드로 인터랙티브 3D 씬과 완성도 높은 UI를 만드는 데모 워크플로를 공개했다.
 - [jcode: Rust로 만든 초경량 멀티 에이전트 코딩 하네스(19ms 시작, 10세션 62MB)](../entries/2026-12.md#jcode-rust로-만든-초경량-멀티-에이전트-코딩-하네스19ms-시작-10세션-62mb) (2026-12-22): Rust 기반 오픈소스 멀티 에이전트 코딩 하네스 `jcode`는 첫 입력 대기 시간 19.1ms, 10개 동시 세션 총 메모리 약 62MB로 가볍게 돌아가며 같은 저장소에서 여러 에이전트를 띄울 때 파일 충돌을 막아 준다.

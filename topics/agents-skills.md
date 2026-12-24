@@ -6,12 +6,15 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 443개, 최신순 / 443 entries, newest first.
+항목 446개, 최신순 / 446 entries, newest first.
 
+- [JetBrains Focus와 IDE CLI 발표: Claude Code·Codex에 IDE 코드 분석 엔진 연결 시 효율 20~30% 향상](../entries/2026-12.md#jetbrains-focus와-ide-cli-발표-claude-codecodex에-ide-코드-분석-엔진-연결-시-효율-2030-향상) (2026-12-24): JetBrains가 여러 언어·저장소와 AI 에이전트를 한 작업 공간에서 관리하는 차세대 통합 환경 Focus(2027년 예정)와, AI 에이전트가 GUI 없이 JetBrains 코드 분석 엔진을 직접 호출할 수 있는 IDE CLI 개발 계획을 발표했습니다.
 - [Grok Build Cloud Agents, 작업 도중 다른 저장소 추가 및 새 머신 서브에이전트 실행 지원](../entries/2026-12.md#grok-build-cloud-agents-작업-도중-다른-저장소-추가-및-새-머신-서브에이전트-실행-지원) (2026-12-24): Grok Build(구 Cursor)의 Cloud Agents가 한 저장소에서 작업을 시작한 뒤에도 필요에 따라 다른 저장소를 작업 도중 끌어들일 수 있게 되었습니다.
 - [OpenAI Agents API 베타, CI 진단·코드 리뷰·보안 리뷰용 사전 구축 에이전트 3종 추가](../entries/2026-12.md#openai-agents-api-베타-ci-진단코드-리뷰보안-리뷰용-사전-구축-에이전트-3종-추가) (2026-12-24): OpenAI가 사내 엔지니어들이 PR 리뷰와 불안정한 테스트(flaky test) 추적에 쓰던 내부 에이전트 경험을 바탕으로, Agents API 베타에 커스터마이징 가능한 사전 구축 에이전트 3종을 공개했습니다.
 - [ChatGPT 사용자 대상 Devin Max 수준 30일 무료 제공 (1월 3일까지)](../entries/2026-12.md#chatgpt-사용자-대상-devin-max-수준-30일-무료-제공-1월-3일까지) (2026-12-24): Cognition이 연말 프로모션으로 ChatGPT 계정을 연동한 사용자에게 GPT 모델 기반 Devin을 최대 Devin Max 요금제 수준 사용량으로 무료 제공합니다.
 - [Boris Cherny의 2026년 말 Claude Code 실전 워크플로 12가지](../entries/2026-12.md#boris-cherny의-2026년-말-claude-code-실전-워크플로-12가지) (2026-12-24): Claude Code 창시자 Boris Cherny가 최신 모델과 기능에 맞춰 달라진 자신의 실전 사용법 12가지를 공개했습니다.
+- [AI 에이전트 샌드박스 선택 기준: Firecracker vs. gVisor 실전 비교 (E2B)](../entries/2026-12.md#ai-에이전트-샌드박스-선택-기준-firecracker-vs-gvisor-실전-비교-e2b) (2026-12-23): E2B가 AI 코딩 에이전트 격리 환경으로 Firecracker 마이크로VM과 gVisor를 실전 기준으로 비교한 엔지니어링 가이드입니다.
+- [3DWorldBuilding.skill: Blender Python으로 모듈형 3D 환경을 만드는 오픈소스 에이전트 스킬](../entries/2026-12.md#3dworldbuildingskill-blender-python으로-모듈형-3d-환경을-만드는-오픈소스-에이전트-스킬) (2026-12-23): AI 코딩 에이전트가 Blender Python으로 재사용 가능한 모듈형 3D 환경(컬렉션, 링크드 에셋, 공유 리소스)을 단계적으로 제작하게 해 주는 MIT 라이선스 오픈소스 스킬입니다.
 - [엔지니어 2명이 7개 Grok Build Projects로 한 달 만에 안드로이드 앱 구축 (PR 6,806건)](../entries/2026-12.md#엔지니어-2명이-7개-grok-build-projects로-한-달-만에-안드로이드-앱-구축-pr-6806건) (2026-12-23): Grok Build 팀 엔지니어 2명이 7개의 Grok Build Projects를 기능별 엔지니어링 팀처럼 나눠 운영해 한 달 만에 안드로이드 컴패니언 앱을 만들고 PR 6,806건(하루 약 220건)을 머지한 개발기입니다.
 - [Grok Bot, 1월 4일까지 전체 사용자 주간 사용량 한도 2배 확대](../entries/2026-12.md#grok-bot-1월-4일까지-전체-사용자-주간-사용량-한도-2배-확대) (2026-12-23): Grok Bot이 연말 기간을 맞아 2027년 1월 4일까지 모든 사용자의 주간 사용량 한도를 2배로 확대했습니다.
 - [Excaliflow: Gemini Live 음성 명령으로 다이어그램 작성·설명·영상 변환까지 하는 오픈소스 앱](../entries/2026-12.md#excaliflow-gemini-live-음성-명령으로-다이어그램-작성설명영상-변환까지-하는-오픈소스-앱) (2026-12-23): Google Antigravity와 Gemini 4 Neon으로 제작된 오픈소스 앱 Excaliflow가 Gemini Live 기반 완전 음성 제어를 지원합니다.

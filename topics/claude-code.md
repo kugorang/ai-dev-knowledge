@@ -6,10 +6,14 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 314개, 최신순 / 314 entries, newest first.
+항목 318개, 최신순 / 318 entries, newest first.
 
+- [Claude Code 창시자 Boris Cherny의 '소프트웨어 특이점': 장기 로드맵 폐기와 문제 정의 중심 개발 원칙](../entries/2026-12.md#claude-code-창시자-boris-cherny의-소프트웨어-특이점-장기-로드맵-폐기와-문제-정의-중심-개발-원칙) (2026-12-24): Claude Code 창시자 Boris Cherny가 구현 마찰이 약 10분의 1로 줄어들면서 기획보다 구현이 빨라지는 시점에 진입했다고 진단하며 Claude Code 팀의 실제 운영 변화를 공유했습니다.
+- [JetBrains Focus와 IDE CLI 발표: Claude Code·Codex에 IDE 코드 분석 엔진 연결 시 효율 20~30% 향상](../entries/2026-12.md#jetbrains-focus와-ide-cli-발표-claude-codecodex에-ide-코드-분석-엔진-연결-시-효율-2030-향상) (2026-12-24): JetBrains가 여러 언어·저장소와 AI 에이전트를 한 작업 공간에서 관리하는 차세대 통합 환경 Focus(2027년 예정)와, AI 에이전트가 GUI 없이 JetBrains 코드 분석 엔진을 직접 호출할 수 있는 IDE CLI 개발 계획을 발표했습니다.
 - [Claude Code Projects 간 메시지 주고받기 기능 출시](../entries/2026-12.md#claude-code-projects-간-메시지-주고받기-기능-출시) (2026-12-24): Claude Code의 각 Project가 독립된 컨텍스트를 유지한 채 서로 메시지를 주고받을 수 있는 기능이 Pro·Max·Ultra 요금제에 출시되었습니다.
 - [Boris Cherny의 2026년 말 Claude Code 실전 워크플로 12가지](../entries/2026-12.md#boris-cherny의-2026년-말-claude-code-실전-워크플로-12가지) (2026-12-24): Claude Code 창시자 Boris Cherny가 최신 모델과 기능에 맞춰 달라진 자신의 실전 사용법 12가지를 공개했습니다.
+- [AI 에이전트 샌드박스 선택 기준: Firecracker vs. gVisor 실전 비교 (E2B)](../entries/2026-12.md#ai-에이전트-샌드박스-선택-기준-firecracker-vs-gvisor-실전-비교-e2b) (2026-12-23): E2B가 AI 코딩 에이전트 격리 환경으로 Firecracker 마이크로VM과 gVisor를 실전 기준으로 비교한 엔지니어링 가이드입니다.
+- [Claude 5.6, 구조화 JSON 출력 보장 중단 및 실패 응답 과금: 앱·서버 연동 시 검증·재시도 필수](../entries/2026-12.md#claude-56-구조화-json-출력-보장-중단-및-실패-응답-과금-앱서버-연동-시-검증재시도-필수) (2026-12-23): Anthropic이 Claude 5.5 이후 모델(Claude 5.6 등)부터 Structured Outputs의 JSON 스키마 보장을 중단했으며, 스키마 준수에 실패해도 직접 API는 성공 응답 안에 `schema_enforcement_failed` 플래그만 담아 반환하고 실패 응답과 숨겨진 텍스트에도 과금합니다.
 - [unrefuse: Claude Code에서 모델 거절 발생 시 다른 모델로 자동 전환하는 오픈소스 플러그인](../entries/2026-12.md#unrefuse-claude-code에서-모델-거절-발생-시-다른-모델로-자동-전환하는-오픈소스-플러그인) (2026-12-23): Claude Code·pi·OpenCode에서 모델이 안전 분류기 등으로 요청을 거절했을 때 다른 모델로 자동 재시도해 주는 오픈소스 플러그인입니다.
 - [Opus 5.6로 3D·모션 애니메이션을 만들 때 참고시킬 오픈소스 라이브러리 12선(3단계 구성)](../entries/2026-12.md#opus-56로-3d모션-애니메이션을-만들-때-참고시킬-오픈소스-라이브러리-12선3단계-구성) (2026-12-23): Claude Opus 5.6로 시네마틱 3D·모션 그래픽을 만들 때 구성(Remotion·Motion Canvas·Manim·Theatre.js)·애니메이션(GSAP·Motion·anime.js·lottie-web)·렌더링(Three.js·React Three Fiber·PixiJS·Rive) 3단계의 오픈소스 저장소 12개를 프롬프트 컨텍스트로 함께 넘기는 방법입니다.
 - [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.
