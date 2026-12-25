@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 318개, 최신순 / 318 entries, newest first.
+항목 320개, 최신순 / 320 entries, newest first.
 
+- [코딩 에이전트 하네스 설계의 ‘쓰라린 교훈’: 과도한 사고 절차 대신 최소 도구와 통제 장치에 집중하기](../entries/2026-12.md#코딩-에이전트-하네스-설계의-쓰라린-교훈-과도한-사고-절차-대신-최소-도구와-통제-장치에-집중하기) (2026-12-24): 모델 약점을 보완하려고 코딩 에이전트 하네스에 미리 짜 넣은 세세한 작업 절차가 더 강한 차세대 모델에서는 오히려 성능을 깎아먹는다는 실증 분석입니다.
+- [네이버 D2 2026년 AI 에이전트 실전 기록 연말결산: 팀 지식층·테스트 하네스·검증 체계](../entries/2026-12.md#네이버-d2-2026년-ai-에이전트-실전-기록-연말결산-팀-지식층테스트-하네스검증-체계) (2026-12-24): 네이버 D2가 2026년 한 해 동안 실제 서비스 개발·운영 현장에 AI 에이전트를 투입하며 겪은 사례와 기술 아티클을 한데 묶어 연말결산으로 공개했습니다.
 - [Claude Code 창시자 Boris Cherny의 '소프트웨어 특이점': 장기 로드맵 폐기와 문제 정의 중심 개발 원칙](../entries/2026-12.md#claude-code-창시자-boris-cherny의-소프트웨어-특이점-장기-로드맵-폐기와-문제-정의-중심-개발-원칙) (2026-12-24): Claude Code 창시자 Boris Cherny가 구현 마찰이 약 10분의 1로 줄어들면서 기획보다 구현이 빨라지는 시점에 진입했다고 진단하며 Claude Code 팀의 실제 운영 변화를 공유했습니다.
 - [JetBrains Focus와 IDE CLI 발표: Claude Code·Codex에 IDE 코드 분석 엔진 연결 시 효율 20~30% 향상](../entries/2026-12.md#jetbrains-focus와-ide-cli-발표-claude-codecodex에-ide-코드-분석-엔진-연결-시-효율-2030-향상) (2026-12-24): JetBrains가 여러 언어·저장소와 AI 에이전트를 한 작업 공간에서 관리하는 차세대 통합 환경 Focus(2027년 예정)와, AI 에이전트가 GUI 없이 JetBrains 코드 분석 엔진을 직접 호출할 수 있는 IDE CLI 개발 계획을 발표했습니다.
 - [Claude Code Projects 간 메시지 주고받기 기능 출시](../entries/2026-12.md#claude-code-projects-간-메시지-주고받기-기능-출시) (2026-12-24): Claude Code의 각 Project가 독립된 컨텍스트를 유지한 채 서로 메시지를 주고받을 수 있는 기능이 Pro·Max·Ultra 요금제에 출시되었습니다.

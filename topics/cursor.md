@@ -6,8 +6,9 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 95개, 최신순 / 95 entries, newest first.
+항목 96개, 최신순 / 96 entries, newest first.
 
+- [네이버 D2 2026년 AI 에이전트 실전 기록 연말결산: 팀 지식층·테스트 하네스·검증 체계](../entries/2026-12.md#네이버-d2-2026년-ai-에이전트-실전-기록-연말결산-팀-지식층테스트-하네스검증-체계) (2026-12-24): 네이버 D2가 2026년 한 해 동안 실제 서비스 개발·운영 현장에 AI 에이전트를 투입하며 겪은 사례와 기술 아티클을 한데 묶어 연말결산으로 공개했습니다.
 - [Grok Build Cloud Agents, 작업 도중 다른 저장소 추가 및 새 머신 서브에이전트 실행 지원](../entries/2026-12.md#grok-build-cloud-agents-작업-도중-다른-저장소-추가-및-새-머신-서브에이전트-실행-지원) (2026-12-24): Grok Build(구 Cursor)의 Cloud Agents가 한 저장소에서 작업을 시작한 뒤에도 필요에 따라 다른 저장소를 작업 도중 끌어들일 수 있게 되었습니다.
 - [엔지니어 2명이 7개 Grok Build Projects로 한 달 만에 안드로이드 앱 구축 (PR 6,806건)](../entries/2026-12.md#엔지니어-2명이-7개-grok-build-projects로-한-달-만에-안드로이드-앱-구축-pr-6806건) (2026-12-23): Grok Build 팀 엔지니어 2명이 7개의 Grok Build Projects를 기능별 엔지니어링 팀처럼 나눠 운영해 한 달 만에 안드로이드 컴패니언 앱을 만들고 PR 6,806건(하루 약 220건)을 머지한 개발기입니다.
 - [skills.sh 인기 순위가 악성 스킬로 도배, Windows 인포스틸러 유포(JFrog 'LeaderboardCoup')](../entries/2026-12.md#skillssh-인기-순위가-악성-스킬로-도배-windows-인포스틸러-유포jfrog-leaderboardcoup) (2026-12-22): JFrog가 12월 21일 공개한 조사로, 에이전트 스킬 디렉터리 skills.sh의 'Hot' 인기 순위가 Windows 정보 탈취 악성코드를 내려받는 가짜 스킬로 채워졌다.

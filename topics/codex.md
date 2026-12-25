@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 204개, 최신순 / 204 entries, newest first.
+항목 206개, 최신순 / 206 entries, newest first.
 
+- [OpenAI Codex·ChatGPT, 사운드 기능 통합 후 MIDI·악보·코드 기반 직접 작곡 거부 이슈](../entries/2026-12.md#openai-codexchatgpt-사운드-기능-통합-후-midi악보코드-기반-직접-작곡-거부-이슈) (2026-12-24): OpenAI가 새 사운드(Sound) 기능을 통합한 뒤 Codex CLI(0.179.0, Astra-6.3)와 ChatGPT에서 저작권 문제가 없는 오리지널 음악도 MIDI·악보·코드 형태로 직접 작곡해 달라는 요청을 거부하거나 오디오 생성 후 전사하려는 회귀 버그가 보고되었습니다.
+- [네이버 D2 2026년 AI 에이전트 실전 기록 연말결산: 팀 지식층·테스트 하네스·검증 체계](../entries/2026-12.md#네이버-d2-2026년-ai-에이전트-실전-기록-연말결산-팀-지식층테스트-하네스검증-체계) (2026-12-24): 네이버 D2가 2026년 한 해 동안 실제 서비스 개발·운영 현장에 AI 에이전트를 투입하며 겪은 사례와 기술 아티클을 한데 묶어 연말결산으로 공개했습니다.
 - [ChatGPT·Codex 사운드 생성 업그레이드: 게임·영상용 스테레오 효과음·앰비언스·음악 레이어링](../entries/2026-12.md#chatgptcodex-사운드-생성-업그레이드-게임영상용-스테레오-효과음앰비언스음악-레이어링) (2026-12-24): OpenAI가 ChatGPT와 Codex의 사운드 생성 기능을 업그레이드해 게임·영상·가상 월드용 효과음(SFX), 환경음(앰비언스), 기악 음악, 음성을 고음질 스테레오로 생성하고 레이어링할 수 있게 했습니다.
 - [JetBrains Focus와 IDE CLI 발표: Claude Code·Codex에 IDE 코드 분석 엔진 연결 시 효율 20~30% 향상](../entries/2026-12.md#jetbrains-focus와-ide-cli-발표-claude-codecodex에-ide-코드-분석-엔진-연결-시-효율-2030-향상) (2026-12-24): JetBrains가 여러 언어·저장소와 AI 에이전트를 한 작업 공간에서 관리하는 차세대 통합 환경 Focus(2027년 예정)와, AI 에이전트가 GUI 없이 JetBrains 코드 분석 엔진을 직접 호출할 수 있는 IDE CLI 개발 계획을 발표했습니다.
 - [OpenAI Agents API 베타, CI 진단·코드 리뷰·보안 리뷰용 사전 구축 에이전트 3종 추가](../entries/2026-12.md#openai-agents-api-베타-ci-진단코드-리뷰보안-리뷰용-사전-구축-에이전트-3종-추가) (2026-12-24): OpenAI가 사내 엔지니어들이 PR 리뷰와 불안정한 테스트(flaky test) 추적에 쓰던 내부 에이전트 경험을 바탕으로, Agents API 베타에 커스터마이징 가능한 사전 구축 에이전트 3종을 공개했습니다.

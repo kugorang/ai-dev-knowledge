@@ -6,8 +6,9 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 88개, 최신순 / 88 entries, newest first.
+항목 89개, 최신순 / 89 entries, newest first.
 
+- [OpenAI Codex·ChatGPT, 사운드 기능 통합 후 MIDI·악보·코드 기반 직접 작곡 거부 이슈](../entries/2026-12.md#openai-codexchatgpt-사운드-기능-통합-후-midi악보코드-기반-직접-작곡-거부-이슈) (2026-12-24): OpenAI가 새 사운드(Sound) 기능을 통합한 뒤 Codex CLI(0.179.0, Astra-6.3)와 ChatGPT에서 저작권 문제가 없는 오리지널 음악도 MIDI·악보·코드 형태로 직접 작곡해 달라는 요청을 거부하거나 오디오 생성 후 전사하려는 회귀 버그가 보고되었습니다.
 - [ChatGPT·Codex 사운드 생성 업그레이드: 게임·영상용 스테레오 효과음·앰비언스·음악 레이어링](../entries/2026-12.md#chatgptcodex-사운드-생성-업그레이드-게임영상용-스테레오-효과음앰비언스음악-레이어링) (2026-12-24): OpenAI가 ChatGPT와 Codex의 사운드 생성 기능을 업그레이드해 게임·영상·가상 월드용 효과음(SFX), 환경음(앰비언스), 기악 음악, 음성을 고음질 스테레오로 생성하고 레이어링할 수 있게 했습니다.
 - [OpenAI Voyager 첫 모델 GPT-Ada, 편집 가능한 3D 월드 기반 게임 프로토타이핑 공개](../entries/2026-12.md#openai-voyager-첫-모델-gpt-ada-편집-가능한-3d-월드-기반-게임-프로토타이핑-공개) (2026-12-23): OpenAI가 선행 접근 프로그램 Voyager의 첫 모델로 캐릭터 움직임부터 실내 조명까지 아티스트가 정밀 제어할 수 있는 편집 가능 3D 월드 생성 모델 GPT-Ada를 공개했습니다.
 - [Claude Opus 5.6 + Higgsfield MCP + Houdini·Blender 4K 3D 씬 제작 파이프라인](../entries/2026-12.md#claude-opus-56--higgsfield-mcp--houdiniblender-4k-3d-씬-제작-파이프라인) (2026-12-23): Claude Opus 5.6에 Higgsfield MCP를 연결해 20cm 도자기 전사 두 명이 다탁 위에서 싸우는 3D 영상을 코드 기반으로 제작한 작업 기록입니다.
