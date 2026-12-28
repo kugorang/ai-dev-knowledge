@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 206개, 최신순 / 206 entries, newest first.
+항목 208개, 최신순 / 208 entries, newest first.
 
+- [Simon Willison의 Claude·OpenAI 모델로 게임 만들기 강연: "훨씬 더 재밌게" 한 줄이 1,000번 시뮬레이션 전투로](../entries/2026-12.md#simon-willison의-claudeopenai-모델로-게임-만들기-강연-훨씬-더-재밌게-한-줄이-1000번-시뮬레이션-전투로) (2026-12-28): AI Engineer가 Simon Willison이 Anthropic과 OpenAI 모델로 게임을 만든 경험을 다룬 Code Summit 강연 영상을 공개했습니다.
+- [Three.js 실시간 3D 씬을 4시간에 만든 AI 워크플로: 로컬 image-to-3D로 캐릭터 시작, 비전 크롭으로 다듬기](../entries/2026-12.md#threejs-실시간-3d-씬을-4시간에-만든-ai-워크플로-로컬-image-to-3d로-캐릭터-시작-비전-크롭으로-다듬기) (2026-12-26): 유료 에셋 없이 16GB VRAM GPU와 AI 코딩 모델, 직접 쌓은 스킬·도구로 지붕 위 닌자 실시간 3D 씬을 약 4시간에 만든 제작기입니다.
 - [OpenAI Codex·ChatGPT, 사운드 기능 통합 후 MIDI·악보·코드 기반 직접 작곡 거부 이슈](../entries/2026-12.md#openai-codexchatgpt-사운드-기능-통합-후-midi악보코드-기반-직접-작곡-거부-이슈) (2026-12-24): OpenAI가 새 사운드(Sound) 기능을 통합한 뒤 Codex CLI(0.179.0, Astra-6.3)와 ChatGPT에서 저작권 문제가 없는 오리지널 음악도 MIDI·악보·코드 형태로 직접 작곡해 달라는 요청을 거부하거나 오디오 생성 후 전사하려는 회귀 버그가 보고되었습니다.
 - [네이버 D2 2026년 AI 에이전트 실전 기록 연말결산: 팀 지식층·테스트 하네스·검증 체계](../entries/2026-12.md#네이버-d2-2026년-ai-에이전트-실전-기록-연말결산-팀-지식층테스트-하네스검증-체계) (2026-12-24): 네이버 D2가 2026년 한 해 동안 실제 서비스 개발·운영 현장에 AI 에이전트를 투입하며 겪은 사례와 기술 아티클을 한데 묶어 연말결산으로 공개했습니다.
 - [ChatGPT·Codex 사운드 생성 업그레이드: 게임·영상용 스테레오 효과음·앰비언스·음악 레이어링](../entries/2026-12.md#chatgptcodex-사운드-생성-업그레이드-게임영상용-스테레오-효과음앰비언스음악-레이어링) (2026-12-24): OpenAI가 ChatGPT와 Codex의 사운드 생성 기능을 업그레이드해 게임·영상·가상 월드용 효과음(SFX), 환경음(앰비언스), 기악 음악, 음성을 고음질 스테레오로 생성하고 레이어링할 수 있게 했습니다.
