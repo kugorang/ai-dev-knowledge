@@ -6,9 +6,10 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 91개, 최신순 / 91 entries, newest first.
+항목 92개, 최신순 / 92 entries, newest first.
 
 - [Simon Willison의 Claude·OpenAI 모델로 게임 만들기 강연: "훨씬 더 재밌게" 한 줄이 1,000번 시뮬레이션 전투로](../entries/2026-12.md#simon-willison의-claudeopenai-모델로-게임-만들기-강연-훨씬-더-재밌게-한-줄이-1000번-시뮬레이션-전투로) (2026-12-28): AI Engineer가 Simon Willison이 Anthropic과 OpenAI 모델로 게임을 만든 경험을 다룬 Code Summit 강연 영상을 공개했습니다.
+- [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.
 - [Opus 5.6 설명 영상 품질을 올리는 프롬프트 한 줄](../entries/2026-12.md#opus-56-설명-영상-품질을-올리는-프롬프트-한-줄) (2026-12-25): Anthropic의 Alex Albert가 Opus 5.6에게 설명(explainer) 영상을 만들게 할 때 시청자 관점을 잡아 주는 문장을 추가하면 결과가 훨씬 좋아진다는 팁을 공유했습니다.
 - [OpenAI Codex·ChatGPT, 사운드 기능 통합 후 MIDI·악보·코드 기반 직접 작곡 거부 이슈](../entries/2026-12.md#openai-codexchatgpt-사운드-기능-통합-후-midi악보코드-기반-직접-작곡-거부-이슈) (2026-12-24): OpenAI가 새 사운드(Sound) 기능을 통합한 뒤 Codex CLI(0.179.0, Astra-6.3)와 ChatGPT에서 저작권 문제가 없는 오리지널 음악도 MIDI·악보·코드 형태로 직접 작곡해 달라는 요청을 거부하거나 오디오 생성 후 전사하려는 회귀 버그가 보고되었습니다.
 - [ChatGPT·Codex 사운드 생성 업그레이드: 게임·영상용 스테레오 효과음·앰비언스·음악 레이어링](../entries/2026-12.md#chatgptcodex-사운드-생성-업그레이드-게임영상용-스테레오-효과음앰비언스음악-레이어링) (2026-12-24): OpenAI가 ChatGPT와 Codex의 사운드 생성 기능을 업그레이드해 게임·영상·가상 월드용 효과음(SFX), 환경음(앰비언스), 기악 음악, 음성을 고음질 스테레오로 생성하고 레이어링할 수 있게 했습니다.

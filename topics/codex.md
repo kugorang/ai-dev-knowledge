@@ -6,8 +6,12 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 208개, 최신순 / 208 entries, newest first.
+항목 212개, 최신순 / 212 entries, newest first.
 
+- [코딩 에이전트 파일 작업은 Bash 하나로: read·write·edit 도구를 빼자 입력 토큰 20~38% 감소](../entries/2026-12.md#코딩-에이전트-파일-작업은-bash-하나로-readwriteedit-도구를-빼자-입력-토큰-2038-감소) (2026-12-28): 오픈소스 코딩 에이전트 개발자가 GPT·Claude 계열 최신 모델 4개에 중첩 따옴표, Makefile 탭, Windows 줄바꿈, 거의 같은 코드 블록 중 일부만 고치기 같은 까다로운 파일 편집 과제를 주고, read·write·edit·bash를 모두 준 구성과 bash만 준 구성을 비교했습니다.
+- [Popost: SNS 게시물 링크를 편집 가능한 홍보 영상·카드뉴스 프로젝트로 바꾸는 에이전트 스킬](../entries/2026-12.md#popost-sns-게시물-링크를-편집-가능한-홍보-영상카드뉴스-프로젝트로-바꾸는-에이전트-스킬) (2026-12-28): 틱톡·인스타그램·유튜브 등 10개 이상 플랫폼의 게시물 링크를 주면 화면 구성, 전개, 편집 리듬을 분석해 내 제품이나 주제로 다시 만든 영상이나 여러 장짜리 카드뉴스를 만들어 주는 오픈소스 도구입니다.
+- [에이전트 100개를 워커 20개로 돌리기: Agent Substrate 스냅샷으로 멈췄다 이어 가는 Antigravity SDK 예제](../entries/2026-12.md#에이전트-100개를-워커-20개로-돌리기-agent-substrate-스냅샷으로-멈췄다-이어-가는-antigravity-sdk-예제) (2026-12-28): 에이전트는 일할 때만 워커가 필요하다는 점을 이용해, Agent Substrate가 에이전트마다 샌드박스(actor)를 주고 멈출 때 파일과 대화를 스냅샷으로 저장해 워커를 다른 에이전트에 넘기는 오픈소스 데모입니다.
+- [AI스킬북: GitHub 공개 SKILL.md 에이전트 스킬 390여 종을 한국어로 정리한 디렉터리](../entries/2026-12.md#ai스킬북-github-공개-skillmd-에이전트-스킬-390여-종을-한국어로-정리한-디렉터리) (2026-12-28): agentskills.io 표준(SKILL.md)을 따르는 GitHub 공개 스킬 390여 종을 골라 설치 방법, 실제 사용 예시, 주의할 점을 한국어로 풀어 둔 무료 사이트입니다.
 - [Simon Willison의 Claude·OpenAI 모델로 게임 만들기 강연: "훨씬 더 재밌게" 한 줄이 1,000번 시뮬레이션 전투로](../entries/2026-12.md#simon-willison의-claudeopenai-모델로-게임-만들기-강연-훨씬-더-재밌게-한-줄이-1000번-시뮬레이션-전투로) (2026-12-28): AI Engineer가 Simon Willison이 Anthropic과 OpenAI 모델로 게임을 만든 경험을 다룬 Code Summit 강연 영상을 공개했습니다.
 - [Three.js 실시간 3D 씬을 4시간에 만든 AI 워크플로: 로컬 image-to-3D로 캐릭터 시작, 비전 크롭으로 다듬기](../entries/2026-12.md#threejs-실시간-3d-씬을-4시간에-만든-ai-워크플로-로컬-image-to-3d로-캐릭터-시작-비전-크롭으로-다듬기) (2026-12-26): 유료 에셋 없이 16GB VRAM GPU와 AI 코딩 모델, 직접 쌓은 스킬·도구로 지붕 위 닌자 실시간 3D 씬을 약 4시간에 만든 제작기입니다.
 - [OpenAI Codex·ChatGPT, 사운드 기능 통합 후 MIDI·악보·코드 기반 직접 작곡 거부 이슈](../entries/2026-12.md#openai-codexchatgpt-사운드-기능-통합-후-midi악보코드-기반-직접-작곡-거부-이슈) (2026-12-24): OpenAI가 새 사운드(Sound) 기능을 통합한 뒤 Codex CLI(0.179.0, Astra-6.3)와 ChatGPT에서 저작권 문제가 없는 오리지널 음악도 MIDI·악보·코드 형태로 직접 작곡해 달라는 요청을 거부하거나 오디오 생성 후 전사하려는 회귀 버그가 보고되었습니다.

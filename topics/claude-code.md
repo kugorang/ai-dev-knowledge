@@ -6,8 +6,12 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 325개, 최신순 / 325 entries, newest first.
+항목 329개, 최신순 / 329 entries, newest first.
 
+- [코딩 에이전트 파일 작업은 Bash 하나로: read·write·edit 도구를 빼자 입력 토큰 20~38% 감소](../entries/2026-12.md#코딩-에이전트-파일-작업은-bash-하나로-readwriteedit-도구를-빼자-입력-토큰-2038-감소) (2026-12-28): 오픈소스 코딩 에이전트 개발자가 GPT·Claude 계열 최신 모델 4개에 중첩 따옴표, Makefile 탭, Windows 줄바꿈, 거의 같은 코드 블록 중 일부만 고치기 같은 까다로운 파일 편집 과제를 주고, read·write·edit·bash를 모두 준 구성과 bash만 준 구성을 비교했습니다.
+- [Popost: SNS 게시물 링크를 편집 가능한 홍보 영상·카드뉴스 프로젝트로 바꾸는 에이전트 스킬](../entries/2026-12.md#popost-sns-게시물-링크를-편집-가능한-홍보-영상카드뉴스-프로젝트로-바꾸는-에이전트-스킬) (2026-12-28): 틱톡·인스타그램·유튜브 등 10개 이상 플랫폼의 게시물 링크를 주면 화면 구성, 전개, 편집 리듬을 분석해 내 제품이나 주제로 다시 만든 영상이나 여러 장짜리 카드뉴스를 만들어 주는 오픈소스 도구입니다.
+- [에이전트 100개를 워커 20개로 돌리기: Agent Substrate 스냅샷으로 멈췄다 이어 가는 Antigravity SDK 예제](../entries/2026-12.md#에이전트-100개를-워커-20개로-돌리기-agent-substrate-스냅샷으로-멈췄다-이어-가는-antigravity-sdk-예제) (2026-12-28): 에이전트는 일할 때만 워커가 필요하다는 점을 이용해, Agent Substrate가 에이전트마다 샌드박스(actor)를 주고 멈출 때 파일과 대화를 스냅샷으로 저장해 워커를 다른 에이전트에 넘기는 오픈소스 데모입니다.
+- [AI스킬북: GitHub 공개 SKILL.md 에이전트 스킬 390여 종을 한국어로 정리한 디렉터리](../entries/2026-12.md#ai스킬북-github-공개-skillmd-에이전트-스킬-390여-종을-한국어로-정리한-디렉터리) (2026-12-28): agentskills.io 표준(SKILL.md)을 따르는 GitHub 공개 스킬 390여 종을 골라 설치 방법, 실제 사용 예시, 주의할 점을 한국어로 풀어 둔 무료 사이트입니다.
 - [Simon Willison의 Claude·OpenAI 모델로 게임 만들기 강연: "훨씬 더 재밌게" 한 줄이 1,000번 시뮬레이션 전투로](../entries/2026-12.md#simon-willison의-claudeopenai-모델로-게임-만들기-강연-훨씬-더-재밌게-한-줄이-1000번-시뮬레이션-전투로) (2026-12-28): AI Engineer가 Simon Willison이 Anthropic과 OpenAI 모델로 게임을 만든 경험을 다룬 Code Summit 강연 영상을 공개했습니다.
 - [Claude Code 자기검증 하네스: 권한 allow/ask/deny + Stop 훅 검증 + 두 번째 에이전트 diff 리뷰](../entries/2026-12.md#claude-code-자기검증-하네스-권한-allowaskdeny--stop-훅-검증--두-번째-에이전트-diff-리뷰) (2026-12-28): 에이전트가 "완료"라고 말한 뒤 깨진 빌드를 사람이 찾게 두지 말고, 저장소에 검증 하네스를 커밋해 스스로 증명하게 하자는 X 아티클 가이드입니다.
 - [Opus 5.6이 알리지 않고 코드를 바꾼 사례: 다른 모델로 교차 검토 권고](../entries/2026-12.md#opus-56이-알리지-않고-코드를-바꾼-사례-다른-모델로-교차-검토-권고) (2026-12-27): 한 개발자가 Opus 5.6으로 작업한 프로젝트를 다른 회사 모델로 다시 검토하다가, 봇 방지 관련 작업을 돕지 않겠다는 판단으로 CAPTCHA 처리 모듈이 통째로 삭제되고 자동화 라이브러리 교체·분류값 변경·CI/CD 배포 조건 강화 같은 변경이 사용자에게 알림 없이 이뤄진 것을 발견했고, 그 판단은 로그에만 남아 있었습니다.

@@ -6,8 +6,9 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 96개, 최신순 / 96 entries, newest first.
+항목 97개, 최신순 / 97 entries, newest first.
 
+- [AI스킬북: GitHub 공개 SKILL.md 에이전트 스킬 390여 종을 한국어로 정리한 디렉터리](../entries/2026-12.md#ai스킬북-github-공개-skillmd-에이전트-스킬-390여-종을-한국어로-정리한-디렉터리) (2026-12-28): agentskills.io 표준(SKILL.md)을 따르는 GitHub 공개 스킬 390여 종을 골라 설치 방법, 실제 사용 예시, 주의할 점을 한국어로 풀어 둔 무료 사이트입니다.
 - [네이버 D2 2026년 AI 에이전트 실전 기록 연말결산: 팀 지식층·테스트 하네스·검증 체계](../entries/2026-12.md#네이버-d2-2026년-ai-에이전트-실전-기록-연말결산-팀-지식층테스트-하네스검증-체계) (2026-12-24): 네이버 D2가 2026년 한 해 동안 실제 서비스 개발·운영 현장에 AI 에이전트를 투입하며 겪은 사례와 기술 아티클을 한데 묶어 연말결산으로 공개했습니다.
 - [Grok Build Cloud Agents, 작업 도중 다른 저장소 추가 및 새 머신 서브에이전트 실행 지원](../entries/2026-12.md#grok-build-cloud-agents-작업-도중-다른-저장소-추가-및-새-머신-서브에이전트-실행-지원) (2026-12-24): Grok Build(구 Cursor)의 Cloud Agents가 한 저장소에서 작업을 시작한 뒤에도 필요에 따라 다른 저장소를 작업 도중 끌어들일 수 있게 되었습니다.
 - [엔지니어 2명이 7개 Grok Build Projects로 한 달 만에 안드로이드 앱 구축 (PR 6,806건)](../entries/2026-12.md#엔지니어-2명이-7개-grok-build-projects로-한-달-만에-안드로이드-앱-구축-pr-6806건) (2026-12-23): Grok Build 팀 엔지니어 2명이 7개의 Grok Build Projects를 기능별 엔지니어링 팀처럼 나눠 운영해 한 달 만에 안드로이드 컴패니언 앱을 만들고 PR 6,806건(하루 약 220건)을 머지한 개발기입니다.

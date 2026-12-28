@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 123개, 최신순 / 123 entries, newest first.
+항목 124개, 최신순 / 124 entries, newest first.
 
+- [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.
 - [Boris Cherny의 2026년 말 Claude Code 실전 워크플로 12가지](../entries/2026-12.md#boris-cherny의-2026년-말-claude-code-실전-워크플로-12가지) (2026-12-24): Claude Code 창시자 Boris Cherny가 최신 모델과 기능에 맞춰 달라진 자신의 실전 사용법 12가지를 공개했습니다.
 - [Claude Opus 5.6 + Higgsfield MCP + Houdini·Blender 4K 3D 씬 제작 파이프라인](../entries/2026-12.md#claude-opus-56--higgsfield-mcp--houdiniblender-4k-3d-씬-제작-파이프라인) (2026-12-23): Claude Opus 5.6에 Higgsfield MCP를 연결해 20cm 도자기 전사 두 명이 다탁 위에서 싸우는 3D 영상을 코드 기반으로 제작한 작업 기록입니다.
 - [Claude Code 설정을 Google Antigravity로 비파괴 마이그레이션하는 공식 가이드](../entries/2026-12.md#claude-code-설정을-google-antigravity로-비파괴-마이그레이션하는-공식-가이드) (2026-12-23): Google Antigravity 앱 내장 마이그레이션 기능을 쓰면 Claude Code의 MCP 서버, 스킬, 슬래시 명령어, 커스텀 서브에이전트, `CLAUDE.md` 지침을 CLI 없이 그대로 가져올 수 있다.

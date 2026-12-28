@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 91개, 최신순 / 91 entries, newest first.
+항목 92개, 최신순 / 92 entries, newest first.
 
+- [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.
 - [Three.js 실시간 3D 씬을 4시간에 만든 AI 워크플로: 로컬 image-to-3D로 캐릭터 시작, 비전 크롭으로 다듬기](../entries/2026-12.md#threejs-실시간-3d-씬을-4시간에-만든-ai-워크플로-로컬-image-to-3d로-캐릭터-시작-비전-크롭으로-다듬기) (2026-12-26): 유료 에셋 없이 16GB VRAM GPU와 AI 코딩 모델, 직접 쌓은 스킬·도구로 지붕 위 닌자 실시간 3D 씬을 약 4시간에 만든 제작기입니다.
 - [Opus 5.6 설명 영상 품질을 올리는 프롬프트 한 줄](../entries/2026-12.md#opus-56-설명-영상-품질을-올리는-프롬프트-한-줄) (2026-12-25): Anthropic의 Alex Albert가 Opus 5.6에게 설명(explainer) 영상을 만들게 할 때 시청자 관점을 잡아 주는 문장을 추가하면 결과가 훨씬 좋아진다는 팁을 공유했습니다.
 - [ChatGPT·Codex 사운드 생성 업그레이드: 게임·영상용 스테레오 효과음·앰비언스·음악 레이어링](../entries/2026-12.md#chatgptcodex-사운드-생성-업그레이드-게임영상용-스테레오-효과음앰비언스음악-레이어링) (2026-12-24): OpenAI가 ChatGPT와 Codex의 사운드 생성 기능을 업그레이드해 게임·영상·가상 월드용 효과음(SFX), 환경음(앰비언스), 기악 음악, 음성을 고음질 스테레오로 생성하고 레이어링할 수 있게 했습니다.
