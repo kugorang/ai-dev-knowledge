@@ -6,8 +6,14 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 212개, 최신순 / 212 entries, newest first.
+항목 218개, 최신순 / 218 entries, newest first.
 
+- [Codex Cloud에서 아이폰만으로 iOS 앱을 만들고 라이브 미리보기로 반복 수정](../entries/2026-12.md#codex-cloud에서-아이폰만으로-ios-앱을-만들고-라이브-미리보기로-반복-수정) (2026-12-29): OpenAI가 Codex Cloud에서 데스크톱이나 모바일로 원하는 iOS 앱을 설명하면 채팅 옆의 라이브 미리보기로 앱을 직접 만져 보며 고쳐 나갈 수 있다고 발표했습니다.
+- [에이전트를 자율적으로 돌리기 위한 기본 스킬 3개: /design-principles·/project-goals·/empirical-research](../entries/2026-12.md#에이전트를-자율적으로-돌리기-위한-기본-스킬-3개-design-principlesproject-goalsempirical-research) (2026-12-29): 한 개발자가 새 프로젝트에서 세 가지 스킬만 두고 쓰는 구성을 소개했습니다.
+- [FastAPI에 MCP 내장: app.mcp()로 앱 안에 FastMCP 서버를 열고 에이전트용 도구 노출](../entries/2026-12.md#fastapi에-mcp-내장-appmcp로-앱-안에-fastmcp-서버를-열고-에이전트용-도구-노출) (2026-12-28): FastAPI가 mcp 추가 패키지(fastapi[standard,mcp])로 FastMCP 기반 MCP 서버를 공식 지원합니다.
+- [Google AI Studio, Antigravity·Codex·Claude Code 등 원하는 코딩 에이전트에서 무료 배포 지원 예고](../entries/2026-12.md#google-ai-studio-antigravitycodexclaude-code-등-원하는-코딩-에이전트에서-무료-배포-지원-예고) (2026-12-28): Google AI Studio 쪽 책임자가 곧 Antigravity, Codex, Claude Code, OpenCode 등 어떤 코딩 에이전트에서든 Google AI Studio로 앱을 무료 배포할 수 있게 된다고 예고했습니다.
+- [Codex 하위 에이전트 5개를 가상 방문자로 풀어 페이지 UX 점검하고, 문제를 객관식 질문으로 받기](../entries/2026-12.md#codex-하위-에이전트-5개를-가상-방문자로-풀어-페이지-ux-점검하고-문제를-객관식-질문으로-받기) (2026-12-28): 작성자는 Codex 사용 한도가 넉넉할 때 오래 미뤄 둔 페이지를 고치는 데 쓰는 프롬프트를 공유했습니다.
+- [OpenGame Game Character Database: 리깅·애니메이션된 3D 캐릭터를 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-character-database-리깅애니메이션된-3d-캐릭터를-mcp로-코딩-에이전트에-연결) (2026-12-28): 게임용으로 리깅과 애니메이션이 끝난 3D 캐릭터를 찾아 쓸 수 있는 데이터베이스가 원격 HTTP MCP 서버로 공개됐고, API 키 없이 MCP 설정에 주소만 추가하면 됩니다.
 - [코딩 에이전트 파일 작업은 Bash 하나로: read·write·edit 도구를 빼자 입력 토큰 20~38% 감소](../entries/2026-12.md#코딩-에이전트-파일-작업은-bash-하나로-readwriteedit-도구를-빼자-입력-토큰-2038-감소) (2026-12-28): 오픈소스 코딩 에이전트 개발자가 GPT·Claude 계열 최신 모델 4개에 중첩 따옴표, Makefile 탭, Windows 줄바꿈, 거의 같은 코드 블록 중 일부만 고치기 같은 까다로운 파일 편집 과제를 주고, read·write·edit·bash를 모두 준 구성과 bash만 준 구성을 비교했습니다.
 - [Popost: SNS 게시물 링크를 편집 가능한 홍보 영상·카드뉴스 프로젝트로 바꾸는 에이전트 스킬](../entries/2026-12.md#popost-sns-게시물-링크를-편집-가능한-홍보-영상카드뉴스-프로젝트로-바꾸는-에이전트-스킬) (2026-12-28): 틱톡·인스타그램·유튜브 등 10개 이상 플랫폼의 게시물 링크를 주면 화면 구성, 전개, 편집 리듬을 분석해 내 제품이나 주제로 다시 만든 영상이나 여러 장짜리 카드뉴스를 만들어 주는 오픈소스 도구입니다.
 - [에이전트 100개를 워커 20개로 돌리기: Agent Substrate 스냅샷으로 멈췄다 이어 가는 Antigravity SDK 예제](../entries/2026-12.md#에이전트-100개를-워커-20개로-돌리기-agent-substrate-스냅샷으로-멈췄다-이어-가는-antigravity-sdk-예제) (2026-12-28): 에이전트는 일할 때만 워커가 필요하다는 점을 이용해, Agent Substrate가 에이전트마다 샌드박스(actor)를 주고 멈출 때 파일과 대화를 스냅샷으로 저장해 워커를 다른 에이전트에 넘기는 오픈소스 데모입니다.

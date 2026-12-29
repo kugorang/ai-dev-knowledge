@@ -6,8 +6,15 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 461개, 최신순 / 461 entries, newest first.
+항목 468개, 최신순 / 468 entries, newest first.
 
+- [에이전트를 자율적으로 돌리기 위한 기본 스킬 3개: /design-principles·/project-goals·/empirical-research](../entries/2026-12.md#에이전트를-자율적으로-돌리기-위한-기본-스킬-3개-design-principlesproject-goalsempirical-research) (2026-12-29): 한 개발자가 새 프로젝트에서 세 가지 스킬만 두고 쓰는 구성을 소개했습니다.
+- [FastAPI에 MCP 내장: app.mcp()로 앱 안에 FastMCP 서버를 열고 에이전트용 도구 노출](../entries/2026-12.md#fastapi에-mcp-내장-appmcp로-앱-안에-fastmcp-서버를-열고-에이전트용-도구-노출) (2026-12-28): FastAPI가 mcp 추가 패키지(fastapi[standard,mcp])로 FastMCP 기반 MCP 서버를 공식 지원합니다.
+- [Google AI Studio, Antigravity·Codex·Claude Code 등 원하는 코딩 에이전트에서 무료 배포 지원 예고](../entries/2026-12.md#google-ai-studio-antigravitycodexclaude-code-등-원하는-코딩-에이전트에서-무료-배포-지원-예고) (2026-12-28): Google AI Studio 쪽 책임자가 곧 Antigravity, Codex, Claude Code, OpenCode 등 어떤 코딩 에이전트에서든 Google AI Studio로 앱을 무료 배포할 수 있게 된다고 예고했습니다.
+- [Codex 하위 에이전트 5개를 가상 방문자로 풀어 페이지 UX 점검하고, 문제를 객관식 질문으로 받기](../entries/2026-12.md#codex-하위-에이전트-5개를-가상-방문자로-풀어-페이지-ux-점검하고-문제를-객관식-질문으로-받기) (2026-12-28): 작성자는 Codex 사용 한도가 넉넉할 때 오래 미뤄 둔 페이지를 고치는 데 쓰는 프롬프트를 공유했습니다.
+- [한 달 PR 4,000개를 내는 개발자의 방식: 리뷰는 린트·규칙으로 앞당기고, 핵심 UX만 사람이 붙잡기](../entries/2026-12.md#한-달-pr-4000개를-내는-개발자의-방식-리뷰는-린트규칙으로-앞당기고-핵심-ux만-사람이-붙잡기) (2026-12-28): YC 인터뷰에 나온 한 개발자는 기능 하나를 Slack 스레드 안에서 끝내며, 요구 사항이나 참고 영상을 던지면 에이전트가 클라우드 VM에서 직접 실행해 스크린샷·녹화로 결과를 돌려주고 사람은 그것만 검수한다고 설명했습니다.
+- [OpenGame Game Character Database: 리깅·애니메이션된 3D 캐릭터를 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-character-database-리깅애니메이션된-3d-캐릭터를-mcp로-코딩-에이전트에-연결) (2026-12-28): 게임용으로 리깅과 애니메이션이 끝난 3D 캐릭터를 찾아 쓸 수 있는 데이터베이스가 원격 HTTP MCP 서버로 공개됐고, API 키 없이 MCP 설정에 주소만 추가하면 됩니다.
+- [해커톤 종합 우승 사례로 본 SDD + ralph-loop: 오전엔 사람이 스펙, 오후엔 새 세션이 구현·검증 반복](../entries/2026-12.md#해커톤-종합-우승-사례로-본-sdd--ralph-loop-오전엔-사람이-스펙-오후엔-새-세션이-구현검증-반복) (2026-12-28): IDE 없이 터미널과 AI 에이전트만 쓰는 12시간 해커톤에서 종합 우승한 팀이 발표 자료를 공개했습니다.
 - [개인 '소프트웨어 공장': 읽기 전용 계정의 에이전트는 PR만 올리고, 머지하면 CI·ArgoCD가 배포](../entries/2026-12.md#개인-소프트웨어-공장-읽기-전용-계정의-에이전트는-pr만-올리고-머지하면-ciargocd가-배포) (2026-12-28): 사이드 프로젝트 웹앱을 바이브 코딩하는 개발자가 집 서버의 단일 노드 k3s에 Forgejo(모든 앱 저장소와 클러스터 설정 저장소)를 올리고, 에이전트는 별도 Incus 개발 컨테이너에서 읽기 전용 Forgejo 계정으로 포크와 PR만 할 수 있게 해 직접 머지·배포는 못 하도록 막은 구성을 소개했습니다.
 - [토큰을 아끼는 에이전트 작업 원칙: 확정적인 일은 스크립트로, 불확실한 일만 모델에게](../entries/2026-12.md#토큰을-아끼는-에이전트-작업-원칙-확정적인-일은-스크립트로-불확실한-일만-모델에게) (2026-12-28): 토큰 한도가 빠듯한 상황이라면 동시에 진행하는 프로젝트를 한두 개로 줄이고, 단순 스크립트로 풀 수 있는 일에는 모델을 쓰지 않는다는 한 개발자의 인터뷰 답변을 바탕으로 정리한 작업 원칙입니다.
 - [코딩 에이전트 파일 작업은 Bash 하나로: read·write·edit 도구를 빼자 입력 토큰 20~38% 감소](../entries/2026-12.md#코딩-에이전트-파일-작업은-bash-하나로-readwriteedit-도구를-빼자-입력-토큰-2038-감소) (2026-12-28): 오픈소스 코딩 에이전트 개발자가 GPT·Claude 계열 최신 모델 4개에 중첩 따옴표, Makefile 탭, Windows 줄바꿈, 거의 같은 코드 블록 중 일부만 고치기 같은 까다로운 파일 편집 과제를 주고, read·write·edit·bash를 모두 준 구성과 bash만 준 구성을 비교했습니다.

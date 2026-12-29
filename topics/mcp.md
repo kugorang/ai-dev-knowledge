@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 124개, 최신순 / 124 entries, newest first.
+항목 126개, 최신순 / 126 entries, newest first.
 
+- [FastAPI에 MCP 내장: app.mcp()로 앱 안에 FastMCP 서버를 열고 에이전트용 도구 노출](../entries/2026-12.md#fastapi에-mcp-내장-appmcp로-앱-안에-fastmcp-서버를-열고-에이전트용-도구-노출) (2026-12-28): FastAPI가 mcp 추가 패키지(fastapi[standard,mcp])로 FastMCP 기반 MCP 서버를 공식 지원합니다.
+- [OpenGame Game Character Database: 리깅·애니메이션된 3D 캐릭터를 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-character-database-리깅애니메이션된-3d-캐릭터를-mcp로-코딩-에이전트에-연결) (2026-12-28): 게임용으로 리깅과 애니메이션이 끝난 3D 캐릭터를 찾아 쓸 수 있는 데이터베이스가 원격 HTTP MCP 서버로 공개됐고, API 키 없이 MCP 설정에 주소만 추가하면 됩니다.
 - [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.
 - [Boris Cherny의 2026년 말 Claude Code 실전 워크플로 12가지](../entries/2026-12.md#boris-cherny의-2026년-말-claude-code-실전-워크플로-12가지) (2026-12-24): Claude Code 창시자 Boris Cherny가 최신 모델과 기능에 맞춰 달라진 자신의 실전 사용법 12가지를 공개했습니다.
 - [Claude Opus 5.6 + Higgsfield MCP + Houdini·Blender 4K 3D 씬 제작 파이프라인](../entries/2026-12.md#claude-opus-56--higgsfield-mcp--houdiniblender-4k-3d-씬-제작-파이프라인) (2026-12-23): Claude Opus 5.6에 Higgsfield MCP를 연결해 20cm 도자기 전사 두 명이 다탁 위에서 싸우는 3D 영상을 코드 기반으로 제작한 작업 기록입니다.
