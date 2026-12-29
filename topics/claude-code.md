@@ -6,8 +6,10 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 334개, 최신순 / 334 entries, newest first.
+항목 336개, 최신순 / 336 entries, newest first.
 
+- [Firebase 에이전트 스킬·MCP로 AI Logic 연결과 App Check 디버그 토큰 설정 자동화](../entries/2026-12.md#firebase-에이전트-스킬mcp로-ai-logic-연결과-app-check-디버그-토큰-설정-자동화) (2026-12-29): Firebase가 코딩 에이전트에 Firebase 스킬과 MCP 서버를 붙이면 앱을 Firebase AI Logic으로 Gemini Developer API에 연결하는 작업을 에이전트가 직접 할 수 있다고 소개했다.
+- [OpenMontage: Claude Code·Codex·Cursor를 영상 제작 파이프라인으로 바꾸는 오픈소스](../entries/2026-12.md#openmontage-claude-codecodexcursor를-영상-제작-파이프라인으로-바꾸는-오픈소스) (2026-12-29): OpenMontage는 코딩 에이전트에게 평범한 문장으로 요청하면 대본, 모션 그래픽, 내레이션, 자막, 비트 컷, 더빙, 최종 렌더링까지 한 번에 처리하게 해 주는 오픈소스 영상 제작 시스템으로, 참고 영상을 넣으면 템포와 훅, 컷 구성을 분석해서 같은 스타일로 내 주제에 맞는 새 영상을 만든다.
 - [에이전트를 자율적으로 돌리기 위한 기본 스킬 3개: /design-principles·/project-goals·/empirical-research](../entries/2026-12.md#에이전트를-자율적으로-돌리기-위한-기본-스킬-3개-design-principlesproject-goalsempirical-research) (2026-12-29): 한 개발자가 새 프로젝트에서 세 가지 스킬만 두고 쓰는 구성을 소개했습니다.
 - [FastAPI에 MCP 내장: app.mcp()로 앱 안에 FastMCP 서버를 열고 에이전트용 도구 노출](../entries/2026-12.md#fastapi에-mcp-내장-appmcp로-앱-안에-fastmcp-서버를-열고-에이전트용-도구-노출) (2026-12-28): FastAPI가 mcp 추가 패키지(fastapi[standard,mcp])로 FastMCP 기반 MCP 서버를 공식 지원합니다.
 - [Google AI Studio, Antigravity·Codex·Claude Code 등 원하는 코딩 에이전트에서 무료 배포 지원 예고](../entries/2026-12.md#google-ai-studio-antigravitycodexclaude-code-등-원하는-코딩-에이전트에서-무료-배포-지원-예고) (2026-12-28): Google AI Studio 쪽 책임자가 곧 Antigravity, Codex, Claude Code, OpenCode 등 어떤 코딩 에이전트에서든 Google AI Studio로 앱을 무료 배포할 수 있게 된다고 예고했습니다.

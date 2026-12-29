@@ -6,8 +6,9 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 93개, 최신순 / 93 entries, newest first.
+항목 94개, 최신순 / 94 entries, newest first.
 
+- [OpenMontage: Claude Code·Codex·Cursor를 영상 제작 파이프라인으로 바꾸는 오픈소스](../entries/2026-12.md#openmontage-claude-codecodexcursor를-영상-제작-파이프라인으로-바꾸는-오픈소스) (2026-12-29): OpenMontage는 코딩 에이전트에게 평범한 문장으로 요청하면 대본, 모션 그래픽, 내레이션, 자막, 비트 컷, 더빙, 최종 렌더링까지 한 번에 처리하게 해 주는 오픈소스 영상 제작 시스템으로, 참고 영상을 넣으면 템포와 훅, 컷 구성을 분석해서 같은 스타일로 내 주제에 맞는 새 영상을 만든다.
 - [OpenGame Game Character Database: 리깅·애니메이션된 3D 캐릭터를 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-character-database-리깅애니메이션된-3d-캐릭터를-mcp로-코딩-에이전트에-연결) (2026-12-28): 게임용으로 리깅과 애니메이션이 끝난 3D 캐릭터를 찾아 쓸 수 있는 데이터베이스가 원격 HTTP MCP 서버로 공개됐고, API 키 없이 MCP 설정에 주소만 추가하면 됩니다.
 - [Simon Willison의 Claude·OpenAI 모델로 게임 만들기 강연: "훨씬 더 재밌게" 한 줄이 1,000번 시뮬레이션 전투로](../entries/2026-12.md#simon-willison의-claudeopenai-모델로-게임-만들기-강연-훨씬-더-재밌게-한-줄이-1000번-시뮬레이션-전투로) (2026-12-28): AI Engineer가 Simon Willison이 Anthropic과 OpenAI 모델로 게임을 만든 경험을 다룬 Code Summit 강연 영상을 공개했습니다.
 - [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.

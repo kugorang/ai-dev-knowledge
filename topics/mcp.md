@@ -6,8 +6,10 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 126개, 최신순 / 126 entries, newest first.
+항목 128개, 최신순 / 128 entries, newest first.
 
+- [Firebase 에이전트 스킬·MCP로 AI Logic 연결과 App Check 디버그 토큰 설정 자동화](../entries/2026-12.md#firebase-에이전트-스킬mcp로-ai-logic-연결과-app-check-디버그-토큰-설정-자동화) (2026-12-29): Firebase가 코딩 에이전트에 Firebase 스킬과 MCP 서버를 붙이면 앱을 Firebase AI Logic으로 Gemini Developer API에 연결하는 작업을 에이전트가 직접 할 수 있다고 소개했다.
+- [Grok University: Grok Bot·Grok Build 무료 공식 강좌 허브](../entries/2026-12.md#grok-university-grok-botgrok-build-무료-공식-강좌-허브) (2026-12-28): SpaceXSI 팀이 Grok Bot과 Grok Build 무료 강좌, 글, 웨비나를 한곳에 모은 Grok University(learn.grok.com)를 열었다.
 - [FastAPI에 MCP 내장: app.mcp()로 앱 안에 FastMCP 서버를 열고 에이전트용 도구 노출](../entries/2026-12.md#fastapi에-mcp-내장-appmcp로-앱-안에-fastmcp-서버를-열고-에이전트용-도구-노출) (2026-12-28): FastAPI가 mcp 추가 패키지(fastapi[standard,mcp])로 FastMCP 기반 MCP 서버를 공식 지원합니다.
 - [OpenGame Game Character Database: 리깅·애니메이션된 3D 캐릭터를 MCP로 코딩 에이전트에 연결](../entries/2026-12.md#opengame-game-character-database-리깅애니메이션된-3d-캐릭터를-mcp로-코딩-에이전트에-연결) (2026-12-28): 게임용으로 리깅과 애니메이션이 끝난 3D 캐릭터를 찾아 쓸 수 있는 데이터베이스가 원격 HTTP MCP 서버로 공개됐고, API 키 없이 MCP 설정에 주소만 추가하면 됩니다.
 - [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.

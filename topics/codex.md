@@ -6,8 +6,10 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 218개, 최신순 / 218 entries, newest first.
+항목 220개, 최신순 / 220 entries, newest first.
 
+- [Codex로 코드베이스 속도 끌어올리는 10단계 워크플로](../entries/2026-12.md#codex로-코드베이스-속도-끌어올리는-10단계-워크플로) (2026-12-29): Codex 세션 기록(~/.codex, config.toml, AGENTS.md)을 길게 남겨 두고 이를 근거로 계산 병목, 느린 도구 호출, 반복되는 실패를 감사한 뒤, 항목마다 작은 PR로 쪼개 고치는 10단계 절차를 슬라이드로 정리한 글이다.
+- [OpenMontage: Claude Code·Codex·Cursor를 영상 제작 파이프라인으로 바꾸는 오픈소스](../entries/2026-12.md#openmontage-claude-codecodexcursor를-영상-제작-파이프라인으로-바꾸는-오픈소스) (2026-12-29): OpenMontage는 코딩 에이전트에게 평범한 문장으로 요청하면 대본, 모션 그래픽, 내레이션, 자막, 비트 컷, 더빙, 최종 렌더링까지 한 번에 처리하게 해 주는 오픈소스 영상 제작 시스템으로, 참고 영상을 넣으면 템포와 훅, 컷 구성을 분석해서 같은 스타일로 내 주제에 맞는 새 영상을 만든다.
 - [Codex Cloud에서 아이폰만으로 iOS 앱을 만들고 라이브 미리보기로 반복 수정](../entries/2026-12.md#codex-cloud에서-아이폰만으로-ios-앱을-만들고-라이브-미리보기로-반복-수정) (2026-12-29): OpenAI가 Codex Cloud에서 데스크톱이나 모바일로 원하는 iOS 앱을 설명하면 채팅 옆의 라이브 미리보기로 앱을 직접 만져 보며 고쳐 나갈 수 있다고 발표했습니다.
 - [에이전트를 자율적으로 돌리기 위한 기본 스킬 3개: /design-principles·/project-goals·/empirical-research](../entries/2026-12.md#에이전트를-자율적으로-돌리기-위한-기본-스킬-3개-design-principlesproject-goalsempirical-research) (2026-12-29): 한 개발자가 새 프로젝트에서 세 가지 스킬만 두고 쓰는 구성을 소개했습니다.
 - [FastAPI에 MCP 내장: app.mcp()로 앱 안에 FastMCP 서버를 열고 에이전트용 도구 노출](../entries/2026-12.md#fastapi에-mcp-내장-appmcp로-앱-안에-fastmcp-서버를-열고-에이전트용-도구-노출) (2026-12-28): FastAPI가 mcp 추가 패키지(fastapi[standard,mcp])로 FastMCP 기반 MCP 서버를 공식 지원합니다.

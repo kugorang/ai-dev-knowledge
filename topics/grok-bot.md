@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 86개, 최신순 / 86 entries, newest first.
+항목 87개, 최신순 / 87 entries, newest first.
 
+- [Grok University: Grok Bot·Grok Build 무료 공식 강좌 허브](../entries/2026-12.md#grok-university-grok-botgrok-build-무료-공식-강좌-허브) (2026-12-28): SpaceXSI 팀이 Grok Bot과 Grok Build 무료 강좌, 글, 웨비나를 한곳에 모은 Grok University(learn.grok.com)를 열었다.
 - [Grok Bot 편의 기능 업데이트: 선제적 작업 탐색·웹페이지 변경 감지·전화 걸기](../entries/2026-12.md#grok-bot-편의-기능-업데이트-선제적-작업-탐색웹페이지-변경-감지전화-걸기) (2026-12-24): Grok Bot이 연결된 도구들을 살펴 처리할 일을 먼저 찾아내고 실행 전 사용자에게 확인을 구하는 방식으로 더 능동적이게 업데이트되었습니다.
 - [Grok Build Cloud Agents, 작업 도중 다른 저장소 추가 및 새 머신 서브에이전트 실행 지원](../entries/2026-12.md#grok-build-cloud-agents-작업-도중-다른-저장소-추가-및-새-머신-서브에이전트-실행-지원) (2026-12-24): Grok Build(구 Cursor)의 Cloud Agents가 한 저장소에서 작업을 시작한 뒤에도 필요에 따라 다른 저장소를 작업 도중 끌어들일 수 있게 되었습니다.
 - [Grok Bot과 Grok Build를 어시스턴트에서 소프트웨어 팩토리로 확장하는 3단계 워크플로](../entries/2026-12.md#grok-bot과-grok-build를-어시스턴트에서-소프트웨어-팩토리로-확장하는-3단계-워크플로) (2026-12-23): Grok Bot과 Grok Build의 역할 차이를 구분하고 두 도구를 함께 묶어 1단계(단일 어시스턴트) → 2단계(특정 업무를 맡은 봇) → 3단계(봇 팀 기반 소프트웨어 팩토리)로 발전시키는 실전 가이드입니다.
