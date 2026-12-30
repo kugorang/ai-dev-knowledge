@@ -6,8 +6,11 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 336개, 최신순 / 336 entries, newest first.
+항목 339개, 최신순 / 339 entries, newest first.
 
+- [MoveKit: 운동 711종·3D 미리보기를 코딩 에이전트에 붙이는 오픈소스 DB·MCP·스킬](../entries/2026-12.md#movekit-운동-711종3d-미리보기를-코딩-에이전트에-붙이는-오픈소스-dbmcp스킬) (2026-12-30): MoveKit이 운동 711종(13개 언어, 근육 16개 그룹, 장비 29종)과 인터랙티브 3D 미리보기, 워터마크 없는 샘플 애니메이션 12개, JSON·CSV 데이터를 담은 운동 데이터베이스를 오픈소스로 공개했다.
+- [7일 4,654커밋에 되돌림 1건: poteto식 교차 검증·머지 큐 세팅을 내 프로젝트에 옮기는 프롬프트](../entries/2026-12.md#7일-4654커밋에-되돌림-1건-poteto식-교차-검증머지-큐-세팅을-내-프로젝트에-옮기는-프롬프트) (2026-12-29): poteto가 Grok Build Projects로 운영한 새 프로젝트 통계(7일 4,654커밋, 되돌림 1건)를 바탕으로 구조를 정리한 글이다.
+- [poteto 워크숍 정리: 에이전트 1개 감시에서 20개 자동 머지로 가는 5가지 세팅(검증 스킬·기능 맵·블라인드 eval)](../entries/2026-12.md#poteto-워크숍-정리-에이전트-1개-감시에서-20개-자동-머지로-가는-5가지-세팅검증-스킬기능-맵블라인드-eval) (2026-12-29): Lauren Tan(@poteto)의 1시간 워크숍을 한국어로 정리한 글이다.
 - [Firebase 에이전트 스킬·MCP로 AI Logic 연결과 App Check 디버그 토큰 설정 자동화](../entries/2026-12.md#firebase-에이전트-스킬mcp로-ai-logic-연결과-app-check-디버그-토큰-설정-자동화) (2026-12-29): Firebase가 코딩 에이전트에 Firebase 스킬과 MCP 서버를 붙이면 앱을 Firebase AI Logic으로 Gemini Developer API에 연결하는 작업을 에이전트가 직접 할 수 있다고 소개했다.
 - [OpenMontage: Claude Code·Codex·Cursor를 영상 제작 파이프라인으로 바꾸는 오픈소스](../entries/2026-12.md#openmontage-claude-codecodexcursor를-영상-제작-파이프라인으로-바꾸는-오픈소스) (2026-12-29): OpenMontage는 코딩 에이전트에게 평범한 문장으로 요청하면 대본, 모션 그래픽, 내레이션, 자막, 비트 컷, 더빙, 최종 렌더링까지 한 번에 처리하게 해 주는 오픈소스 영상 제작 시스템으로, 참고 영상을 넣으면 템포와 훅, 컷 구성을 분석해서 같은 스타일로 내 주제에 맞는 새 영상을 만든다.
 - [에이전트를 자율적으로 돌리기 위한 기본 스킬 3개: /design-principles·/project-goals·/empirical-research](../entries/2026-12.md#에이전트를-자율적으로-돌리기-위한-기본-스킬-3개-design-principlesproject-goalsempirical-research) (2026-12-29): 한 개발자가 새 프로젝트에서 세 가지 스킬만 두고 쓰는 구성을 소개했습니다.

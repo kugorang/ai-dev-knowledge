@@ -6,8 +6,10 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 100개, 최신순 / 100 entries, newest first.
+항목 102개, 최신순 / 102 entries, newest first.
 
+- [MoveKit: 운동 711종·3D 미리보기를 코딩 에이전트에 붙이는 오픈소스 DB·MCP·스킬](../entries/2026-12.md#movekit-운동-711종3d-미리보기를-코딩-에이전트에-붙이는-오픈소스-dbmcp스킬) (2026-12-30): MoveKit이 운동 711종(13개 언어, 근육 16개 그룹, 장비 29종)과 인터랙티브 3D 미리보기, 워터마크 없는 샘플 애니메이션 12개, JSON·CSV 데이터를 담은 운동 데이터베이스를 오픈소스로 공개했다.
+- [poteto 워크숍 정리: 에이전트 1개 감시에서 20개 자동 머지로 가는 5가지 세팅(검증 스킬·기능 맵·블라인드 eval)](../entries/2026-12.md#poteto-워크숍-정리-에이전트-1개-감시에서-20개-자동-머지로-가는-5가지-세팅검증-스킬기능-맵블라인드-eval) (2026-12-29): Lauren Tan(@poteto)의 1시간 워크숍을 한국어로 정리한 글이다.
 - [Firebase 에이전트 스킬·MCP로 AI Logic 연결과 App Check 디버그 토큰 설정 자동화](../entries/2026-12.md#firebase-에이전트-스킬mcp로-ai-logic-연결과-app-check-디버그-토큰-설정-자동화) (2026-12-29): Firebase가 코딩 에이전트에 Firebase 스킬과 MCP 서버를 붙이면 앱을 Firebase AI Logic으로 Gemini Developer API에 연결하는 작업을 에이전트가 직접 할 수 있다고 소개했다.
 - [OpenMontage: Claude Code·Codex·Cursor를 영상 제작 파이프라인으로 바꾸는 오픈소스](../entries/2026-12.md#openmontage-claude-codecodexcursor를-영상-제작-파이프라인으로-바꾸는-오픈소스) (2026-12-29): OpenMontage는 코딩 에이전트에게 평범한 문장으로 요청하면 대본, 모션 그래픽, 내레이션, 자막, 비트 컷, 더빙, 최종 렌더링까지 한 번에 처리하게 해 주는 오픈소스 영상 제작 시스템으로, 참고 영상을 넣으면 템포와 훅, 컷 구성을 분석해서 같은 스타일로 내 주제에 맞는 새 영상을 만든다.
 - [한 달 PR 4,000개를 내는 개발자의 방식: 리뷰는 린트·규칙으로 앞당기고, 핵심 UX만 사람이 붙잡기](../entries/2026-12.md#한-달-pr-4000개를-내는-개발자의-방식-리뷰는-린트규칙으로-앞당기고-핵심-ux만-사람이-붙잡기) (2026-12-28): YC 인터뷰에 나온 한 개발자는 기능 하나를 Slack 스레드 안에서 끝내며, 요구 사항이나 참고 영상을 던지면 에이전트가 클라우드 VM에서 직접 실행해 스크린샷·녹화로 결과를 돌려주고 사람은 그것만 검수한다고 설명했습니다.

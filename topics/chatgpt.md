@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 53개, 최신순 / 53 entries, newest first.
+항목 54개, 최신순 / 54 entries, newest first.
 
+- [OpenAI 가이드: Codex·GPT-6.3 Astra로 3D 월드 사운드 만들기(소리별 프롬프트·공간 음향·화면 동기화)](../entries/2026-12.md#openai-가이드-codexgpt-63-astra로-3d-월드-사운드-만들기소리별-프롬프트공간-음향화면-동기화) (2026-12-30): OpenAI 개발자 블로그가 ChatGPT·Codex의 사운드 생성으로 3D 월드·게임용 효과음·환경음·대사·음악을 만드는 방법을 사례로 정리했다.
 - [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.
 - [OpenAI Codex·ChatGPT, 사운드 기능 통합 후 MIDI·악보·코드 기반 직접 작곡 거부 이슈](../entries/2026-12.md#openai-codexchatgpt-사운드-기능-통합-후-midi악보코드-기반-직접-작곡-거부-이슈) (2026-12-24): OpenAI가 새 사운드(Sound) 기능을 통합한 뒤 Codex CLI(0.179.0, Astra-6.3)와 ChatGPT에서 저작권 문제가 없는 오리지널 음악도 MIDI·악보·코드 형태로 직접 작곡해 달라는 요청을 거부하거나 오디오 생성 후 전사하려는 회귀 버그가 보고되었습니다.
 - [ChatGPT·Codex 사운드 생성 업그레이드: 게임·영상용 스테레오 효과음·앰비언스·음악 레이어링](../entries/2026-12.md#chatgptcodex-사운드-생성-업그레이드-게임영상용-스테레오-효과음앰비언스음악-레이어링) (2026-12-24): OpenAI가 ChatGPT와 Codex의 사운드 생성 기능을 업그레이드해 게임·영상·가상 월드용 효과음(SFX), 환경음(앰비언스), 기악 음악, 음성을 고음질 스테레오로 생성하고 레이어링할 수 있게 했습니다.
