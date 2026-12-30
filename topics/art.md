@@ -6,8 +6,10 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 93개, 최신순 / 93 entries, newest first.
+항목 95개, 최신순 / 95 entries, newest first.
 
+- [Claude + GitHub 저장소 10개로 짜는 AI 애니메이션 제작 파이프라인(Higgsfield 스킬·Seedance 프롬프트·FFmpeg·Whisper)](../entries/2026-12.md#claude--github-저장소-10개로-짜는-ai-애니메이션-제작-파이프라인higgsfield-스킬seedance-프롬프트ffmpegwhisper) (2026-12-30): Claude에 저장소 10개를 연결해 연결 → 프롬프트 → 파이프라인 → 마무리 4단계로 애니메이션을 만드는 구성을 정리한 글이다.
+- [Higgsfield 공식 에이전트 스킬 9종: 이미지·영상 제작 작업 순서와 검수 단계까지 담은 스킬 모음](../entries/2026-12.md#higgsfield-공식-에이전트-스킬-9종-이미지영상-제작-작업-순서와-검수-단계까지-담은-스킬-모음) (2026-12-30): AI 이미지·영상 생성 서비스 Higgsfield가 제품 사진, 브랜드 키트, 유튜브 썸네일, 얼굴 일관성 캐릭터(Soul ID), 광고 영상 등 9개 작업을 에이전트 스킬로 MIT 라이선스로 공개했다.
 - [OpenMontage: Claude Code·Codex·Cursor를 영상 제작 파이프라인으로 바꾸는 오픈소스](../entries/2026-12.md#openmontage-claude-codecodexcursor를-영상-제작-파이프라인으로-바꾸는-오픈소스) (2026-12-29): OpenMontage는 코딩 에이전트에게 평범한 문장으로 요청하면 대본, 모션 그래픽, 내레이션, 자막, 비트 컷, 더빙, 최종 렌더링까지 한 번에 처리하게 해 주는 오픈소스 영상 제작 시스템으로, 참고 영상을 넣으면 템포와 훅, 컷 구성을 분석해서 같은 스타일로 내 주제에 맞는 새 영상을 만든다.
 - [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.
 - [Three.js 실시간 3D 씬을 4시간에 만든 AI 워크플로: 로컬 image-to-3D로 캐릭터 시작, 비전 크롭으로 다듬기](../entries/2026-12.md#threejs-실시간-3d-씬을-4시간에-만든-ai-워크플로-로컬-image-to-3d로-캐릭터-시작-비전-크롭으로-다듬기) (2026-12-26): 유료 에셋 없이 16GB VRAM GPU와 AI 코딩 모델, 직접 쌓은 스킬·도구로 지붕 위 닌자 실시간 3D 씬을 약 4시간에 만든 제작기입니다.

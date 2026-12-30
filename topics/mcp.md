@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 130개, 최신순 / 130 entries, newest first.
+항목 131개, 최신순 / 131 entries, newest first.
 
+- [Claude + GitHub 저장소 10개로 짜는 AI 애니메이션 제작 파이프라인(Higgsfield 스킬·Seedance 프롬프트·FFmpeg·Whisper)](../entries/2026-12.md#claude--github-저장소-10개로-짜는-ai-애니메이션-제작-파이프라인higgsfield-스킬seedance-프롬프트ffmpegwhisper) (2026-12-30): Claude에 저장소 10개를 연결해 연결 → 프롬프트 → 파이프라인 → 마무리 4단계로 애니메이션을 만드는 구성을 정리한 글이다.
 - [Antigravity 업데이트 4종: 원격 에이전트 파일 뷰어·웹 대화 포크·원격 채팅 인터랙티브 MCP 앱·플러그인 동기화](../entries/2026-12.md#antigravity-업데이트-4종-원격-에이전트-파일-뷰어웹-대화-포크원격-채팅-인터랙티브-mcp-앱플러그인-동기화) (2026-12-30): Google Antigravity가 웹과 데스크톱에 네 가지 업데이트를 내놓았다.
 - [MoveKit: 운동 711종·3D 미리보기를 코딩 에이전트에 붙이는 오픈소스 DB·MCP·스킬](../entries/2026-12.md#movekit-운동-711종3d-미리보기를-코딩-에이전트에-붙이는-오픈소스-dbmcp스킬) (2026-12-30): MoveKit이 운동 711종(13개 언어, 근육 16개 그룹, 장비 29종)과 인터랙티브 3D 미리보기, 워터마크 없는 샘플 애니메이션 12개, JSON·CSV 데이터를 담은 운동 데이터베이스를 오픈소스로 공개했다.
 - [Firebase 에이전트 스킬·MCP로 AI Logic 연결과 App Check 디버그 토큰 설정 자동화](../entries/2026-12.md#firebase-에이전트-스킬mcp로-ai-logic-연결과-app-check-디버그-토큰-설정-자동화) (2026-12-29): Firebase가 코딩 에이전트에 Firebase 스킬과 MCP 서버를 붙이면 앱을 Firebase AI Logic으로 Gemini Developer API에 연결하는 작업을 에이전트가 직접 할 수 있다고 소개했다.

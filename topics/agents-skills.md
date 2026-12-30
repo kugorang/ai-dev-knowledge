@@ -6,8 +6,10 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 476개, 최신순 / 476 entries, newest first.
+항목 478개, 최신순 / 478 entries, newest first.
 
+- [Claude + GitHub 저장소 10개로 짜는 AI 애니메이션 제작 파이프라인(Higgsfield 스킬·Seedance 프롬프트·FFmpeg·Whisper)](../entries/2026-12.md#claude--github-저장소-10개로-짜는-ai-애니메이션-제작-파이프라인higgsfield-스킬seedance-프롬프트ffmpegwhisper) (2026-12-30): Claude에 저장소 10개를 연결해 연결 → 프롬프트 → 파이프라인 → 마무리 4단계로 애니메이션을 만드는 구성을 정리한 글이다.
+- [Higgsfield 공식 에이전트 스킬 9종: 이미지·영상 제작 작업 순서와 검수 단계까지 담은 스킬 모음](../entries/2026-12.md#higgsfield-공식-에이전트-스킬-9종-이미지영상-제작-작업-순서와-검수-단계까지-담은-스킬-모음) (2026-12-30): AI 이미지·영상 생성 서비스 Higgsfield가 제품 사진, 브랜드 키트, 유튜브 썸네일, 얼굴 일관성 캐릭터(Soul ID), 광고 영상 등 9개 작업을 에이전트 스킬로 MIT 라이선스로 공개했다.
 - [Antigravity 업데이트 4종: 원격 에이전트 파일 뷰어·웹 대화 포크·원격 채팅 인터랙티브 MCP 앱·플러그인 동기화](../entries/2026-12.md#antigravity-업데이트-4종-원격-에이전트-파일-뷰어웹-대화-포크원격-채팅-인터랙티브-mcp-앱플러그인-동기화) (2026-12-30): Google Antigravity가 웹과 데스크톱에 네 가지 업데이트를 내놓았다.
 - [MoveKit: 운동 711종·3D 미리보기를 코딩 에이전트에 붙이는 오픈소스 DB·MCP·스킬](../entries/2026-12.md#movekit-운동-711종3d-미리보기를-코딩-에이전트에-붙이는-오픈소스-dbmcp스킬) (2026-12-30): MoveKit이 운동 711종(13개 언어, 근육 16개 그룹, 장비 29종)과 인터랙티브 3D 미리보기, 워터마크 없는 샘플 애니메이션 12개, JSON·CSV 데이터를 담은 운동 데이터베이스를 오픈소스로 공개했다.
 - [7일 4,654커밋에 되돌림 1건: poteto식 교차 검증·머지 큐 세팅을 내 프로젝트에 옮기는 프롬프트](../entries/2026-12.md#7일-4654커밋에-되돌림-1건-poteto식-교차-검증머지-큐-세팅을-내-프로젝트에-옮기는-프롬프트) (2026-12-29): poteto가 Grok Build Projects로 운영한 새 프로젝트 통계(7일 4,654커밋, 되돌림 1건)를 바탕으로 구조를 정리한 글이다.
