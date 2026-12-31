@@ -6,8 +6,12 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 484개, 최신순 / 484 entries, newest first.
+항목 488개, 최신순 / 488 entries, newest first.
 
+- [Obscura: Chromium 없이 Rust+V8로 도는 AI 에이전트용 헤드리스 브라우저, MCP로 붙이기](../entries/2026-12.md#obscura-chromium-없이-rustv8로-도는-ai-에이전트용-헤드리스-브라우저-mcp로-붙이기) (2026-12-31): Obscura는 AI 에이전트와 웹 스크래핑용으로 만든 오픈소스 헤드리스 브라우저로, 전체 Chromium을 띄우지 않고 Rust와 V8로 동작하며 MCP를 기본 지원하고 Playwright·Puppeteer와도 연결된다.
+- [Claude Code는 오래된 대화 기록을 자동 삭제한다: 나중에 에이전트가 검색하게 하려면 cleanupPeriodDays 조정](../entries/2026-12.md#claude-code는-오래된-대화-기록을-자동-삭제한다-나중에-에이전트가-검색하게-하려면-cleanupperioddays-조정) (2026-12-31): Claude Code는 ~/.claude/ 아래 세션 대화 기록(transcript) 등을 cleanupPeriodDays보다 오래되면 알림 없이 지우므로, 지난 작업 기록을 에이전트가 나중에 찾아보게 하고 싶다면 설정에서 이 값을 늘려야 한다는 팁이다.
+- [Unslop Dashboard: 바이브 코딩한 대시보드를 디자이너 규칙으로 한 층씩 다듬는 Claude 스킬](../entries/2026-12.md#unslop-dashboard-바이브-코딩한-대시보드를-디자이너-규칙으로-한-층씩-다듬는-claude-스킬) (2026-12-31): 한 디자이너가 Figma로 만든 대시보드의 간격·색·아이콘·타이포·카드·소형 차트 규칙을 스킬로 묶어 공개했다.
+- [AI로 만든 게임이 허술할 때 붙여 볼 무료 스킬 3개: gamedev, GameDev Craft, Unslop Godot](../entries/2026-12.md#ai로-만든-게임이-허술할-때-붙여-볼-무료-스킬-3개-gamedev-gamedev-craft-unslop-godot) (2026-12-31): 돌아가긴 하지만 어딘가 싸구려 같은 AI 제작 게임을 다듬는 데 쓰는 에이전트 스킬 3개를 소개한다.
 - [Codex 한도를 다 썼을 때: ChatGPT Dots는 별도 한도로 계산되니 Dot의 클라우드 컴퓨터에서 하위 에이전트로 작업](../entries/2026-12.md#codex-한도를-다-썼을-때-chatgpt-dots는-별도-한도로-계산되니-dot의-클라우드-컴퓨터에서-하위-에이전트로-작업) (2026-12-30): 글쓴이에 따르면 ChatGPT의 Dots(chatgpt.com/dots)에서 Dot이 직접 일하며 쓰는 사용량은 ChatGPT·Codex 공유 한도와 따로 계산되고, OpenAI가 Plus 사용자의 Dots 일일 한도도 임시로 올렸다.
 - [Muse OS: 프롬프트 하나로 Muse 작업 공간에 macOS풍 웹 데스크톱(파일 관리·Monaco 편집기·터미널)을 단계별로 짓기](../entries/2026-12.md#muse-os-프롬프트-하나로-muse-작업-공간에-macos풍-웹-데스크톱파일-관리monaco-편집기터미널을-단계별로-짓기) (2026-12-30): 오픈소스 Muse OS는 Muse의 작업 공간에 Dock, 다중 창, 파일 관리자(드래그 업로드·검색·ZIP 내보내기), VS Code와 같은 Monaco 편집기, 미디어·PDF 미리보기, 화이트리스트 명령만 되는 터미널, CPU·메모리·디스크 모니터를 갖춘 그래픽 데스크톱을 Muse가 직접 만들게 하는 프로젝트다.
 - [Muse의 '안 했는데 했다고 보고'를 막는 규칙·검증 스킬 모음(AGENTS.md 한 줄, metacog, no-bluff)](../entries/2026-12.md#muse의-안-했는데-했다고-보고를-막는-규칙검증-스킬-모음agentsmd-한-줄-metacog-no-bluff) (2026-12-30): Meta Muse가 작업을 건너뛰거나 테스트 없이 완료를 보고하는 문제를 줄이는 방법을 모은 글이다.

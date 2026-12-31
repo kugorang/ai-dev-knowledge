@@ -6,8 +6,11 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 228개, 최신순 / 228 entries, newest first.
+항목 231개, 최신순 / 231 entries, newest first.
 
+- [AI로 만든 게임이 허술할 때 붙여 볼 무료 스킬 3개: gamedev, GameDev Craft, Unslop Godot](../entries/2026-12.md#ai로-만든-게임이-허술할-때-붙여-볼-무료-스킬-3개-gamedev-gamedev-craft-unslop-godot) (2026-12-31): 돌아가긴 하지만 어딘가 싸구려 같은 AI 제작 게임을 다듬는 데 쓰는 에이전트 스킬 3개를 소개한다.
+- [바이브 코딩 게임, 충돌·셰이더·지형을 AI가 맨땅에서 짜게 하지 말고 검증된 오픈소스 20개를 조합시키기](../entries/2026-12.md#바이브-코딩-게임-충돌셰이더지형을-ai가-맨땅에서-짜게-하지-말고-검증된-오픈소스-20개를-조합시키기) (2026-12-31): 수십만 토큰을 써 가며 AI에게 충돌 처리, 조명 효과, 맵 생성을 처음부터 짜게 하기보다 이미 성숙한 GitHub 라이브러리를 골라 조합하라고 지시하는 편이 낫다는 정리다.
+- [Outfit Atelier: Codex·Claude Code에 말이나 그림으로 주문해 3D 캐릭터 의상만 따로 만드는 Blender 제작 키트](../entries/2026-12.md#outfit-atelier-codexclaude-code에-말이나-그림으로-주문해-3d-캐릭터-의상만-따로-만드는-blender-제작-키트) (2026-12-31): towa-aidev가 공개한 오픈소스 키트로, 남녀 기본 몸체(소체)가 들어 있어 캐릭터 몸을 매번 새로 만들지 않고 의상만 문장이나 참고 이미지로 AI에게 주문해 Blender용으로 만들 수 있다.
 - [Codex 한도를 다 썼을 때: ChatGPT Dots는 별도 한도로 계산되니 Dot의 클라우드 컴퓨터에서 하위 에이전트로 작업](../entries/2026-12.md#codex-한도를-다-썼을-때-chatgpt-dots는-별도-한도로-계산되니-dot의-클라우드-컴퓨터에서-하위-에이전트로-작업) (2026-12-30): 글쓴이에 따르면 ChatGPT의 Dots(chatgpt.com/dots)에서 Dot이 직접 일하며 쓰는 사용량은 ChatGPT·Codex 공유 한도와 따로 계산되고, OpenAI가 Plus 사용자의 Dots 일일 한도도 임시로 올렸다.
 - [AWS AI-DLC: Claude Code·Codex·Cursor가 큰 작업을 단계별 승인 게이트로 진행하게 하는 오픈소스 워크플로 엔진](../entries/2026-12.md#aws-ai-dlc-claude-codecodexcursor가-큰-작업을-단계별-승인-게이트로-진행하게-하는-오픈소스-워크플로-엔진) (2026-12-30): AWS가 공개한 AI-DLC(MIT-0)는 프롬프트를 보고 알맞은 워크플로를 고른 뒤, 빠진 아키텍처 결정을 먼저 묻고, 코드 작성이나 배포 같은 다음 단계로 넘어가기 전에 승인 게이트에서 멈추게 해 에이전트가 큰 작업을 즉흥적으로 밀어붙이지 않도록 한다.
 - [3D 모델링 에이전트에 OpenCV '자'를 쥐여주기: 실루엣·차이 히트맵·다각도 비교로 자동 시각 검수](../entries/2026-12.md#3d-모델링-에이전트에-opencv-자를-쥐여주기-실루엣차이-히트맵다각도-비교로-자동-시각-검수) (2026-12-30): AI에게 3D 모델을 고치게 할 때 렌더 스크린샷만 보내 말로 지적하면 왕복만 늘고 개선이 더디니, 로컬에 OpenCV(`pip install opencv-python`)를 깔고 에이전트가 직접 파이썬 스크립트로 렌더 결과를 픽셀 단위로 분석하게 하라는 워크플로다.

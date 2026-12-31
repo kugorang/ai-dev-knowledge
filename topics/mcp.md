@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 131개, 최신순 / 131 entries, newest first.
+항목 132개, 최신순 / 132 entries, newest first.
 
+- [Obscura: Chromium 없이 Rust+V8로 도는 AI 에이전트용 헤드리스 브라우저, MCP로 붙이기](../entries/2026-12.md#obscura-chromium-없이-rustv8로-도는-ai-에이전트용-헤드리스-브라우저-mcp로-붙이기) (2026-12-31): Obscura는 AI 에이전트와 웹 스크래핑용으로 만든 오픈소스 헤드리스 브라우저로, 전체 Chromium을 띄우지 않고 Rust와 V8로 동작하며 MCP를 기본 지원하고 Playwright·Puppeteer와도 연결된다.
 - [Claude + GitHub 저장소 10개로 짜는 AI 애니메이션 제작 파이프라인(Higgsfield 스킬·Seedance 프롬프트·FFmpeg·Whisper)](../entries/2026-12.md#claude--github-저장소-10개로-짜는-ai-애니메이션-제작-파이프라인higgsfield-스킬seedance-프롬프트ffmpegwhisper) (2026-12-30): Claude에 저장소 10개를 연결해 연결 → 프롬프트 → 파이프라인 → 마무리 4단계로 애니메이션을 만드는 구성을 정리한 글이다.
 - [Antigravity 업데이트 4종: 원격 에이전트 파일 뷰어·웹 대화 포크·원격 채팅 인터랙티브 MCP 앱·플러그인 동기화](../entries/2026-12.md#antigravity-업데이트-4종-원격-에이전트-파일-뷰어웹-대화-포크원격-채팅-인터랙티브-mcp-앱플러그인-동기화) (2026-12-30): Google Antigravity가 웹과 데스크톱에 네 가지 업데이트를 내놓았다.
 - [MoveKit: 운동 711종·3D 미리보기를 코딩 에이전트에 붙이는 오픈소스 DB·MCP·스킬](../entries/2026-12.md#movekit-운동-711종3d-미리보기를-코딩-에이전트에-붙이는-오픈소스-dbmcp스킬) (2026-12-30): MoveKit이 운동 711종(13개 언어, 근육 16개 그룹, 장비 29종)과 인터랙티브 3D 미리보기, 워터마크 없는 샘플 애니메이션 12개, JSON·CSV 데이터를 담은 운동 데이터베이스를 오픈소스로 공개했다.
