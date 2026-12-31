@@ -6,8 +6,10 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 95개, 최신순 / 95 entries, newest first.
+항목 97개, 최신순 / 97 entries, newest first.
 
+- [SFX Kit: 에이전트가 직접 고르고 배치하도록 메타데이터를 붙인 CC0 효과음 320종](../entries/2026-12.md#sfx-kit-에이전트가-직접-고르고-배치하도록-메타데이터를-붙인-cc0-효과음-320종) (2026-12-30): wyzowl/sfx-kit은 UI 클릭, 타이핑, 알림, 휘시, 임팩트, 로고 징글, 숫자 카운트업 등 28개 분류 320개 효과음을 CC0(상업 이용·출처 표기 불필요)로 공개한 오픈소스다.
+- [3D 모델링 에이전트에 OpenCV '자'를 쥐여주기: 실루엣·차이 히트맵·다각도 비교로 자동 시각 검수](../entries/2026-12.md#3d-모델링-에이전트에-opencv-자를-쥐여주기-실루엣차이-히트맵다각도-비교로-자동-시각-검수) (2026-12-30): AI에게 3D 모델을 고치게 할 때 렌더 스크린샷만 보내 말로 지적하면 왕복만 늘고 개선이 더디니, 로컬에 OpenCV(`pip install opencv-python`)를 깔고 에이전트가 직접 파이썬 스크립트로 렌더 결과를 픽셀 단위로 분석하게 하라는 워크플로다.
 - [Claude + GitHub 저장소 10개로 짜는 AI 애니메이션 제작 파이프라인(Higgsfield 스킬·Seedance 프롬프트·FFmpeg·Whisper)](../entries/2026-12.md#claude--github-저장소-10개로-짜는-ai-애니메이션-제작-파이프라인higgsfield-스킬seedance-프롬프트ffmpegwhisper) (2026-12-30): Claude에 저장소 10개를 연결해 연결 → 프롬프트 → 파이프라인 → 마무리 4단계로 애니메이션을 만드는 구성을 정리한 글이다.
 - [Higgsfield 공식 에이전트 스킬 9종: 이미지·영상 제작 작업 순서와 검수 단계까지 담은 스킬 모음](../entries/2026-12.md#higgsfield-공식-에이전트-스킬-9종-이미지영상-제작-작업-순서와-검수-단계까지-담은-스킬-모음) (2026-12-30): AI 이미지·영상 생성 서비스 Higgsfield가 제품 사진, 브랜드 키트, 유튜브 썸네일, 얼굴 일관성 캐릭터(Soul ID), 광고 영상 등 9개 작업을 에이전트 스킬로 MIT 라이선스로 공개했다.
 - [OpenMontage: Claude Code·Codex·Cursor를 영상 제작 파이프라인으로 바꾸는 오픈소스](../entries/2026-12.md#openmontage-claude-codecodexcursor를-영상-제작-파이프라인으로-바꾸는-오픈소스) (2026-12-29): OpenMontage는 코딩 에이전트에게 평범한 문장으로 요청하면 대본, 모션 그래픽, 내레이션, 자막, 비트 컷, 더빙, 최종 렌더링까지 한 번에 처리하게 해 주는 오픈소스 영상 제작 시스템으로, 참고 영상을 넣으면 템포와 훅, 컷 구성을 분석해서 같은 스타일로 내 주제에 맞는 새 영상을 만든다.

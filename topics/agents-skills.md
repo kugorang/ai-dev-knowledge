@@ -6,8 +6,14 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 478개, 최신순 / 478 entries, newest first.
+항목 484개, 최신순 / 484 entries, newest first.
 
+- [Codex 한도를 다 썼을 때: ChatGPT Dots는 별도 한도로 계산되니 Dot의 클라우드 컴퓨터에서 하위 에이전트로 작업](../entries/2026-12.md#codex-한도를-다-썼을-때-chatgpt-dots는-별도-한도로-계산되니-dot의-클라우드-컴퓨터에서-하위-에이전트로-작업) (2026-12-30): 글쓴이에 따르면 ChatGPT의 Dots(chatgpt.com/dots)에서 Dot이 직접 일하며 쓰는 사용량은 ChatGPT·Codex 공유 한도와 따로 계산되고, OpenAI가 Plus 사용자의 Dots 일일 한도도 임시로 올렸다.
+- [Muse OS: 프롬프트 하나로 Muse 작업 공간에 macOS풍 웹 데스크톱(파일 관리·Monaco 편집기·터미널)을 단계별로 짓기](../entries/2026-12.md#muse-os-프롬프트-하나로-muse-작업-공간에-macos풍-웹-데스크톱파일-관리monaco-편집기터미널을-단계별로-짓기) (2026-12-30): 오픈소스 Muse OS는 Muse의 작업 공간에 Dock, 다중 창, 파일 관리자(드래그 업로드·검색·ZIP 내보내기), VS Code와 같은 Monaco 편집기, 미디어·PDF 미리보기, 화이트리스트 명령만 되는 터미널, CPU·메모리·디스크 모니터를 갖춘 그래픽 데스크톱을 Muse가 직접 만들게 하는 프로젝트다.
+- [Muse의 '안 했는데 했다고 보고'를 막는 규칙·검증 스킬 모음(AGENTS.md 한 줄, metacog, no-bluff)](../entries/2026-12.md#muse의-안-했는데-했다고-보고를-막는-규칙검증-스킬-모음agentsmd-한-줄-metacog-no-bluff) (2026-12-30): Meta Muse가 작업을 건너뛰거나 테스트 없이 완료를 보고하는 문제를 줄이는 방법을 모은 글이다.
+- [AWS AI-DLC: Claude Code·Codex·Cursor가 큰 작업을 단계별 승인 게이트로 진행하게 하는 오픈소스 워크플로 엔진](../entries/2026-12.md#aws-ai-dlc-claude-codecodexcursor가-큰-작업을-단계별-승인-게이트로-진행하게-하는-오픈소스-워크플로-엔진) (2026-12-30): AWS가 공개한 AI-DLC(MIT-0)는 프롬프트를 보고 알맞은 워크플로를 고른 뒤, 빠진 아키텍처 결정을 먼저 묻고, 코드 작성이나 배포 같은 다음 단계로 넘어가기 전에 승인 게이트에서 멈추게 해 에이전트가 큰 작업을 즉흥적으로 밀어붙이지 않도록 한다.
+- [SFX Kit: 에이전트가 직접 고르고 배치하도록 메타데이터를 붙인 CC0 효과음 320종](../entries/2026-12.md#sfx-kit-에이전트가-직접-고르고-배치하도록-메타데이터를-붙인-cc0-효과음-320종) (2026-12-30): wyzowl/sfx-kit은 UI 클릭, 타이핑, 알림, 휘시, 임팩트, 로고 징글, 숫자 카운트업 등 28개 분류 320개 효과음을 CC0(상업 이용·출처 표기 불필요)로 공개한 오픈소스다.
+- [3D 모델링 에이전트에 OpenCV '자'를 쥐여주기: 실루엣·차이 히트맵·다각도 비교로 자동 시각 검수](../entries/2026-12.md#3d-모델링-에이전트에-opencv-자를-쥐여주기-실루엣차이-히트맵다각도-비교로-자동-시각-검수) (2026-12-30): AI에게 3D 모델을 고치게 할 때 렌더 스크린샷만 보내 말로 지적하면 왕복만 늘고 개선이 더디니, 로컬에 OpenCV(`pip install opencv-python`)를 깔고 에이전트가 직접 파이썬 스크립트로 렌더 결과를 픽셀 단위로 분석하게 하라는 워크플로다.
 - [Claude + GitHub 저장소 10개로 짜는 AI 애니메이션 제작 파이프라인(Higgsfield 스킬·Seedance 프롬프트·FFmpeg·Whisper)](../entries/2026-12.md#claude--github-저장소-10개로-짜는-ai-애니메이션-제작-파이프라인higgsfield-스킬seedance-프롬프트ffmpegwhisper) (2026-12-30): Claude에 저장소 10개를 연결해 연결 → 프롬프트 → 파이프라인 → 마무리 4단계로 애니메이션을 만드는 구성을 정리한 글이다.
 - [Higgsfield 공식 에이전트 스킬 9종: 이미지·영상 제작 작업 순서와 검수 단계까지 담은 스킬 모음](../entries/2026-12.md#higgsfield-공식-에이전트-스킬-9종-이미지영상-제작-작업-순서와-검수-단계까지-담은-스킬-모음) (2026-12-30): AI 이미지·영상 생성 서비스 Higgsfield가 제품 사진, 브랜드 키트, 유튜브 썸네일, 얼굴 일관성 캐릭터(Soul ID), 광고 영상 등 9개 작업을 에이전트 스킬로 MIT 라이선스로 공개했다.
 - [Antigravity 업데이트 4종: 원격 에이전트 파일 뷰어·웹 대화 포크·원격 채팅 인터랙티브 MCP 앱·플러그인 동기화](../entries/2026-12.md#antigravity-업데이트-4종-원격-에이전트-파일-뷰어웹-대화-포크원격-채팅-인터랙티브-mcp-앱플러그인-동기화) (2026-12-30): Google Antigravity가 웹과 데스크톱에 네 가지 업데이트를 내놓았다.
