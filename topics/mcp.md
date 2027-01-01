@@ -6,8 +6,11 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 132개, 최신순 / 132 entries, newest first.
+항목 135개, 최신순 / 135 entries, newest first.
 
+- [Codex로 3D 에셋·씬을 만들 때 먼저 붙일 무료 오픈소스 20개: 이미지→3D, 리깅, 씬 생성, Blender MCP, 웹 3D](../entries/2027-01.md#codex로-3d-에셋씬을-만들-때-먼저-붙일-무료-오픈소스-20개-이미지3d-리깅-씬-생성-blender-mcp-웹-3d) (2027-01-01): GPT-6.3 Astra에게 도구 없이 3D를 시키면 회색 큐브 수준에 머무니, Codex에 아래 도구를 먼저 쥐여 주라는 목록이다.
+- [NVIDIA SkillSpector: 설치 전에 Claude Code·Codex·MCP 스킬의 보안 위험을 정적 스캔](../entries/2026-12.md#nvidia-skillspector-설치-전에-claude-codecodexmcp-스킬의-보안-위험을-정적-스캔) (2026-12-31): 인터넷에서 구한 스킬을 그대로 설치하면 프롬프트 인젝션·데이터 유출·권한 상승·공급망 공격에 노출될 수 있으니, NVIDIA가 공개한 스킬 보안 스캐너 SkillSpector로 먼저 검사하라는 글이다.
+- [에이전트로 게임 만들 때 붙일 무료 레포 12개: 엔진 3종, Unity·Godot·Unreal MCP, 에셋·물리·멀티플레이](../entries/2026-12.md#에이전트로-게임-만들-때-붙일-무료-레포-12개-엔진-3종-unitygodotunreal-mcp-에셋물리멀티플레이) (2026-12-31): 아이디어만 주고 에이전트가 코드 작성·에디터 조작·실행까지 하게 하려면 엔진 하나와 MCP 하나를 골라 시작하라는 목록이다.
 - [Obscura: Chromium 없이 Rust+V8로 도는 AI 에이전트용 헤드리스 브라우저, MCP로 붙이기](../entries/2026-12.md#obscura-chromium-없이-rustv8로-도는-ai-에이전트용-헤드리스-브라우저-mcp로-붙이기) (2026-12-31): Obscura는 AI 에이전트와 웹 스크래핑용으로 만든 오픈소스 헤드리스 브라우저로, 전체 Chromium을 띄우지 않고 Rust와 V8로 동작하며 MCP를 기본 지원하고 Playwright·Puppeteer와도 연결된다.
 - [Claude + GitHub 저장소 10개로 짜는 AI 애니메이션 제작 파이프라인(Higgsfield 스킬·Seedance 프롬프트·FFmpeg·Whisper)](../entries/2026-12.md#claude--github-저장소-10개로-짜는-ai-애니메이션-제작-파이프라인higgsfield-스킬seedance-프롬프트ffmpegwhisper) (2026-12-30): Claude에 저장소 10개를 연결해 연결 → 프롬프트 → 파이프라인 → 마무리 4단계로 애니메이션을 만드는 구성을 정리한 글이다.
 - [Antigravity 업데이트 4종: 원격 에이전트 파일 뷰어·웹 대화 포크·원격 채팅 인터랙티브 MCP 앱·플러그인 동기화](../entries/2026-12.md#antigravity-업데이트-4종-원격-에이전트-파일-뷰어웹-대화-포크원격-채팅-인터랙티브-mcp-앱플러그인-동기화) (2026-12-30): Google Antigravity가 웹과 데스크톱에 네 가지 업데이트를 내놓았다.

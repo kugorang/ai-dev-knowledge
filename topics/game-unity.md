@@ -6,8 +6,10 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 100개, 최신순 / 100 entries, newest first.
+항목 102개, 최신순 / 102 entries, newest first.
 
+- [왜 AI로 만든 브라우저 게임은 다 비슷할까: 구체적인 기획 없이 'AAA급 게임'만 요청하면 생기는 일](../entries/2026-12.md#왜-ai로-만든-브라우저-게임은-다-비슷할까-구체적인-기획-없이-aaa급-게임만-요청하면-생기는-일) (2026-12-31): 서로 다른 두 사람이 AI로 만든 비행 게임이 제목(Dusk Patrol)부터 F키 미사일·Shift 가속 조작까지 같았던 사례에서 출발해, 한 게임 갤러리에 공개된 프롬프트 43개를 비교한 글이다.
+- [에이전트로 게임 만들 때 붙일 무료 레포 12개: 엔진 3종, Unity·Godot·Unreal MCP, 에셋·물리·멀티플레이](../entries/2026-12.md#에이전트로-게임-만들-때-붙일-무료-레포-12개-엔진-3종-unitygodotunreal-mcp-에셋물리멀티플레이) (2026-12-31): 아이디어만 주고 에이전트가 코드 작성·에디터 조작·실행까지 하게 하려면 엔진 하나와 MCP 하나를 골라 시작하라는 목록이다.
 - [AI로 만든 게임이 허술할 때 붙여 볼 무료 스킬 3개: gamedev, GameDev Craft, Unslop Godot](../entries/2026-12.md#ai로-만든-게임이-허술할-때-붙여-볼-무료-스킬-3개-gamedev-gamedev-craft-unslop-godot) (2026-12-31): 돌아가긴 하지만 어딘가 싸구려 같은 AI 제작 게임을 다듬는 데 쓰는 에이전트 스킬 3개를 소개한다.
 - [바이브 코딩 게임, 충돌·셰이더·지형을 AI가 맨땅에서 짜게 하지 말고 검증된 오픈소스 20개를 조합시키기](../entries/2026-12.md#바이브-코딩-게임-충돌셰이더지형을-ai가-맨땅에서-짜게-하지-말고-검증된-오픈소스-20개를-조합시키기) (2026-12-31): 수십만 토큰을 써 가며 AI에게 충돌 처리, 조명 효과, 맵 생성을 처음부터 짜게 하기보다 이미 성숙한 GitHub 라이브러리를 골라 조합하라고 지시하는 편이 낫다는 정리다.
 - [Outfit Atelier: Codex·Claude Code에 말이나 그림으로 주문해 3D 캐릭터 의상만 따로 만드는 Blender 제작 키트](../entries/2026-12.md#outfit-atelier-codexclaude-code에-말이나-그림으로-주문해-3d-캐릭터-의상만-따로-만드는-blender-제작-키트) (2026-12-31): towa-aidev가 공개한 오픈소스 키트로, 남녀 기본 몸체(소체)가 들어 있어 캐릭터 몸을 매번 새로 만들지 않고 의상만 문장이나 참고 이미지로 AI에게 주문해 Blender용으로 만들 수 있다.

@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 88개, 최신순 / 88 entries, newest first.
+항목 89개, 최신순 / 89 entries, newest first.
 
+- [에이전트에 기억·자기개선을 붙이는 오픈소스 14개: brainmaxxing, claude-mem, graphify, agent-skills 등](../entries/2027-01.md#에이전트에-기억자기개선을-붙이는-오픈소스-14개-brainmaxxing-claude-mem-graphify-agent-skills-등) (2027-01-01): 에이전트가 실수를 메모로 남기고 그 메모로 자기 스킬을 고치게 하는 poteto/brainmaxxing(단순한 영속 메모리와 스킬 개선)을 시작으로, 에이전트를 단계별로 키우는 레포 14개를 묶은 목록이다.
 - [7일 4,654커밋에 되돌림 1건: poteto식 교차 검증·머지 큐 세팅을 내 프로젝트에 옮기는 프롬프트](../entries/2026-12.md#7일-4654커밋에-되돌림-1건-poteto식-교차-검증머지-큐-세팅을-내-프로젝트에-옮기는-프롬프트) (2026-12-29): poteto가 Grok Build Projects로 운영한 새 프로젝트 통계(7일 4,654커밋, 되돌림 1건)를 바탕으로 구조를 정리한 글이다.
 - [Grok University: Grok Bot·Grok Build 무료 공식 강좌 허브](../entries/2026-12.md#grok-university-grok-botgrok-build-무료-공식-강좌-허브) (2026-12-28): SpaceXSI 팀이 Grok Bot과 Grok Build 무료 강좌, 글, 웨비나를 한곳에 모은 Grok University(learn.grok.com)를 열었다.
 - [Grok Bot 편의 기능 업데이트: 선제적 작업 탐색·웹페이지 변경 감지·전화 걸기](../entries/2026-12.md#grok-bot-편의-기능-업데이트-선제적-작업-탐색웹페이지-변경-감지전화-걸기) (2026-12-24): Grok Bot이 연결된 도구들을 살펴 처리할 일을 먼저 찾아내고 실행 전 사용자에게 확인을 구하는 방식으로 더 능동적이게 업데이트되었습니다.

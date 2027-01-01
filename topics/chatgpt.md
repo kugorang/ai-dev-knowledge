@@ -6,8 +6,9 @@ ChatGPT와 OpenAI 모델·API 관련 항목 모음입니다. Codex 전용 항목
 
 Entries about ChatGPT and OpenAI models and APIs. Codex-only items live on the Codex page.
 
-항목 55개, 최신순 / 55 entries, newest first.
+항목 56개, 최신순 / 56 entries, newest first.
 
+- [GPT-6.3 Astra가 멋대로 리팩터링하거나 검증 없이 완료라고 할 때 쓰는 AGENTS.md 규칙 5가지](../entries/2026-12.md#gpt-63-astra가-멋대로-리팩터링하거나-검증-없이-완료라고-할-때-쓰는-agentsmd-규칙-5가지) (2026-12-31): 버그 하나를 고치라니 프로젝트를 통째로 리팩터링하거나, 코드를 돌려 보지도 않고 문제없다고 하는 습관을 막는 30줄 분량의 규칙 묶음이다.
 - [Codex 한도를 다 썼을 때: ChatGPT Dots는 별도 한도로 계산되니 Dot의 클라우드 컴퓨터에서 하위 에이전트로 작업](../entries/2026-12.md#codex-한도를-다-썼을-때-chatgpt-dots는-별도-한도로-계산되니-dot의-클라우드-컴퓨터에서-하위-에이전트로-작업) (2026-12-30): 글쓴이에 따르면 ChatGPT의 Dots(chatgpt.com/dots)에서 Dot이 직접 일하며 쓰는 사용량은 ChatGPT·Codex 공유 한도와 따로 계산되고, OpenAI가 Plus 사용자의 Dots 일일 한도도 임시로 올렸다.
 - [OpenAI 가이드: Codex·GPT-6.3 Astra로 3D 월드 사운드 만들기(소리별 프롬프트·공간 음향·화면 동기화)](../entries/2026-12.md#openai-가이드-codexgpt-63-astra로-3d-월드-사운드-만들기소리별-프롬프트공간-음향화면-동기화) (2026-12-30): OpenAI 개발자 블로그가 ChatGPT·Codex의 사운드 생성으로 3D 월드·게임용 효과음·환경음·대사·음악을 만드는 방법을 사례로 정리했다.
 - [Microsprite: MCP로 Claude·ChatGPT가 레이어째 그려 주는 무료 픽셀아트·스프라이트 애니메이션 에디터](../entries/2026-12.md#microsprite-mcp로-claudechatgpt가-레이어째-그려-주는-무료-픽셀아트스프라이트-애니메이션-에디터) (2026-12-27): 브라우저에서 픽셀아트를 그리고 프레임 단위로 애니메이션을 만드는 무료 스프라이트 에디터로, MCP로 연결한 AI 에이전트가 캐릭터를 직접 그리고 기존 그림은 건드리지 않은 채 레이어를 추가하거나 여러 레이어로 된 장면을 만들어 계정에 저장해 줍니다.

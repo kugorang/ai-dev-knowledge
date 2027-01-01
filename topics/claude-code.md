@@ -6,8 +6,16 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 350개, 최신순 / 350 entries, newest first.
+항목 358개, 최신순 / 358 entries, newest first.
 
+- [Brendan Gregg의 성능 분석 프롬프트: CPU 프로파일로 최적화 후보 표부터 만들고 코드는 나중에](../entries/2027-01.md#brendan-gregg의-성능-분석-프롬프트-cpu-프로파일로-최적화-후보-표부터-만들고-코드는-나중에) (2027-01-01): 성능 엔지니어 Brendan Gregg가 AI 에이전트로 성능 분석·최적화를 할 때 쓰는 프롬프트를 정리한 글이다.
+- [에이전트에 기억·자기개선을 붙이는 오픈소스 14개: brainmaxxing, claude-mem, graphify, agent-skills 등](../entries/2027-01.md#에이전트에-기억자기개선을-붙이는-오픈소스-14개-brainmaxxing-claude-mem-graphify-agent-skills-등) (2027-01-01): 에이전트가 실수를 메모로 남기고 그 메모로 자기 스킬을 고치게 하는 poteto/brainmaxxing(단순한 영속 메모리와 스킬 개선)을 시작으로, 에이전트를 단계별로 키우는 레포 14개를 묶은 목록이다.
+- [왜 AI로 만든 브라우저 게임은 다 비슷할까: 구체적인 기획 없이 'AAA급 게임'만 요청하면 생기는 일](../entries/2026-12.md#왜-ai로-만든-브라우저-게임은-다-비슷할까-구체적인-기획-없이-aaa급-게임만-요청하면-생기는-일) (2026-12-31): 서로 다른 두 사람이 AI로 만든 비행 게임이 제목(Dusk Patrol)부터 F키 미사일·Shift 가속 조작까지 같았던 사례에서 출발해, 한 게임 갤러리에 공개된 프롬프트 43개를 비교한 글이다.
+- [NVIDIA SkillSpector: 설치 전에 Claude Code·Codex·MCP 스킬의 보안 위험을 정적 스캔](../entries/2026-12.md#nvidia-skillspector-설치-전에-claude-codecodexmcp-스킬의-보안-위험을-정적-스캔) (2026-12-31): 인터넷에서 구한 스킬을 그대로 설치하면 프롬프트 인젝션·데이터 유출·권한 상승·공급망 공격에 노출될 수 있으니, NVIDIA가 공개한 스킬 보안 스캐너 SkillSpector로 먼저 검사하라는 글이다.
+- [에이전트로 게임 만들 때 붙일 무료 레포 12개: 엔진 3종, Unity·Godot·Unreal MCP, 에셋·물리·멀티플레이](../entries/2026-12.md#에이전트로-게임-만들-때-붙일-무료-레포-12개-엔진-3종-unitygodotunreal-mcp-에셋물리멀티플레이) (2026-12-31): 아이디어만 주고 에이전트가 코드 작성·에디터 조작·실행까지 하게 하려면 엔진 하나와 MCP 하나를 골라 시작하라는 목록이다.
+- [에이전트 검증 루프는 버그가 빠져나갈 때마다 키운다: 놓친 이유를 묻고 테스트·린트·verify 스킬로 굳히기](../entries/2026-12.md#에이전트-검증-루프는-버그가-빠져나갈-때마다-키운다-놓친-이유를-묻고-테스트린트verify-스킬로-굳히기) (2026-12-31): 리뷰 중 버그를 찾으면 에이전트에게 고치게 한 뒤, 왜 자기 테스트가 그 버그를 못 잡았는지(앱을 실제로 실행하지 않았는지, 테스트 케이스도 같이 틀렸는지)까지 묻는다.
+- [UI/UX Pro Max: AI가 만든 화면의 'AI 티'를 줄이는 무료 디자인 스킬](../entries/2026-12.md#uiux-pro-max-ai가-만든-화면의-ai-티를-줄이는-무료-디자인-스킬) (2026-12-31): AI 에이전트가 만든 UI에서 흔히 보이는 뻔한 'AI 슬롭' 느낌을 줄이는 무료 스킬로 소개된 오픈소스 저장소다.
+- [GitHub Spec Kit: 코딩 에이전트에 바로 코드를 시키지 말고 명세 문서부터 단계별로 쌓는 스펙 주도 개발](../entries/2026-12.md#github-spec-kit-코딩-에이전트에-바로-코드를-시키지-말고-명세-문서부터-단계별로-쌓는-스펙-주도-개발) (2026-12-31): "전자상거래 백오피스 만들어 줘"처럼 한 줄로 맡기면 에이전트가 재고 갱신·환불·권한 같은 규칙을 몰라 계속 고치게 되는데, GitHub이 MIT 라이선스로 공개한 Spec Kit은 이를 단계별 문서로 막는 스펙 주도 개발(Spec-Driven Development) 도구다.
 - [Claude Code는 오래된 대화 기록을 자동 삭제한다: 나중에 에이전트가 검색하게 하려면 cleanupPeriodDays 조정](../entries/2026-12.md#claude-code는-오래된-대화-기록을-자동-삭제한다-나중에-에이전트가-검색하게-하려면-cleanupperioddays-조정) (2026-12-31): Claude Code는 ~/.claude/ 아래 세션 대화 기록(transcript) 등을 cleanupPeriodDays보다 오래되면 알림 없이 지우므로, 지난 작업 기록을 에이전트가 나중에 찾아보게 하고 싶다면 설정에서 이 값을 늘려야 한다는 팁이다.
 - [Unslop Dashboard: 바이브 코딩한 대시보드를 디자이너 규칙으로 한 층씩 다듬는 Claude 스킬](../entries/2026-12.md#unslop-dashboard-바이브-코딩한-대시보드를-디자이너-규칙으로-한-층씩-다듬는-claude-스킬) (2026-12-31): 한 디자이너가 Figma로 만든 대시보드의 간격·색·아이콘·타이포·카드·소형 차트 규칙을 스킬로 묶어 공개했다.
 - [AI로 만든 게임이 허술할 때 붙여 볼 무료 스킬 3개: gamedev, GameDev Craft, Unslop Godot](../entries/2026-12.md#ai로-만든-게임이-허술할-때-붙여-볼-무료-스킬-3개-gamedev-gamedev-craft-unslop-godot) (2026-12-31): 돌아가긴 하지만 어딘가 싸구려 같은 AI 제작 게임을 다듬는 데 쓰는 에이전트 스킬 3개를 소개한다.
