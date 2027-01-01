@@ -6,8 +6,9 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 238개, 최신순 / 238 entries, newest first.
+항목 239개, 최신순 / 239 entries, newest first.
 
+- [Wet Pixels: Claude Code·Codex에서 픽셀아트에 실시간 3D 조명·날씨를 붙이는 게임 아트 스킬](../entries/2027-01.md#wet-pixels-claude-codecodex에서-픽셀아트에-실시간-3d-조명날씨를-붙이는-게임-아트-스킬) (2027-01-01): Dead Internet Studios가 MIT 라이선스로 공개한 픽셀아트용 에이전트 스킬 겸 파이썬 툴킷으로, Claude Code에서는 /pixel, Codex에서는 $pixel로 부르고 명령줄(pixel import·proof·export·plan·live)로도 같은 작업을 할 수 있다.
 - [Brendan Gregg의 성능 분석 프롬프트: CPU 프로파일로 최적화 후보 표부터 만들고 코드는 나중에](../entries/2027-01.md#brendan-gregg의-성능-분석-프롬프트-cpu-프로파일로-최적화-후보-표부터-만들고-코드는-나중에) (2027-01-01): 성능 엔지니어 Brendan Gregg가 AI 에이전트로 성능 분석·최적화를 할 때 쓰는 프롬프트를 정리한 글이다.
 - [Codex로 3D 에셋·씬을 만들 때 먼저 붙일 무료 오픈소스 20개: 이미지→3D, 리깅, 씬 생성, Blender MCP, 웹 3D](../entries/2027-01.md#codex로-3d-에셋씬을-만들-때-먼저-붙일-무료-오픈소스-20개-이미지3d-리깅-씬-생성-blender-mcp-웹-3d) (2027-01-01): GPT-6.3 Astra에게 도구 없이 3D를 시키면 회색 큐브 수준에 머무니, Codex에 아래 도구를 먼저 쥐여 주라는 목록이다.
 - [왜 AI로 만든 브라우저 게임은 다 비슷할까: 구체적인 기획 없이 'AAA급 게임'만 요청하면 생기는 일](../entries/2026-12.md#왜-ai로-만든-브라우저-게임은-다-비슷할까-구체적인-기획-없이-aaa급-게임만-요청하면-생기는-일) (2026-12-31): 서로 다른 두 사람이 AI로 만든 비행 게임이 제목(Dusk Patrol)부터 F키 미사일·Shift 가속 조작까지 같았던 사례에서 출발해, 한 게임 갤러리에 공개된 프롬프트 43개를 비교한 글이다.

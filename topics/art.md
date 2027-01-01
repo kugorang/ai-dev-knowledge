@@ -6,8 +6,9 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 102개, 최신순 / 102 entries, newest first.
+항목 103개, 최신순 / 103 entries, newest first.
 
+- [Wet Pixels: Claude Code·Codex에서 픽셀아트에 실시간 3D 조명·날씨를 붙이는 게임 아트 스킬](../entries/2027-01.md#wet-pixels-claude-codecodex에서-픽셀아트에-실시간-3d-조명날씨를-붙이는-게임-아트-스킬) (2027-01-01): Dead Internet Studios가 MIT 라이선스로 공개한 픽셀아트용 에이전트 스킬 겸 파이썬 툴킷으로, Claude Code에서는 /pixel, Codex에서는 $pixel로 부르고 명령줄(pixel import·proof·export·plan·live)로도 같은 작업을 할 수 있다.
 - [Codex로 3D 에셋·씬을 만들 때 먼저 붙일 무료 오픈소스 20개: 이미지→3D, 리깅, 씬 생성, Blender MCP, 웹 3D](../entries/2027-01.md#codex로-3d-에셋씬을-만들-때-먼저-붙일-무료-오픈소스-20개-이미지3d-리깅-씬-생성-blender-mcp-웹-3d) (2027-01-01): GPT-6.3 Astra에게 도구 없이 3D를 시키면 회색 큐브 수준에 머무니, Codex에 아래 도구를 먼저 쥐여 주라는 목록이다.
 - [에이전트로 게임 만들 때 붙일 무료 레포 12개: 엔진 3종, Unity·Godot·Unreal MCP, 에셋·물리·멀티플레이](../entries/2026-12.md#에이전트로-게임-만들-때-붙일-무료-레포-12개-엔진-3종-unitygodotunreal-mcp-에셋물리멀티플레이) (2026-12-31): 아이디어만 주고 에이전트가 코드 작성·에디터 조작·실행까지 하게 하려면 엔진 하나와 MCP 하나를 골라 시작하라는 목록이다.
 - [바이브 코딩 게임, 충돌·셰이더·지형을 AI가 맨땅에서 짜게 하지 말고 검증된 오픈소스 20개를 조합시키기](../entries/2026-12.md#바이브-코딩-게임-충돌셰이더지형을-ai가-맨땅에서-짜게-하지-말고-검증된-오픈소스-20개를-조합시키기) (2026-12-31): 수십만 토큰을 써 가며 AI에게 충돌 처리, 조명 효과, 맵 생성을 처음부터 짜게 하기보다 이미 성숙한 GitHub 라이브러리를 골라 조합하라고 지시하는 편이 낫다는 정리다.

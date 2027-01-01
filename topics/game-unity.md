@@ -6,8 +6,10 @@ AI로 게임을 만들 때(Unity·Godot·Unreal 포함) 참고할 항목 모음�
 
 Entries about building games with AI, including Unity, Godot and Unreal.
 
-항목 102개, 최신순 / 102 entries, newest first.
+항목 104개, 최신순 / 104 entries, newest first.
 
+- [Grok 5 베타 출시: 코딩·엔지니어링용 새 프런티어 모델, 베타 기간 API 50% 할인](../entries/2027-01.md#grok-5-베타-출시-코딩엔지니어링용-새-프런티어-모델-베타-기간-api-50-할인) (2027-01-01): SpaceX Super Intelligence(xAI)가 코딩·엔지니어링·지식 작업용 새 모델 Grok 5를 베타로 내놓았고, 공개 데모에는 수백 개 에이전트를 돌려 만든 샌프란시스코 레이싱 게임과 플레이 가능한 맨해튼 3D 월드 같은 게임·3D 사례가 포함됐다.
+- [Wet Pixels: Claude Code·Codex에서 픽셀아트에 실시간 3D 조명·날씨를 붙이는 게임 아트 스킬](../entries/2027-01.md#wet-pixels-claude-codecodex에서-픽셀아트에-실시간-3d-조명날씨를-붙이는-게임-아트-스킬) (2027-01-01): Dead Internet Studios가 MIT 라이선스로 공개한 픽셀아트용 에이전트 스킬 겸 파이썬 툴킷으로, Claude Code에서는 /pixel, Codex에서는 $pixel로 부르고 명령줄(pixel import·proof·export·plan·live)로도 같은 작업을 할 수 있다.
 - [왜 AI로 만든 브라우저 게임은 다 비슷할까: 구체적인 기획 없이 'AAA급 게임'만 요청하면 생기는 일](../entries/2026-12.md#왜-ai로-만든-브라우저-게임은-다-비슷할까-구체적인-기획-없이-aaa급-게임만-요청하면-생기는-일) (2026-12-31): 서로 다른 두 사람이 AI로 만든 비행 게임이 제목(Dusk Patrol)부터 F키 미사일·Shift 가속 조작까지 같았던 사례에서 출발해, 한 게임 갤러리에 공개된 프롬프트 43개를 비교한 글이다.
 - [에이전트로 게임 만들 때 붙일 무료 레포 12개: 엔진 3종, Unity·Godot·Unreal MCP, 에셋·물리·멀티플레이](../entries/2026-12.md#에이전트로-게임-만들-때-붙일-무료-레포-12개-엔진-3종-unitygodotunreal-mcp-에셋물리멀티플레이) (2026-12-31): 아이디어만 주고 에이전트가 코드 작성·에디터 조작·실행까지 하게 하려면 엔진 하나와 MCP 하나를 골라 시작하라는 목록이다.
 - [AI로 만든 게임이 허술할 때 붙여 볼 무료 스킬 3개: gamedev, GameDev Craft, Unslop Godot](../entries/2026-12.md#ai로-만든-게임이-허술할-때-붙여-볼-무료-스킬-3개-gamedev-gamedev-craft-unslop-godot) (2026-12-31): 돌아가긴 하지만 어딘가 싸구려 같은 AI 제작 게임을 다듬는 데 쓰는 에이전트 스킬 3개를 소개한다.

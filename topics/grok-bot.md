@@ -8,8 +8,9 @@ Entries about running, configuring and budgeting Grok Bot.
 
 관련 가이드 / Related guides: [Grok Bot 사용 팁](../guides/grok-bot-tips.md)
 
-항목 89개, 최신순 / 89 entries, newest first.
+항목 90개, 최신순 / 90 entries, newest first.
 
+- [Grok 5 베타 출시: 코딩·엔지니어링용 새 프런티어 모델, 베타 기간 API 50% 할인](../entries/2027-01.md#grok-5-베타-출시-코딩엔지니어링용-새-프런티어-모델-베타-기간-api-50-할인) (2027-01-01): SpaceX Super Intelligence(xAI)가 코딩·엔지니어링·지식 작업용 새 모델 Grok 5를 베타로 내놓았고, 공개 데모에는 수백 개 에이전트를 돌려 만든 샌프란시스코 레이싱 게임과 플레이 가능한 맨해튼 3D 월드 같은 게임·3D 사례가 포함됐다.
 - [에이전트에 기억·자기개선을 붙이는 오픈소스 14개: brainmaxxing, claude-mem, graphify, agent-skills 등](../entries/2027-01.md#에이전트에-기억자기개선을-붙이는-오픈소스-14개-brainmaxxing-claude-mem-graphify-agent-skills-등) (2027-01-01): 에이전트가 실수를 메모로 남기고 그 메모로 자기 스킬을 고치게 하는 poteto/brainmaxxing(단순한 영속 메모리와 스킬 개선)을 시작으로, 에이전트를 단계별로 키우는 레포 14개를 묶은 목록이다.
 - [7일 4,654커밋에 되돌림 1건: poteto식 교차 검증·머지 큐 세팅을 내 프로젝트에 옮기는 프롬프트](../entries/2026-12.md#7일-4654커밋에-되돌림-1건-poteto식-교차-검증머지-큐-세팅을-내-프로젝트에-옮기는-프롬프트) (2026-12-29): poteto가 Grok Build Projects로 운영한 새 프로젝트 통계(7일 4,654커밋, 되돌림 1건)를 바탕으로 구조를 정리한 글이다.
 - [Grok University: Grok Bot·Grok Build 무료 공식 강좌 허브](../entries/2026-12.md#grok-university-grok-botgrok-build-무료-공식-강좌-허브) (2026-12-28): SpaceXSI 팀이 Grok Bot과 Grok Build 무료 강좌, 글, 웨비나를 한곳에 모은 Grok University(learn.grok.com)를 열었다.

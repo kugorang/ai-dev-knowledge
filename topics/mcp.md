@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 135개, 최신순 / 135 entries, newest first.
+항목 136개, 최신순 / 136 entries, newest first.
 
+- [한국어로 정리된 에이전트 스킬 디렉터리 3곳: AI스킬북, 깃모아, Awesome Korean Agent Skills](../entries/2027-01.md#한국어로-정리된-에이전트-스킬-디렉터리-3곳-ai스킬북-깃모아-awesome-korean-agent-skills) (2027-01-01): 클로드 스킬 설명이 대부분 영어라 무엇을 설치할지 고르기 어렵다면 한국어로 정리된 디렉터리 세 곳을 참고하라는 정리다.
 - [Codex로 3D 에셋·씬을 만들 때 먼저 붙일 무료 오픈소스 20개: 이미지→3D, 리깅, 씬 생성, Blender MCP, 웹 3D](../entries/2027-01.md#codex로-3d-에셋씬을-만들-때-먼저-붙일-무료-오픈소스-20개-이미지3d-리깅-씬-생성-blender-mcp-웹-3d) (2027-01-01): GPT-6.3 Astra에게 도구 없이 3D를 시키면 회색 큐브 수준에 머무니, Codex에 아래 도구를 먼저 쥐여 주라는 목록이다.
 - [NVIDIA SkillSpector: 설치 전에 Claude Code·Codex·MCP 스킬의 보안 위험을 정적 스캔](../entries/2026-12.md#nvidia-skillspector-설치-전에-claude-codecodexmcp-스킬의-보안-위험을-정적-스캔) (2026-12-31): 인터넷에서 구한 스킬을 그대로 설치하면 프롬프트 인젝션·데이터 유출·권한 상승·공급망 공격에 노출될 수 있으니, NVIDIA가 공개한 스킬 보안 스캐너 SkillSpector로 먼저 검사하라는 글이다.
 - [에이전트로 게임 만들 때 붙일 무료 레포 12개: 엔진 3종, Unity·Godot·Unreal MCP, 에셋·물리·멀티플레이](../entries/2026-12.md#에이전트로-게임-만들-때-붙일-무료-레포-12개-엔진-3종-unitygodotunreal-mcp-에셋물리멀티플레이) (2026-12-31): 아이디어만 주고 에이전트가 코드 작성·에디터 조작·실행까지 하게 하려면 엔진 하나와 MCP 하나를 골라 시작하라는 목록이다.

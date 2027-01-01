@@ -6,8 +6,11 @@
 
 Entries about coding agents, subagents, harnesses and skills (SKILL.md).
 
-항목 497개, 최신순 / 497 entries, newest first.
+항목 500개, 최신순 / 500 entries, newest first.
 
+- [Grok 5 베타 출시: 코딩·엔지니어링용 새 프런티어 모델, 베타 기간 API 50% 할인](../entries/2027-01.md#grok-5-베타-출시-코딩엔지니어링용-새-프런티어-모델-베타-기간-api-50-할인) (2027-01-01): SpaceX Super Intelligence(xAI)가 코딩·엔지니어링·지식 작업용 새 모델 Grok 5를 베타로 내놓았고, 공개 데모에는 수백 개 에이전트를 돌려 만든 샌프란시스코 레이싱 게임과 플레이 가능한 맨해튼 3D 월드 같은 게임·3D 사례가 포함됐다.
+- [Wet Pixels: Claude Code·Codex에서 픽셀아트에 실시간 3D 조명·날씨를 붙이는 게임 아트 스킬](../entries/2027-01.md#wet-pixels-claude-codecodex에서-픽셀아트에-실시간-3d-조명날씨를-붙이는-게임-아트-스킬) (2027-01-01): Dead Internet Studios가 MIT 라이선스로 공개한 픽셀아트용 에이전트 스킬 겸 파이썬 툴킷으로, Claude Code에서는 /pixel, Codex에서는 $pixel로 부르고 명령줄(pixel import·proof·export·plan·live)로도 같은 작업을 할 수 있다.
+- [한국어로 정리된 에이전트 스킬 디렉터리 3곳: AI스킬북, 깃모아, Awesome Korean Agent Skills](../entries/2027-01.md#한국어로-정리된-에이전트-스킬-디렉터리-3곳-ai스킬북-깃모아-awesome-korean-agent-skills) (2027-01-01): 클로드 스킬 설명이 대부분 영어라 무엇을 설치할지 고르기 어렵다면 한국어로 정리된 디렉터리 세 곳을 참고하라는 정리다.
 - [Brendan Gregg의 성능 분석 프롬프트: CPU 프로파일로 최적화 후보 표부터 만들고 코드는 나중에](../entries/2027-01.md#brendan-gregg의-성능-분석-프롬프트-cpu-프로파일로-최적화-후보-표부터-만들고-코드는-나중에) (2027-01-01): 성능 엔지니어 Brendan Gregg가 AI 에이전트로 성능 분석·최적화를 할 때 쓰는 프롬프트를 정리한 글이다.
 - [에이전트에 기억·자기개선을 붙이는 오픈소스 14개: brainmaxxing, claude-mem, graphify, agent-skills 등](../entries/2027-01.md#에이전트에-기억자기개선을-붙이는-오픈소스-14개-brainmaxxing-claude-mem-graphify-agent-skills-등) (2027-01-01): 에이전트가 실수를 메모로 남기고 그 메모로 자기 스킬을 고치게 하는 poteto/brainmaxxing(단순한 영속 메모리와 스킬 개선)을 시작으로, 에이전트를 단계별로 키우는 레포 14개를 묶은 목록이다.
 - [GPT-6.3 Astra가 멋대로 리팩터링하거나 검증 없이 완료라고 할 때 쓰는 AGENTS.md 규칙 5가지](../entries/2026-12.md#gpt-63-astra가-멋대로-리팩터링하거나-검증-없이-완료라고-할-때-쓰는-agentsmd-규칙-5가지) (2026-12-31): 버그 하나를 고치라니 프로젝트를 통째로 리팩터링하거나, 코드를 돌려 보지도 않고 문제없다고 하는 습관을 막는 30줄 분량의 규칙 묶음이다.
