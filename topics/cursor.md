@@ -6,8 +6,10 @@ AI 코드 에디터 Cursor 관련 팁·업데이트·워크플로 모음입니�
 
 Tips, updates and workflows for the Cursor AI code editor.
 
-항목 105개, 최신순 / 105 entries, newest first.
+항목 107개, 최신순 / 107 entries, newest first.
 
+- [AGENTS.md 실전 정리: Claude Code는 @AGENTS.md로 가져오기, 12줄이면 충분, 꼭 지킬 규칙은 CI로](../entries/2027-01.md#agentsmd-실전-정리-claude-code는-agentsmd로-가져오기-12줄이면-충분-꼭-지킬-규칙은-ci로) (2027-01-02): 여러 에이전트가 같은 AGENTS.md를 읽게 해도 Claude Code는 CLAUDE.md가 있으면 AGENTS.md를 건너뛰므로, CLAUDE.md에 "AGENTS.md를 읽어" 대신 @AGENTS.md 한 줄로 가져오게 하라는 정리입니다.
+- [바이브 코딩 앱 출시 전 보안 점검 프롬프트 체크리스트](../entries/2027-01.md#바이브-코딩-앱-출시-전-보안-점검-프롬프트-체크리스트) (2027-01-02): 에이전트로 만든 앱이 갑자기 사용자가 몰릴 때를 대비해 한 번에 던지는 보안 점검 요청 목록입니다.
 - [Cursor 팀이 직접 갱신하는 공식 레포 4곳: cookbook, software-factory, plugins, pstack](../entries/2026-12.md#cursor-팀이-직접-갱신하는-공식-레포-4곳-cookbook-software-factory-plugins-pstack) (2026-12-31): 10개월 전에 공개된 옛 하네스 레포를 참고하지 말고 Cursor 팀이 직접 갱신하는 공식 저장소를 따라가라는 정리다.
 - [AWS AI-DLC: Claude Code·Codex·Cursor가 큰 작업을 단계별 승인 게이트로 진행하게 하는 오픈소스 워크플로 엔진](../entries/2026-12.md#aws-ai-dlc-claude-codecodexcursor가-큰-작업을-단계별-승인-게이트로-진행하게-하는-오픈소스-워크플로-엔진) (2026-12-30): AWS가 공개한 AI-DLC(MIT-0)는 프롬프트를 보고 알맞은 워크플로를 고른 뒤, 빠진 아키텍처 결정을 먼저 묻고, 코드 작성이나 배포 같은 다음 단계로 넘어가기 전에 승인 게이트에서 멈추게 해 에이전트가 큰 작업을 즉흥적으로 밀어붙이지 않도록 한다.
 - [Higgsfield 공식 에이전트 스킬 9종: 이미지·영상 제작 작업 순서와 검수 단계까지 담은 스킬 모음](../entries/2026-12.md#higgsfield-공식-에이전트-스킬-9종-이미지영상-제작-작업-순서와-검수-단계까지-담은-스킬-모음) (2026-12-30): AI 이미지·영상 생성 서비스 Higgsfield가 제품 사진, 브랜드 키트, 유튜브 썸네일, 얼굴 일관성 캐릭터(Soul ID), 광고 영상 등 9개 작업을 에이전트 스킬로 MIT 라이선스로 공개했다.

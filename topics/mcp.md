@@ -6,8 +6,9 @@ MCP 서버·클라이언트·보안을 다룬 항목 모음입니다.
 
 Entries about MCP servers, clients and security.
 
-항목 136개, 최신순 / 136 entries, newest first.
+항목 137개, 최신순 / 137 entries, newest first.
 
+- [Gemini 웹·데스크톱 할당량을 로컬 코딩에 쓰는 4가지 연결 방식과 오픈소스 정리](../entries/2027-01.md#gemini-웹데스크톱-할당량을-로컬-코딩에-쓰는-4가지-연결-방식과-오픈소스-정리) (2027-01-02): Antigravity 코딩 할당량은 금방 바닥나는데 Gemini 웹·데스크톱의 별도 할당량은 남는 문제를 두고, 둘을 로컬 환경과 잇는 오픈소스 10여 개를 기술 경로별로 비교한 글입니다.
 - [한국어로 정리된 에이전트 스킬 디렉터리 3곳: AI스킬북, 깃모아, Awesome Korean Agent Skills](../entries/2027-01.md#한국어로-정리된-에이전트-스킬-디렉터리-3곳-ai스킬북-깃모아-awesome-korean-agent-skills) (2027-01-01): 클로드 스킬 설명이 대부분 영어라 무엇을 설치할지 고르기 어렵다면 한국어로 정리된 디렉터리 세 곳을 참고하라는 정리다.
 - [Codex로 3D 에셋·씬을 만들 때 먼저 붙일 무료 오픈소스 20개: 이미지→3D, 리깅, 씬 생성, Blender MCP, 웹 3D](../entries/2027-01.md#codex로-3d-에셋씬을-만들-때-먼저-붙일-무료-오픈소스-20개-이미지3d-리깅-씬-생성-blender-mcp-웹-3d) (2027-01-01): GPT-6.3 Astra에게 도구 없이 3D를 시키면 회색 큐브 수준에 머무니, Codex에 아래 도구를 먼저 쥐여 주라는 목록이다.
 - [NVIDIA SkillSpector: 설치 전에 Claude Code·Codex·MCP 스킬의 보안 위험을 정적 스캔](../entries/2026-12.md#nvidia-skillspector-설치-전에-claude-codecodexmcp-스킬의-보안-위험을-정적-스캔) (2026-12-31): 인터넷에서 구한 스킬을 그대로 설치하면 프롬프트 인젝션·데이터 유출·권한 상승·공급망 공격에 노출될 수 있으니, NVIDIA가 공개한 스킬 보안 스캐너 SkillSpector로 먼저 검사하라는 글이다.
