@@ -6,8 +6,13 @@ Anthropic의 터미널 코딩 에이전트 Claude Code 관련 팁·업데이트�
 
 Tips, updates and workflows for Claude Code, Anthropic's terminal coding agent.
 
-항목 360개, 최신순 / 360 entries, newest first.
+항목 365개, 최신순 / 365 entries, newest first.
 
+- [Claude Code 2026년 변경 사항을 내 작업 방식과 대조시키는 프롬프트](../entries/2027-01.md#claude-code-2026년-변경-사항을-내-작업-방식과-대조시키는-프롬프트) (2027-01-02): Claude Code가 2026년 한 해 동안 수백 가지 기능을 추가했으니, 공식 체인지로그 링크를 에이전트에게 주고 그동안 추가된 것을 모두 읽게 한 뒤 지난 대화와 나에 대해 아는 내용과 맞춰 보라는 팁입니다.
+- [Opus 5.6로 모션 그래픽 영상을 만드는 4단계 오픈소스 10종과 역할 분담 프롬프트](../entries/2027-01.md#opus-56로-모션-그래픽-영상을-만드는-4단계-오픈소스-10종과-역할-분담-프롬프트) (2027-01-01): 코드로 모션 영상을 만들 때 에이전트에게 쓸 저장소를 4단계로 정해 주는 구성입니다.
+- [Matt Pocock의 코딩 에이전트 운용 실험 정리: 명세+속성 테스트, 에이전트 협업 보드 cookout, 결정 단위 리뷰, 300K 자동 압축](../entries/2027-01.md#matt-pocock의-코딩-에이전트-운용-실험-정리-명세속성-테스트-에이전트-협업-보드-cookout-결정-단위-리뷰-300k-자동-압축) (2027-01-01): 명세 주도 개발(SDD)에 속성 기반 테스트를 얹어 명세와 코드가 어긋나는 것을 막는 방식을 권하고, 사람과 로컬·원격 에이전트가 채널·스레드로 일을 주고받는 자체 호스팅 Slack형 보드 cookout을 만들어 11월 말부터 모든 에이전트 세션을 여기서 돌렸다고 합니다.
+- [/find-me-a-prompt 스킬: 프로젝트를 보고 검증된 프롬프트 중 지금 돌릴 만한 것을 골라 주기](../entries/2027-01.md#find-me-a-prompt-스킬-프로젝트를-보고-검증된-프롬프트-중-지금-돌릴-만한-것을-골라-주기) (2027-01-01): Emil Kowalski가 공개한 스킬로, `npx skills@latest add emilkowalski/skills --skill find-me-a-prompt`로 설치한 뒤 /find-me-a-prompt에 필요한 상황을 적으면 aiforui.dev에 모아 둔 프롬프트(Steve Ruiz, Tobi Lütke, Mitchell Hashimoto, DHH 등) 중 맞는 것을 최대 3개 추천하고 이유를 보여 줍니다.
+- [기존 프로젝트를 블라인드 비교로 계속 개선시키는 프롬프트: 사본에서 한 가지씩 바꾸고 새 에이전트가 고르게 하기](../entries/2027-01.md#기존-프로젝트를-블라인드-비교로-계속-개선시키는-프롬프트-사본에서-한-가지씩-바꾸고-새-에이전트가-고르게-하기) (2027-01-01): 묵혀 둔 프로젝트에 코딩 에이전트를 돌릴 때 경쟁 제품을 먼저 조사시키고, 원본은 건드리지 않은 채 사본에서 한 번에 한 가지만 바꾸게 한 뒤 옛 버전과 새 버전을 섞어 맥락 없는 새 에이전트가 어느 쪽이 나은지 가려 고르게 하는 방식입니다.
 - [Wet Pixels: Claude Code·Codex에서 픽셀아트에 실시간 3D 조명·날씨를 붙이는 게임 아트 스킬](../entries/2027-01.md#wet-pixels-claude-codecodex에서-픽셀아트에-실시간-3d-조명날씨를-붙이는-게임-아트-스킬) (2027-01-01): Dead Internet Studios가 MIT 라이선스로 공개한 픽셀아트용 에이전트 스킬 겸 파이썬 툴킷으로, Claude Code에서는 /pixel, Codex에서는 $pixel로 부르고 명령줄(pixel import·proof·export·plan·live)로도 같은 작업을 할 수 있다.
 - [한국어로 정리된 에이전트 스킬 디렉터리 3곳: AI스킬북, 깃모아, Awesome Korean Agent Skills](../entries/2027-01.md#한국어로-정리된-에이전트-스킬-디렉터리-3곳-ai스킬북-깃모아-awesome-korean-agent-skills) (2027-01-01): 클로드 스킬 설명이 대부분 영어라 무엇을 설치할지 고르기 어렵다면 한국어로 정리된 디렉터리 세 곳을 참고하라는 정리다.
 - [Brendan Gregg의 성능 분석 프롬프트: CPU 프로파일로 최적화 후보 표부터 만들고 코드는 나중에](../entries/2027-01.md#brendan-gregg의-성능-분석-프롬프트-cpu-프로파일로-최적화-후보-표부터-만들고-코드는-나중에) (2027-01-01): 성능 엔지니어 Brendan Gregg가 AI 에이전트로 성능 분석·최적화를 할 때 쓰는 프롬프트를 정리한 글이다.

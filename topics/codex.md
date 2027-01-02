@@ -6,8 +6,11 @@ OpenAI Codex(CLI·앱·클라우드) 관련 팁·업데이트·워크플로 모�
 
 Tips, updates and workflows for OpenAI Codex (CLI, app and cloud).
 
-항목 239개, 최신순 / 239 entries, newest first.
+항목 242개, 최신순 / 242 entries, newest first.
 
+- [/find-me-a-prompt 스킬: 프로젝트를 보고 검증된 프롬프트 중 지금 돌릴 만한 것을 골라 주기](../entries/2027-01.md#find-me-a-prompt-스킬-프로젝트를-보고-검증된-프롬프트-중-지금-돌릴-만한-것을-골라-주기) (2027-01-01): Emil Kowalski가 공개한 스킬로, `npx skills@latest add emilkowalski/skills --skill find-me-a-prompt`로 설치한 뒤 /find-me-a-prompt에 필요한 상황을 적으면 aiforui.dev에 모아 둔 프롬프트(Steve Ruiz, Tobi Lütke, Mitchell Hashimoto, DHH 등) 중 맞는 것을 최대 3개 추천하고 이유를 보여 줍니다.
+- [기존 프로젝트를 블라인드 비교로 계속 개선시키는 프롬프트: 사본에서 한 가지씩 바꾸고 새 에이전트가 고르게 하기](../entries/2027-01.md#기존-프로젝트를-블라인드-비교로-계속-개선시키는-프롬프트-사본에서-한-가지씩-바꾸고-새-에이전트가-고르게-하기) (2027-01-01): 묵혀 둔 프로젝트에 코딩 에이전트를 돌릴 때 경쟁 제품을 먼저 조사시키고, 원본은 건드리지 않은 채 사본에서 한 번에 한 가지만 바꾸게 한 뒤 옛 버전과 새 버전을 섞어 맥락 없는 새 에이전트가 어느 쪽이 나은지 가려 고르게 하는 방식입니다.
+- [Codex에 Jane Street 공개 스킬 socratic-tutor를 붙여 모르는 주제를 문답식으로 배우기](../entries/2027-01.md#codex에-jane-street-공개-스킬-socratic-tutor를-붙여-모르는-주제를-문답식으로-배우기) (2027-01-01): Jane Street가 공개한 agent_skills 저장소의 socratic-tutor 스킬을 Codex에 넣으면, 설명을 늘어놓는 대신 질문을 던져 스스로 추론하게 하는 소크라테스식 과외 세션을 돌릴 수 있습니다.
 - [Wet Pixels: Claude Code·Codex에서 픽셀아트에 실시간 3D 조명·날씨를 붙이는 게임 아트 스킬](../entries/2027-01.md#wet-pixels-claude-codecodex에서-픽셀아트에-실시간-3d-조명날씨를-붙이는-게임-아트-스킬) (2027-01-01): Dead Internet Studios가 MIT 라이선스로 공개한 픽셀아트용 에이전트 스킬 겸 파이썬 툴킷으로, Claude Code에서는 /pixel, Codex에서는 $pixel로 부르고 명령줄(pixel import·proof·export·plan·live)로도 같은 작업을 할 수 있다.
 - [Brendan Gregg의 성능 분석 프롬프트: CPU 프로파일로 최적화 후보 표부터 만들고 코드는 나중에](../entries/2027-01.md#brendan-gregg의-성능-분석-프롬프트-cpu-프로파일로-최적화-후보-표부터-만들고-코드는-나중에) (2027-01-01): 성능 엔지니어 Brendan Gregg가 AI 에이전트로 성능 분석·최적화를 할 때 쓰는 프롬프트를 정리한 글이다.
 - [Codex로 3D 에셋·씬을 만들 때 먼저 붙일 무료 오픈소스 20개: 이미지→3D, 리깅, 씬 생성, Blender MCP, 웹 3D](../entries/2027-01.md#codex로-3d-에셋씬을-만들-때-먼저-붙일-무료-오픈소스-20개-이미지3d-리깅-씬-생성-blender-mcp-웹-3d) (2027-01-01): GPT-6.3 Astra에게 도구 없이 3D를 시키면 회색 큐브 수준에 머무니, Codex에 아래 도구를 먼저 쥐여 주라는 목록이다.

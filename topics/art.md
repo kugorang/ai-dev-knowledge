@@ -6,8 +6,10 @@
 
 Entries about images, sprites, pixel art, 3D, VFX and video creation.
 
-항목 103개, 최신순 / 103 entries, newest first.
+항목 105개, 최신순 / 105 entries, newest first.
 
+- [Opus 5.6로 모션 그래픽 영상을 만드는 4단계 오픈소스 10종과 역할 분담 프롬프트](../entries/2027-01.md#opus-56로-모션-그래픽-영상을-만드는-4단계-오픈소스-10종과-역할-분담-프롬프트) (2027-01-01): 코드로 모션 영상을 만들 때 에이전트에게 쓸 저장소를 4단계로 정해 주는 구성입니다.
+- [Claude로 3D 게임 화면을 올릴 때는 "더 멋지게" 대신 그래픽 기법 이름으로 지시하기](../entries/2027-01.md#claude로-3d-게임-화면을-올릴-때는-더-멋지게-대신-그래픽-기법-이름으로-지시하기) (2027-01-01): Claude가 만든 비행 게임 첫 버전이 장난감처럼 보였지만, 막연한 요청 대신 기법 이름을 하나씩 지시하자 화면이 단계마다 달라졌다는 사례입니다.
 - [Wet Pixels: Claude Code·Codex에서 픽셀아트에 실시간 3D 조명·날씨를 붙이는 게임 아트 스킬](../entries/2027-01.md#wet-pixels-claude-codecodex에서-픽셀아트에-실시간-3d-조명날씨를-붙이는-게임-아트-스킬) (2027-01-01): Dead Internet Studios가 MIT 라이선스로 공개한 픽셀아트용 에이전트 스킬 겸 파이썬 툴킷으로, Claude Code에서는 /pixel, Codex에서는 $pixel로 부르고 명령줄(pixel import·proof·export·plan·live)로도 같은 작업을 할 수 있다.
 - [Codex로 3D 에셋·씬을 만들 때 먼저 붙일 무료 오픈소스 20개: 이미지→3D, 리깅, 씬 생성, Blender MCP, 웹 3D](../entries/2027-01.md#codex로-3d-에셋씬을-만들-때-먼저-붙일-무료-오픈소스-20개-이미지3d-리깅-씬-생성-blender-mcp-웹-3d) (2027-01-01): GPT-6.3 Astra에게 도구 없이 3D를 시키면 회색 큐브 수준에 머무니, Codex에 아래 도구를 먼저 쥐여 주라는 목록이다.
 - [에이전트로 게임 만들 때 붙일 무료 레포 12개: 엔진 3종, Unity·Godot·Unreal MCP, 에셋·물리·멀티플레이](../entries/2026-12.md#에이전트로-게임-만들-때-붙일-무료-레포-12개-엔진-3종-unitygodotunreal-mcp-에셋물리멀티플레이) (2026-12-31): 아이디어만 주고 에이전트가 코드 작성·에디터 조작·실행까지 하게 하려면 엔진 하나와 MCP 하나를 골라 시작하라는 목록이다.
